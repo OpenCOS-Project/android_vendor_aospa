@@ -247,8 +247,8 @@ PRODUCT_BOOT_JARS += \
 endif
 
 ifeq ($(TARGET_OPLUS_LAUNCHER),true)
-PRODUCT_BOOT_JARS += oplus-framework
-PRODUCT_PACKAGES += oplus-framework OplusLauncher
+PRODUCT_BOOT_JARS += oplus-framework oplus-framework2
+PRODUCT_PACKAGES += oplus-framework oplus-framework2 OplusLauncher
 PRODUCT_SYSTEM_PROPERTIES += ro.config.oplus_launcher=true
 PRODUCT_PACKAGE_OVERLAYS += vendor/aospa/oplus/overlay
 endif
@@ -270,13 +270,38 @@ PRODUCT_BOOT_JARS += oplus-setupwizard-stubs
 PRODUCT_PACKAGES += oplus-setupwizard-stubs OplusBootReg
 PRODUCT_SYSTEM_PROPERTIES += ro.config.oplus_setupwizard=true
 ifneq ($(TARGET_OPLUS_LAUNCHER),true)
-PRODUCT_BOOT_JARS += oplus-framework
-PRODUCT_PACKAGES += oplus-framework
+PRODUCT_BOOT_JARS += oplus-framework oplus-framework2
+PRODUCT_PACKAGES += oplus-framework oplus-framework2
 endif
 ifeq ($(filter true,$(TARGET_OPLUS_SETTINGS) $(TARGET_OPLUS_PACKAGE_INSTALLER) $(TARGET_OPLUS_FILEMANAGER) $(TARGET_OPLUS_SAFECENTER)),)
 PRODUCT_BOOT_JARS += opencolor-stubs
 PRODUCT_PACKAGES += opencolor-stubs
 endif
+endif
+
+ifneq ($(filter true,$(TARGET_OPLUS_SETTINGS) $(TARGET_OPLUS_PACKAGE_INSTALLER) $(TARGET_OPLUS_FILEMANAGER) $(TARGET_OPLUS_SAFECENTER)),)
+PRODUCT_BOOT_JARS += opencolor-stubs
+PRODUCT_PACKAGES += opencolor-stubs
+ifneq ($(TARGET_OPLUS_LAUNCHER),true)
+PRODUCT_BOOT_JARS += oplus-framework oplus-framework2
+PRODUCT_PACKAGES += oplus-framework oplus-framework2
+endif
+endif
+
+ifeq ($(TARGET_OPLUS_SETTINGS),true)
+PRODUCT_PACKAGES += OplusSettings
+endif
+
+ifeq ($(TARGET_OPLUS_PACKAGE_INSTALLER),true)
+PRODUCT_PACKAGES += OplusPackageInstaller
+endif
+
+ifeq ($(TARGET_OPLUS_FILEMANAGER),true)
+PRODUCT_PACKAGES += OplusFileManager
+endif
+
+ifeq ($(TARGET_OPLUS_SAFECENTER),true)
+PRODUCT_PACKAGES += OplusSafeCenter
 endif
 
 # TextClassifier

@@ -1,0 +1,130 @@
+dex_import {
+    name: "vendor.oplus.hardware.charger-V1",
+    jars: ["vendor.oplus.hardware.charger-V1-java.jar"],
+    system_ext_specific: true,
+}
+
+dex_import {
+    name: "vendor-oplus-hardware-cryptoeng-V1.0",
+    jars: ["vendor.oplus.hardware.cryptoeng-V1.0-java.jar"],
+    system_ext_specific: true,
+}
+
+prebuilt_etc {
+    name: "vendor-oplus-hardware-charger",
+    src: "vendor-oplus-hardware-charger.xml",
+    filename_from_src: true,
+    sub_dir: "permissions",
+    system_ext_specific: true,
+}
+
+prebuilt_etc {
+    name: "vendor-oplus-hardware-cryptoeng",
+    src: "vendor-oplus-hardware-cryptoeng.xml",
+    filename_from_src: true,
+    sub_dir: "permissions",
+    system_ext_specific: true,
+}
+
+android_app_import {
+    name: "OplusSettings",
+    apk: "Settings.apk",
+    certificate: "platform",
+    privileged: true,
+    system_ext_specific: true,
+    overrides: ["Settings"],
+    required: [
+        "privapp-permissions-oplus-settings",
+        "vendor.oplus.hardware.charger-V1",
+        "vendor-oplus-hardware-charger",
+    ],
+    uses_libs: ["org.apache.http.legacy"],
+    optional_uses_libs: [
+        "vendor.oplus.hardware.charger-V1",
+        "com.android.extensions.appfunctions",
+        "androidx.window.extensions",
+        "androidx.window.sidecar",
+    ],
+}
+
+android_app_import {
+    name: "OplusPackageInstaller",
+    apk: "OppoPackageInstaller.apk",
+    certificate: "platform",
+    privileged: true,
+    system_ext_specific: true,
+    overrides: ["PackageInstaller"],
+    required: ["privapp-permissions-oplus-packageinstaller"],
+    optional_uses_libs: [
+        "androidx.window.extensions",
+        "androidx.window.sidecar",
+    ],
+}
+
+android_app_import {
+    name: "OplusFileManager",
+    apk: "FileManager.apk",
+    certificate: "platform",
+    privileged: true,
+    system_ext_specific: true,
+    required: [
+        "privapp-permissions-oplus-filemanager",
+        "vendor-oplus-hardware-cryptoeng-V1.0",
+        "vendor-oplus-hardware-cryptoeng",
+    ],
+    optional_uses_libs: [
+        "vendor-oplus-hardware-cryptoeng-V1.0",
+        "androidx.window.extensions",
+        "androidx.window.sidecar",
+    ],
+}
+
+android_app_import {
+    name: "OplusSafeCenter",
+    apk: "SafeCenter.apk",
+    certificate: "platform",
+    privileged: true,
+    system_ext_specific: true,
+    required: [
+        "privapp-permissions-oplus-safecenter",
+        "vendor-oplus-hardware-cryptoeng-V1.0",
+        "vendor-oplus-hardware-cryptoeng",
+    ],
+    optional_uses_libs: [
+        "vendor-oplus-hardware-cryptoeng-V1.0",
+        "androidx.window.extensions",
+        "androidx.window.sidecar",
+    ],
+}
+
+prebuilt_etc {
+    name: "privapp-permissions-oplus-settings",
+    src: "privapp-permissions-oplus-settings.xml",
+    filename_from_src: true,
+    sub_dir: "permissions",
+    system_ext_specific: true,
+}
+
+prebuilt_etc {
+    name: "privapp-permissions-oplus-packageinstaller",
+    src: "privapp-permissions-oplus-packageinstaller.xml",
+    filename_from_src: true,
+    sub_dir: "permissions",
+    system_ext_specific: true,
+}
+
+prebuilt_etc {
+    name: "privapp-permissions-oplus-filemanager",
+    src: "privapp-permissions-oplus-filemanager.xml",
+    filename_from_src: true,
+    sub_dir: "permissions",
+    system_ext_specific: true,
+}
+
+prebuilt_etc {
+    name: "privapp-permissions-oplus-safecenter",
+    src: "privapp-permissions-oplus-safecenter.xml",
+    filename_from_src: true,
+    sub_dir: "permissions",
+    system_ext_specific: true,
+}
