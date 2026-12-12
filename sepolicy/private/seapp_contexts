@@ -1,1 +1,7 @@
 user=_app isPrivApp=true seinfo=platform name=co.aospa.hub domain=hub_app type=privapp_data_file levelFrom=user
+user=system seinfo=default domain=system_app type=system_app_data_file
+user=bluetooth seinfo=default domain=bluetooth type=bluetooth_data_file
+user=radio seinfo=default domain=radio type=radio_data_file
+user=network_stack seinfo=default domain=network_stack type=radio_data_file
+user=nfc seinfo=default domain=nfc type=nfc_data_file
+user=secure_element seinfo=default domain=secure_element levelFrom=all

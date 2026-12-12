@@ -63,8 +63,10 @@ PRODUCT_SYSTEM_EXT_PROPERTIES += \
 DONT_DEXPREOPT_PREBUILTS := true
 
 PRODUCT_DEXPREOPT_SPEED_APPS += \
-    Launcher3QuickStep \
-    ParanoidSystemUI
+    Launcher3QuickStep
+ifneq ($(TARGET_OPLUS_SYSTEMUI),true)
+PRODUCT_DEXPREOPT_SPEED_APPS += ParanoidSystemUI
+endif
 
 PRODUCT_PROPERTY_OVERRIDES += \
     dalvik.vm.systemuicompilerfilter=speed
