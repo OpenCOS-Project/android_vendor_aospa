@@ -1,0 +1,34 @@
+filegroup {
+    name: "opencolor-app-api-sources",
+    srcs: [
+        "src/com/heytap/service/accountsdk/IStatistics.java",
+        "src/com/heytap/usercenter/accountsdk/AccountResult.java",
+        "src/com/heytap/usercenter/accountsdk/model/AccountEntity.java",
+        "src/com/nearme/aidl/UserEntity.java",
+        "src/com/platform/usercenter/tools/env/IEnvConstant.java",
+        "src/okhttp3/Call.java",
+    ],
+}
+
+java_library {
+    name: "opencolor-app-api",
+    srcs: [":opencolor-app-api-sources"],
+    installable: false,
+    sdk_version: "core_platform",
+}
+
+java_library {
+    name: "opencolor-stubs",
+    srcs: ["src/**/*.java"],
+    exclude_srcs: [
+        "src/com/heytap/service/accountsdk/IStatistics.java",
+        "src/com/heytap/usercenter/accountsdk/AccountResult.java",
+        "src/com/heytap/usercenter/accountsdk/model/AccountEntity.java",
+        "src/com/nearme/aidl/UserEntity.java",
+        "src/com/platform/usercenter/tools/env/IEnvConstant.java",
+        "src/okhttp3/Call.java",
+    ],
+    libs: ["opencolor-app-api"],
+    installable: true,
+    sdk_version: "core_platform",
+}
