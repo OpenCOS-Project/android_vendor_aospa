@@ -2,6 +2,8 @@ ifeq (aospa_hiphi,$(TARGET_PRODUCT))
 
 TARGET_BOOT_ANIMATION_ZIP := vendor/aospa/prebuilt/bootanimation/bootanimation.zip
 
+TARGET_OPLUS_SETUPWIZARD := true
+
 $(call inherit-product, $(SRC_TARGET_DIR)/product/core_64_bit_only.mk)
 $(call inherit-product, $(SRC_TARGET_DIR)/product/aosp_base_telephony.mk)
 $(call inherit-product, device/motorola/hiphi/device.mk)

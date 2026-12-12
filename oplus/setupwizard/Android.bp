@@ -1,0 +1,22 @@
+android_app_import {
+    name: "OplusBootReg",
+    apk: "OplusBootReg.apk",
+    certificate: "platform",
+    privileged: true,
+    system_ext_specific: true,
+    overrides: ["SetupWizard"],
+    required: ["privapp-permissions-oplus-bootreg"],
+    optional_uses_libs: [
+        "androidx.window.extensions",
+        "androidx.window.sidecar",
+        "com.coloros.statistics",
+    ],
+}
+
+prebuilt_etc {
+    name: "privapp-permissions-oplus-bootreg",
+    src: "privapp-permissions-oplus-bootreg.xml",
+    filename_from_src: true,
+    sub_dir: "permissions",
+    system_ext_specific: true,
+}

@@ -1,0 +1,14 @@
+java_library {
+    name: "oplus-setupwizard-api",
+    srcs: ["api/**/*.java"],
+    installable: false,
+    sdk_version: "core_platform",
+}
+
+java_library {
+    name: "oplus-setupwizard-stubs",
+    srcs: ["src/**/*.java"],
+    libs: ["oplus-setupwizard-api"],
+    installable: true,
+    sdk_version: "core_platform",
+}

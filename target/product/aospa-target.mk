@@ -265,6 +265,20 @@ PRODUCT_PACKAGES += \
     SystemUIFingerprintRes_17_0_New_QY_Press-overlay
 endif
 
+ifeq ($(TARGET_OPLUS_SETUPWIZARD),true)
+PRODUCT_BOOT_JARS += oplus-setupwizard-stubs
+PRODUCT_PACKAGES += oplus-setupwizard-stubs OplusBootReg
+PRODUCT_SYSTEM_PROPERTIES += ro.config.oplus_setupwizard=true
+ifneq ($(TARGET_OPLUS_LAUNCHER),true)
+PRODUCT_BOOT_JARS += oplus-framework
+PRODUCT_PACKAGES += oplus-framework
+endif
+ifeq ($(filter true,$(TARGET_OPLUS_SETTINGS) $(TARGET_OPLUS_PACKAGE_INSTALLER) $(TARGET_OPLUS_FILEMANAGER) $(TARGET_OPLUS_SAFECENTER)),)
+PRODUCT_BOOT_JARS += opencolor-stubs
+PRODUCT_PACKAGES += opencolor-stubs
+endif
+endif
+
 # TextClassifier
 PRODUCT_PACKAGES += \
     libtextclassifier_annotator_en_model \
