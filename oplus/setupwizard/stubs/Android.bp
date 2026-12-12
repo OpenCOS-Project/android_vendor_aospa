@@ -10,5 +10,5 @@ java_library {
     srcs: ["src/**/*.java"],
     libs: ["oplus-setupwizard-api"],
     installable: true,
-    sdk_version: "core_platform",
+    platform_apis: true,
 }

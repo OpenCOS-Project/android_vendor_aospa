@@ -30,5 +30,5 @@ java_library {
     ],
     libs: ["opencolor-app-api"],
     installable: true,
-    sdk_version: "core_platform",
+    platform_apis: true,
 }
