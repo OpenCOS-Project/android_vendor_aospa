@@ -9,3 +9,12 @@ hal_client_domain(platform_app, hal_lineage_health)
 # OplusLauncher shims
 allow platform_app OPLUSExService_service:service_manager find;
 allow platform_app oplus_vrr_service:service_manager find;
+
+# ColorOS services
+allow platform_app opluscustomize_service:service_manager find;
+allow platform_app oplus_tile_service:service_manager find;
+allow platform_app oplus_media_control_service:service_manager find;
+allow platform_app color_screenshot_service:service_manager find;
+allow platform_app oplus_devicecase_service:service_manager find;
+allow platform_app oplusscreenmode_service:service_manager find;
+allow platform_app oplus_accesscontrol_service:service_manager find;

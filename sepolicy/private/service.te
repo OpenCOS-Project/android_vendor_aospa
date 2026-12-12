@@ -13,3 +13,12 @@ type pih_manager_service, app_api_service, system_api_service, system_server_ser
 # OplusLauncher shims
 type OPLUSExService_service, system_server_service, service_manager_type;
 type oplus_vrr_service, system_server_service, service_manager_type;
+
+# ColorOS services
+type opluscustomize_service, system_server_service, service_manager_type;
+type oplus_tile_service, system_server_service, service_manager_type;
+type oplus_media_control_service, system_server_service, service_manager_type;
+type color_screenshot_service, system_server_service, service_manager_type;
+type oplus_devicecase_service, system_server_service, service_manager_type;
+type oplusscreenmode_service, system_server_service, service_manager_type;
+type oplus_accesscontrol_service, system_server_service, service_manager_type;

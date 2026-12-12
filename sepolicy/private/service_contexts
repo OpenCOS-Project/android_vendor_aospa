@@ -16,3 +16,12 @@ pih_manager                                 u:object_r:pih_manager_service:s0
 # OplusLauncher shims
 OPLUSExService                             u:object_r:OPLUSExService_service:s0
 oplus_vrr_service                          u:object_r:oplus_vrr_service:s0
+
+# ColorOS services
+opluscustomize                             u:object_r:opluscustomize_service:s0
+oplus_tile                                 u:object_r:oplus_tile_service:s0
+oplus_media_control                        u:object_r:oplus_media_control_service:s0
+color_screenshot                           u:object_r:color_screenshot_service:s0
+oplus_devicecase                           u:object_r:oplus_devicecase_service:s0
+oplusscreenmode                            u:object_r:oplusscreenmode_service:s0
+oplus_accesscontrol                        u:object_r:oplus_accesscontrol_service:s0

@@ -1,2 +1,11 @@
 # Allow system_app to read the AOSPA version.
 get_prop(system_app, aospa_build_prop)
+
+# ColorOS services
+allow system_app opluscustomize_service:service_manager find;
+allow system_app oplus_tile_service:service_manager find;
+allow system_app oplus_media_control_service:service_manager find;
+allow system_app color_screenshot_service:service_manager find;
+allow system_app oplus_devicecase_service:service_manager find;
+allow system_app oplusscreenmode_service:service_manager find;
+allow system_app oplus_accesscontrol_service:service_manager find;

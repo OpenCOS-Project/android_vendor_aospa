@@ -1,0 +1,8 @@
+# ColorOS services
+allow systemui opluscustomize_service:service_manager find;
+allow systemui oplus_tile_service:service_manager find;
+allow systemui oplus_media_control_service:service_manager find;
+allow systemui color_screenshot_service:service_manager find;
+allow systemui oplus_devicecase_service:service_manager find;
+allow systemui oplusscreenmode_service:service_manager find;
+allow systemui oplus_accesscontrol_service:service_manager find;

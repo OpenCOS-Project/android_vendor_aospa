@@ -25,3 +25,12 @@ add_service(system_server, pih_manager_service);
 # OplusLauncher shims
 allow system_server OPLUSExService_service:service_manager { add find };
 allow system_server oplus_vrr_service:service_manager { add find };
+
+# ColorOS services
+allow system_server opluscustomize_service:service_manager { add find };
+allow system_server oplus_tile_service:service_manager { add find };
+allow system_server oplus_media_control_service:service_manager { add find };
+allow system_server color_screenshot_service:service_manager { add find };
+allow system_server oplus_devicecase_service:service_manager { add find };
+allow system_server oplusscreenmode_service:service_manager { add find };
+allow system_server oplus_accesscontrol_service:service_manager { add find };

@@ -1,3 +1,12 @@
 # OplusLauncher shims
 allow priv_app OPLUSExService_service:service_manager find;
 allow priv_app oplus_vrr_service:service_manager find;
+
+# ColorOS services
+allow priv_app opluscustomize_service:service_manager find;
+allow priv_app oplus_tile_service:service_manager find;
+allow priv_app oplus_media_control_service:service_manager find;
+allow priv_app color_screenshot_service:service_manager find;
+allow priv_app oplus_devicecase_service:service_manager find;
+allow priv_app oplusscreenmode_service:service_manager find;
+allow priv_app oplus_accesscontrol_service:service_manager find;
