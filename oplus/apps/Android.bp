@@ -1,5 +1,8 @@
 android_app_import {
     name: "OplusSettings",
+    dex_preopt: {
+        enabled: false,
+    },
     apk: "Settings.apk",
     certificate: "platform",
     privileged: true,
