@@ -253,6 +253,18 @@ PRODUCT_SYSTEM_PROPERTIES += ro.config.oplus_launcher=true
 PRODUCT_PACKAGE_OVERLAYS += vendor/aospa/oplus/overlay
 endif
 
+ifeq ($(TARGET_OPLUS_SYSTEMUI),true)
+PRODUCT_PACKAGES += \
+    OplusSystemUI \
+    OplusSystemUIPlugin \
+    vendor.oplus.hardware.charger-V1-java \
+    vendor.oplus.hardware.cryptoeng-V1.0-java \
+    SystemUIResCommon_Sys-overlay \
+    OplusSystemuiResOverlay-overlay \
+    SystemUIFingerprintRes_17_0_New_QY_Icon-overlay \
+    SystemUIFingerprintRes_17_0_New_QY_Press-overlay
+endif
+
 # TextClassifier
 PRODUCT_PACKAGES += \
     libtextclassifier_annotator_en_model \
