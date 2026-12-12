@@ -1,0 +1,11 @@
+android_app {
+    name: "OpenColorPermissions",
+    manifest: "AndroidManifest.xml",
+    certificate: "platform",
+    privileged: true,
+    system_ext_specific: true,
+    resource_dirs: [],
+    srcs: [],
+    sdk_version: "current",
+    aaptflags: ["--no-resource-removal"],
+}
