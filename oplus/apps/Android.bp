@@ -34,7 +34,7 @@ android_app_import {
 
 android_app_import {
     name: "OplusFileManager",
-    exclude_uses_libs: ["com.coloros.statistics"],
+    enforce_uses_libs: false,
     apk: "FileManager.apk",
     certificate: "platform",
     privileged: true,
@@ -52,7 +52,7 @@ android_app_import {
 
 android_app_import {
     name: "OplusSafeCenter",
-    exclude_uses_libs: ["com.oplus.statistics:statistics2"],
+    enforce_uses_libs: false,
     apk: "SafeCenter.apk",
     certificate: "platform",
     privileged: true,
