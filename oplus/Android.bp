@@ -14,7 +14,7 @@ dex_import {
 }
 
 java_library {
-    name: "vendor.oplus.hardware.charger-V1-java",
+    name: "vendor.oplus.hardware.charger-V1",
     static_libs: ["vendor.oplus.hardware.charger-V1-java-prebuilt"],
     provides_uses_lib: "vendor.oplus.hardware.charger-V1",
     installable: true,
@@ -29,7 +29,7 @@ dex_import {
 }
 
 java_library {
-    name: "vendor.oplus.hardware.cryptoeng-V1.0-java",
+    name: "vendor-oplus-hardware-cryptoeng-V1.0",
     static_libs: ["vendor.oplus.hardware.cryptoeng-V1.0-java-prebuilt"],
     provides_uses_lib: "vendor-oplus-hardware-cryptoeng-V1.0",
     installable: true,

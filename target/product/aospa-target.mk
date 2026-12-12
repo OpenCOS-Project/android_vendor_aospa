@@ -259,8 +259,8 @@ ifeq ($(TARGET_OPLUS_SYSTEMUI),true)
 PRODUCT_PACKAGES += \
     OplusSystemUI \
     OplusSystemUIPlugin \
-    vendor.oplus.hardware.charger-V1-java \
-    vendor.oplus.hardware.cryptoeng-V1.0-java \
+    vendor.oplus.hardware.charger-V1 \
+    vendor-oplus-hardware-cryptoeng-V1.0 \
     SystemUIResCommon_Sys-overlay \
     OplusSystemuiResOverlay-overlay \
     SystemUIFingerprintRes_17_0_New_QY_Icon-overlay \
@@ -291,7 +291,7 @@ endif
 endif
 
 ifneq ($(filter true,$(TARGET_OPLUS_LAUNCHER) $(TARGET_OPLUS_SYSTEMUI) $(TARGET_OPLUS_SETUPWIZARD) $(TARGET_OPLUS_SETTINGS) $(TARGET_OPLUS_PACKAGE_INSTALLER) $(TARGET_OPLUS_FILEMANAGER) $(TARGET_OPLUS_SAFECENTER)),)
-PRODUCT_PACKAGES += OpenColorPermissions vendor.oplus.hardware.charger-V1-java vendor.oplus.hardware.cryptoeng-V1.0-java
+PRODUCT_PACKAGES += OpenColorPermissions vendor.oplus.hardware.charger-V1 vendor-oplus-hardware-cryptoeng-V1.0
 endif
 
 ifeq ($(TARGET_OPLUS_SETTINGS),true)
