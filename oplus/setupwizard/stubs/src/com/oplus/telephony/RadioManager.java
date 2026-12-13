@@ -15,6 +15,18 @@ public final class RadioManager {
         return new CarrierLockInfo();
     }
 
+    public int getCarrierLockState() {
+        return -1;
+    }
+
+    public DeviceLockInfo getDeviceLockInfo() {
+        return null;
+    }
+
+    public ImsiLockInfo getImsiLockInfo() {
+        return null;
+    }
+
     public void registerSubsysServiceUpNotification(Handler handler, int what) {}
 
     public void getChannelLockSupportStatus(Message message) {}

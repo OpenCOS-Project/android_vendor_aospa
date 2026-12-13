@@ -1,6 +1,7 @@
 filegroup {
     name: "opencolor-app-api-sources",
     srcs: [
+        "api/com/oplus/cust/OplusCfgFilePolicy.java",
         "src/com/heytap/service/accountsdk/IStatistics.java",
         "src/com/heytap/usercenter/accountsdk/AccountResult.java",
         "src/com/heytap/usercenter/accountsdk/model/AccountEntity.java",
