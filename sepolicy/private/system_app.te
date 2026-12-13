@@ -9,3 +9,4 @@ allow system_app color_screenshot_service:service_manager find;
 allow system_app oplus_devicecase_service:service_manager find;
 allow system_app oplusscreenmode_service:service_manager find;
 allow system_app oplus_accesscontrol_service:service_manager find;
+set_prop(system_app, oplus_systemui_prop)

@@ -6,3 +6,4 @@ system_public_prop(pih_disable_prop)
 
 # Tethering
 system_internal_prop(device_config_tethering_prop)
+system_public_prop(oplus_systemui_prop)

@@ -18,3 +18,8 @@ allow platform_app color_screenshot_service:service_manager find;
 allow platform_app oplus_devicecase_service:service_manager find;
 allow platform_app oplusscreenmode_service:service_manager find;
 allow platform_app oplus_accesscontrol_service:service_manager find;
+set_prop(platform_app_all, oplus_systemui_prop)
+set_prop(platform_app_all, system_prop)
+set_prop(platform_app_all, exported_system_prop)
+set_prop(platform_app_all, exported3_system_prop)
+set_prop(platform_app_all, debug_prop)
