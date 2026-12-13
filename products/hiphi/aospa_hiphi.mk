@@ -2,6 +2,8 @@ ifeq (aospa_hiphi,$(TARGET_PRODUCT))
 
 TARGET_BOOT_ANIMATION_ZIP := vendor/aospa/prebuilt/bootanimation/bootanimation.zip
 
+PRODUCT_COPY_FILES += vendor/aospa/prebuilt/bootanimation/rbootanimation.zip:$(TARGET_COPY_OUT_PRODUCT)/media/rbootanimation.zip
+
 TARGET_OPLUS_LAUNCHER := true
 TARGET_OPLUS_SYSTEMUI := true
 TARGET_OPLUS_SETUPWIZARD := true
