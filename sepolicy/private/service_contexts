@@ -25,3 +25,4 @@ color_screenshot                           u:object_r:color_screenshot_service:s
 oplus_devicecase                           u:object_r:oplus_devicecase_service:s0
 oplusscreenmode                            u:object_r:oplusscreenmode_service:s0
 oplus_accesscontrol                        u:object_r:oplus_accesscontrol_service:s0
+oplusdevicepolicy                         u:object_r:oplus_devicepolicy_service:s0

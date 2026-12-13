@@ -22,3 +22,4 @@ type color_screenshot_service, system_server_service, service_manager_type;
 type oplus_devicecase_service, system_server_service, service_manager_type;
 type oplusscreenmode_service, system_server_service, service_manager_type;
 type oplus_accesscontrol_service, system_server_service, service_manager_type;
+type oplus_devicepolicy_service, system_server_service, service_manager_type;
