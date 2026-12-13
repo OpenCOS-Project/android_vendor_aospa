@@ -9,5 +9,144 @@ public final class OTrackConfig {
         public OTrackConfig build() {
             return new OTrackConfig();
         }
+    
+    public int a;
+
+    private java.lang.String appName;
+
+    public int b;
+
+    public java.lang.String c;
+
+    public java.lang.String d;
+
+    public java.lang.String e;
+
+    private int env;
+
+    private int headerFlag;
+
+    private java.lang.String packageName;
+
+    private java.lang.String versionName;
+
+    public static int access$000(com.oplus.statistics.OTrackConfig.Builder arg0) {
+        return 0;
+    }
+
+    public static java.lang.String access$100(com.oplus.statistics.OTrackConfig.Builder arg0) {
+        return "";
+    }
+
+    public static java.lang.String access$200(com.oplus.statistics.OTrackConfig.Builder arg0) {
+        return "";
+    }
+
+    public static java.lang.String access$300(com.oplus.statistics.OTrackConfig.Builder arg0) {
+        return "";
+    }
+
+    public static int access$400(com.oplus.statistics.OTrackConfig.Builder arg0) {
+        return 0;
+    }
+
+    public com.oplus.statistics.OTrackConfig.Builder enableGuidHeader() {
+        return this;
+    }
+
+    public com.oplus.statistics.OTrackConfig.Builder enableImeiHeader() {
+        return this;
+    }
+
+    public com.oplus.statistics.OTrackConfig.Builder enablePcbaHeader() {
+        return this;
+    }
+
+    public com.oplus.statistics.OTrackConfig.Builder setAppName(java.lang.String arg0) {
+        this.appName = arg0;
+        return this;
+    }
+
+    public com.oplus.statistics.OTrackConfig.Builder setEnv(int arg0) {
+        this.env = arg0;
+        return this;
+    }
+
+    public com.oplus.statistics.OTrackConfig.Builder setPackageName(java.lang.String arg0) {
+        this.packageName = arg0;
+        return this;
+    }
+
+    public com.oplus.statistics.OTrackConfig.Builder setVersionName(java.lang.String arg0) {
+        this.versionName = arg0;
+        return this;
+    }
+}
+
+    public static final com.oplus.statistics.OTrackConfig DUMMY = null;
+
+    public static final int ENV_DEBUG = 1;
+
+    public static final int ENV_RELEASE = 0;
+
+    public static final int HEADER_FLAG_GUID = 4;
+
+    public static final int HEADER_FLAG_IMEI = 1;
+
+    public static final int HEADER_FLAG_PCBA = 2;
+
+    public int a;
+
+    public int b;
+
+    public java.lang.String c;
+
+    public java.lang.String d;
+
+    public java.lang.String e;
+
+    private java.lang.String mAppName;
+
+    private int mEnv;
+
+    private int mHeaderFlag;
+
+    private java.lang.String mPackageName;
+
+    private java.lang.String mVersionName;
+
+    private OTrackConfig(com.oplus.statistics.OTrackConfig.Builder arg0) {
+    }
+
+    public java.lang.String getAppName() {
+        return mAppName;
+    }
+
+    public int getEnv() {
+        return mEnv;
+    }
+
+    public int getHeaderFlag() {
+        return mHeaderFlag;
+    }
+
+    public java.lang.String getPackageName() {
+        return mPackageName;
+    }
+
+    public java.lang.String getVersionName() {
+        return mVersionName;
+    }
+
+    public void setAppName(java.lang.String arg0) {
+        this.mAppName = arg0;
+    }
+
+    public void setPackageName(java.lang.String arg0) {
+        this.mPackageName = arg0;
+    }
+
+    public void setVersionName(java.lang.String arg0) {
+        this.mVersionName = arg0;
     }
 }
