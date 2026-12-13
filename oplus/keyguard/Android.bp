@@ -1,0 +1,41 @@
+android_app_import {
+    name: "KeyguardPersonalityClocks",
+    apk: "KeyguardPersonalityClocks.apk",
+    certificate: "platform",
+    system_ext_specific: true,
+    optional_uses_libs: [
+        "androidx.window.extensions",
+        "androidx.window.sidecar",
+    ],
+    dex_preopt: {
+        enabled: false,
+    },
+}
+
+android_app_import {
+    name: "KeyguardClockBase",
+    apk: "KeyguardClockBase.apk",
+    certificate: "platform",
+    system_ext_specific: true,
+    optional_uses_libs: [
+        "androidx.window.extensions",
+        "androidx.window.sidecar",
+    ],
+    dex_preopt: {
+        enabled: false,
+    },
+}
+
+android_app_import {
+    name: "KeyguardStyleWidget",
+    apk: "KeyguardStyleWidget.apk",
+    certificate: "platform",
+    system_ext_specific: true,
+    optional_uses_libs: [
+        "androidx.window.extensions",
+        "androidx.window.sidecar",
+    ],
+    dex_preopt: {
+        enabled: false,
+    },
+}

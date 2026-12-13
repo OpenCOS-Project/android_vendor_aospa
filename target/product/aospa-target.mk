@@ -257,6 +257,10 @@ endif
 
 ifeq ($(TARGET_OPLUS_SYSTEMUI),true)
 PRODUCT_PACKAGES += \
+    oplus-framework-res \
+    KeyguardPersonalityClocks \
+    KeyguardClockBase \
+    KeyguardStyleWidget \
     OplusSystemUI \
     OplusSystemUIPlugin \
     vendor.oplus.hardware.charger-V1 \
@@ -291,7 +295,11 @@ endif
 endif
 
 ifneq ($(filter true,$(TARGET_OPLUS_LAUNCHER) $(TARGET_OPLUS_SYSTEMUI) $(TARGET_OPLUS_SETUPWIZARD) $(TARGET_OPLUS_SETTINGS) $(TARGET_OPLUS_PACKAGE_INSTALLER) $(TARGET_OPLUS_FILEMANAGER) $(TARGET_OPLUS_SAFECENTER)),)
-PRODUCT_PACKAGES += OpenColorPermissions vendor.oplus.hardware.charger-V1 vendor-oplus-hardware-cryptoeng-V1.0
+PRODUCT_PACKAGES += \
+    OpenColorAppFeatureProvider \
+    OpenColorPermissions \
+    vendor.oplus.hardware.charger-V1 \
+    vendor-oplus-hardware-cryptoeng-V1.0
 endif
 
 ifeq ($(TARGET_OPLUS_SETTINGS),true)

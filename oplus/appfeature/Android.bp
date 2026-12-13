@@ -1,0 +1,10 @@
+android_app {
+    name: "OpenColorAppFeatureProvider",
+    manifest: "AndroidManifest.xml",
+    certificate: "platform",
+    privileged: true,
+    system_ext_specific: true,
+    resource_dirs: [],
+    srcs: ["src/**/*.java"],
+    sdk_version: "current",
+}
