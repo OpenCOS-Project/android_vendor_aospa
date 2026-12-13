@@ -1,4 +1,4 @@
 package com.oplus.statistics.data;
 
-public class SettingKeyDataBean {
+public class SettingKeyDataBean extends TrackEvent {
 }
