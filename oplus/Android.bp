@@ -8,6 +8,26 @@ dex_import {
     jars: ["oplus-framework2.jar"],
 }
 
+cc_library_shared {
+    name: "libUahPerf_Jni",
+    system_ext_specific: true,
+    compile_multilib: "both",
+    srcs: ["jni/UahPerf.cpp"],
+    header_libs: ["jni_headers"],
+    stl: "none",
+}
+
+cc_library_shared {
+    name: "liboplus_compat_jni",
+    system_ext_specific: true,
+    compile_multilib: "both",
+    srcs: ["jni/OplusCompat.cpp"],
+    header_libs: [
+        "jni_headers",
+        "libutils_headers",
+    ],
+}
+
 dex_import {
     name: "vendor.oplus.hardware.charger-V1-java-prebuilt",
     jars: ["vendor.oplus.hardware.charger-V1-java.jar"],
@@ -58,6 +78,14 @@ prebuilt_etc {
     filename_from_src: true,
     sub_dir: "permissions",
     system_ext_specific: true,
+}
+
+genrule {
+    name: "oplus-androidx-path-jni",
+    tools: ["zip2zip"],
+    srcs: ["OplusLauncher.apk"],
+    out: ["androidx-path-jni.zip"],
+    cmd: "$(location zip2zip) -i $(in) -o $(out) lib/arm64-v8a/libandroidx.graphics.path.so",
 }
 
 android_app_import {

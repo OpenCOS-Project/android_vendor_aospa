@@ -299,6 +299,8 @@ PRODUCT_PACKAGES += \
     OpenColorAppFeatureProvider \
     OpenColorSettingsProvider \
     OpenColorPermissions \
+    libUahPerf_Jni \
+    liboplus_compat_jni \
     vendor.oplus.hardware.charger-V1 \
     vendor-oplus-hardware-cryptoeng-V1.0
 endif

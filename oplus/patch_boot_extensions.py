@@ -130,10 +130,64 @@ def patch_animators(first, second):
 """ + callback)
 
 
+def patch_native_loads(first, second):
+    load = "Ljava/lang/System;->loadLibrary(Ljava/lang/String;)V"
+    literal = re.compile(r'(const-string(?:/jumbo)? (v\d+), )"[^"]+"(?=\s+invoke-static \{\2\}, '
+                         + re.escape(load) + ')')
+    initializer = re.compile(
+        r"^\.method static constructor blacklist <clinit>\(\)V\n    \.registers (\d+)", re.M)
+    gaussian = first / "com/oplus/launcher/graphic/GaussianBlur.smali"
+    uah = second / "com/oplus/uah/UAHPerfManager.smali"
+    counts = {"oplus_compat_jni": 0, "UahPerf_Jni": 0}
+    for root in (first, second):
+        for package in ("android", "com/oplus"):
+            for path in (root / package).rglob("*.smali"):
+                source = path.read_text()
+                natives = re.findall(r"^\.method .*\bnative ", source, re.M)
+                if not natives or path == gaussian:
+                    continue
+                library = "UahPerf_Jni" if path == uah else "oplus_compat_jni"
+                counts[library] += len(natives)
+                source, replaced = literal.subn(r'\g<1>"' + library + '"', source)
+                if replaced != source.count(load):
+                    raise ValueError(f"Unexpected library load in {path}")
+                init = initializer.search(source)
+                if init and load in source[init.end():source.index(".end method", init.end())]:
+                    path.write_text(source)
+                    continue
+                body = f'\n\n    const-string/jumbo v0, "{library}"\n\n    invoke-static {{v0}}, {load}'
+                if init:
+                    end = init.end()
+                    source = source[:init.start(1)] + str(max(1, int(init[1]))) + body + source[end:]
+                else:
+                    if "<clinit>()V" in source:
+                        raise ValueError(path)
+                    source += ("\n.method static constructor blacklist <clinit>()V\n"
+                               "    .registers 1" + body + "\n\n    return-void\n.end method\n")
+                path.write_text(source)
+    if counts != {"oplus_compat_jni": 244, "UahPerf_Jni": 8}:
+        raise ValueError(f"Review the JNI entry points for this donor: {counts}")
+
+    hook = first / "com/android/internal/os/ZygoteInitExtImpl.smali"
+    replace_once(hook, f'''    const-string/jumbo v0, "oplushwui_jni"
+
+    invoke-static {{v0}}, {load}
+
+    .line 36
+    const-string v0, "SchedAssistJni"''', '    const-string/jumbo v0, "oplus_compat_jni"')
+    flag = ".field private static volatile blacklist sValueAnimatorUnavailable:Z"
+    replace_once(second / "com/oplus/view/OplusRenderNodeAnimator.smali", flag, flag + " = true")
+    replace_once(first / "android/view/OSpringInterpolator.smali",
+                 ".annotation runtime Landroid/graphics/animation/HasNativeInterpolator;\n.end annotation", "")
+
+
 if __name__ == "__main__":
     parser = argparse.ArgumentParser()
     parser.add_argument("first", type=Path, help="Unmodified baksmali tree of oplus-framework.jar")
     parser.add_argument("second", type=Path, help="Unmodified baksmali tree of oplus-framework2.jar")
+    parser.add_argument("--native-only", action="store_true", help="Start from the v17 boot jars")
     args = parser.parse_args()
-    add_communication_interfaces(args.first, args.second)
-    patch_animators(args.first, args.second)
+    if not args.native_only:
+        add_communication_interfaces(args.first, args.second)
+        patch_animators(args.first, args.second)
+    patch_native_loads(args.first, args.second)

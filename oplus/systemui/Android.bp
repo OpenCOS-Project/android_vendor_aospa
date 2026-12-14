@@ -1,6 +1,17 @@
+genrule {
+    name: "oplus-systemui-with-path-jni",
+    tools: ["merge_zips"],
+    srcs: [
+        "SystemUI.apk",
+        ":oplus-androidx-path-jni",
+    ],
+    out: ["SystemUI-with-path-jni.apk"],
+    cmd: "$(location merge_zips) $(out) $(in)",
+}
+
 android_app_import {
     name: "OplusSystemUI",
-    apk: "SystemUI.apk",
+    apk: ":oplus-systemui-with-path-jni",
     certificate: "platform",
     privileged: true,
     system_ext_specific: true,
