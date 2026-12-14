@@ -4,6 +4,8 @@ import android.content.Context;
 import java.util.Map;
 
 public final class OplusTrack {
+    private static final OplusTrack INSTANCE = new OplusTrack();
+
     private OplusTrack() {}
 
     public static void init(Context context, OTrackConfig config) {}
@@ -96,8 +98,8 @@ public final class OplusTrack {
         return "";
     }
 
-    public com.oplus.statistics.OplusTrack getInstance(java.lang.String arg0) {
-        return this;
+    public static OplusTrack getInstance(String appId) {
+        return INSTANCE;
     }
 
     public static java.lang.String h(android.content.Context arg0, boolean arg1) {

@@ -297,6 +297,7 @@ endif
 ifneq ($(filter true,$(TARGET_OPLUS_LAUNCHER) $(TARGET_OPLUS_SYSTEMUI) $(TARGET_OPLUS_SETUPWIZARD) $(TARGET_OPLUS_SETTINGS) $(TARGET_OPLUS_PACKAGE_INSTALLER) $(TARGET_OPLUS_FILEMANAGER) $(TARGET_OPLUS_SAFECENTER)),)
 PRODUCT_PACKAGES += \
     OpenColorAppFeatureProvider \
+    OpenColorSettingsProvider \
     OpenColorPermissions \
     vendor.oplus.hardware.charger-V1 \
     vendor-oplus-hardware-cryptoeng-V1.0

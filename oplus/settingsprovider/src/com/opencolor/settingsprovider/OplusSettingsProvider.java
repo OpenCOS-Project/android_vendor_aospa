@@ -1,0 +1,72 @@
+package com.opencolor.settingsprovider;
+
+import android.content.ContentProvider;
+import android.content.ContentValues;
+import android.database.Cursor;
+import android.net.Uri;
+import android.os.ParcelFileDescriptor;
+
+import java.io.File;
+import java.io.FileNotFoundException;
+
+public final class OplusSettingsProvider extends ContentProvider {
+    @Override
+    public boolean onCreate() {
+        return true;
+    }
+
+    private static int getParameter(Uri uri, String name) {
+        try {
+            return Integer.parseInt(uri.getQueryParameter(name));
+        } catch (NumberFormatException e) {
+            return 0;
+        }
+    }
+
+    @Override
+    public ParcelFileDescriptor openFile(Uri uri, String mode) throws FileNotFoundException {
+        String path = uri.getPath();
+        if (path == null || path.length() < 2 || !path.startsWith("/") || path.contains("..")) {
+            throw new FileNotFoundException("Invalid settings path");
+        }
+        int userId = getParameter(uri, "ParamsUserId");
+        int type = getParameter(uri, "ParamsType");
+        File root = getContext().createDeviceProtectedStorageContext().getFilesDir();
+        File file = new File(root, "oplus-settings/" + userId + "/" + type + path);
+        int flags = ParcelFileDescriptor.parseMode("w".equals(mode) ? "wt" : mode);
+        if ((flags & ParcelFileDescriptor.MODE_CREATE) != 0) {
+            File parent = file.getParentFile();
+            if (!parent.mkdirs() && !parent.isDirectory()) {
+                throw new FileNotFoundException("Cannot create settings directory");
+            }
+        }
+        return ParcelFileDescriptor.open(file, flags);
+    }
+
+    @Override
+    public int update(Uri uri, ContentValues values, String selection, String[] selectionArgs) {
+        getContext().getContentResolver().notifyChange(uri, null);
+        return 0;
+    }
+
+    @Override
+    public Cursor query(Uri uri, String[] projection, String selection, String[] selectionArgs,
+            String sortOrder) {
+        return null;
+    }
+
+    @Override
+    public Uri insert(Uri uri, ContentValues values) {
+        return null;
+    }
+
+    @Override
+    public int delete(Uri uri, String selection, String[] selectionArgs) {
+        return 0;
+    }
+
+    @Override
+    public String getType(Uri uri) {
+        return null;
+    }
+}
