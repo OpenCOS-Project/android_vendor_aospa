@@ -14,7 +14,7 @@
             android:initOrder="100" />
         <provider
             android:name=".GenericStubProvider"
-            android:authorities="com.oplus.safecenter.provider.security_lock;com.nearme.instant.setting;com.oplus.melody.providers.MelodyProvider;com.oplus.melody.provider.EarphoneControlProvider;com.oplus.pantanal.ums.card.configuration.provider;com.oplus.weather.service.provider.data;com.oplusos.weather.service.provider.data;com.heytap.health.sporthealthprovider;ocloudstatus;oplus.feature.video.assistant;com.oplus.statistics.provider;com.oplus.framework.network.drs.sdk.track;com.oplus.atom.db_sys;com.example.insert.visibility_attr_provider;com.oplus.location.visibility_attr_provider;com.oplus.ota.visibility_attr_provider;com.oplus.phonemanager.visibility_attr_provider"
+            android:authorities="com.oplus.appplatform.settings;com.oplus.safecenter.provider.security_lock;com.nearme.instant.setting;com.oplus.melody.providers.MelodyProvider;com.oplus.melody.provider.EarphoneControlProvider;com.oplus.pantanal.ums.card.configuration.provider;com.oplus.weather.service.provider.data;com.oplusos.weather.service.provider.data;com.heytap.health.sporthealthprovider;ocloudstatus;oplus.feature.video.assistant;com.oplus.statistics.provider;com.oplus.framework.network.drs.sdk.track;com.oplus.atom.db_sys;com.example.insert.visibility_attr_provider;com.oplus.location.visibility_attr_provider;com.oplus.ota.visibility_attr_provider;com.oplus.phonemanager.visibility_attr_provider"
             android:exported="true"
             android:directBootAware="true" />
     </application>
