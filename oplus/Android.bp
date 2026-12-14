@@ -81,3 +81,21 @@ prebuilt_etc {
     sub_dir: "permissions",
     system_ext_specific: true,
 }
+
+cc_prebuilt_library_shared {
+    name: "libgaussgraphic",
+    system_ext_specific: true,
+    check_elf_files: false,
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm: {
+            srcs: ["lib/arm/libgaussgraphic.so"],
+        },
+        android_arm64: {
+            srcs: ["lib/arm64/libgaussgraphic.so"],
+        },
+    },
+    compile_multilib: "both",
+}
