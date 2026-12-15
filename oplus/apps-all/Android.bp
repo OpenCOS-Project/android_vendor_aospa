@@ -1599,6 +1599,10 @@ android_app_import {
     certificate: "platform",
     privileged: false,
     system_ext_specific: true,
+    required: [
+        "libOplusAtlas",
+        "libiatlasservice",
+    ],
 }
 
 android_app_import {

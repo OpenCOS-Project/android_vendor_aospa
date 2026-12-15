@@ -137,3 +137,33 @@ cc_prebuilt_library_shared {
     },
     compile_multilib: "both",
 }
+
+cc_prebuilt_library_shared {
+    name: "libOplusAtlas",
+    system_ext_specific: true,
+    check_elf_files: false,
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: ["lib/arm64/libOplusAtlas.so"],
+        },
+    },
+    compile_multilib: "64",
+}
+
+cc_prebuilt_library_shared {
+    name: "libiatlasservice",
+    system_ext_specific: true,
+    check_elf_files: false,
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: ["lib/arm64/libiatlasservice.so"],
+        },
+    },
+    compile_multilib: "64",
+}
