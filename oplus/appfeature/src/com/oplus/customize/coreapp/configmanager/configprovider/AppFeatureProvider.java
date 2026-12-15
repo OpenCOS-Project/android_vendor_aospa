@@ -19,7 +19,35 @@ public final class AppFeatureProvider extends ContentProvider {
     public Cursor query(Uri uri, String[] projection, String selection, String[] selectionArgs,
             String sortOrder) {
         String[] columns = projection == null || projection.length == 0 ? COLUMNS : projection;
-        return new MatrixCursor(columns, 1);
+        MatrixCursor cursor = new MatrixCursor(columns, 1);
+        if (selectionArgs != null) {
+            for (String feature : selectionArgs) {
+                if ("com.android.systemui.prevent_mode_default_off".equals(feature)) {
+                    Object[] row = new Object[columns.length];
+                    for (int i = 0; i < columns.length; i++) {
+                        switch (columns[i]) {
+                            case "_id":
+                                row[i] = 1;
+                                break;
+                            case "featurename":
+                                row[i] = feature;
+                                break;
+                            case "parameters":
+                                row[i] = "boolean:true";
+                                break;
+                            case "lists":
+                                row[i] = "";
+                                break;
+                            default:
+                                row[i] = null;
+                                break;
+                        }
+                    }
+                    cursor.addRow(row);
+                }
+            }
+        }
+        return cursor;
     }
 
     @Override

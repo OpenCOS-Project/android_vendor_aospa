@@ -1,7 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="kg_pin_instructions">Enter PIN</string>
-    <string name="kg_password_instructions">Enter Password</string>
-    <string name="keyguard_password_enter_pin_password_code">Type PIN to unlock</string>
-    <string name="keyguard_password_enter_password_code">Type password to unlock</string>
+    <string name="keyguard_sub_reconfirm_state_title">Enter your password</string>
+    <string name="keyguard_sub_strong_auth_timeout_title">You have not used your Lock screen password in the past 72 hours. Enter it to proceed.</string>
+    <string name="keyguard_main_strong_auth_timeout_title">You have not used your Lock screen password in the past 72 hours. Enter it to proceed.</string>
 </resources>

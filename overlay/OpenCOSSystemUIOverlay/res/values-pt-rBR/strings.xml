@@ -1,7 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="kg_pin_instructions">Digite o PIN</string>
-    <string name="kg_password_instructions">Digite a senha</string>
-    <string name="keyguard_password_enter_pin_password_code">Digite o PIN para desbloquear</string>
-    <string name="keyguard_password_enter_password_code">Digite a senha para desbloquear</string>
+    <string name="keyguard_sub_reconfirm_state_title">Digite sua senha</string>
+    <string name="keyguard_sub_strong_auth_timeout_title">Você não usou sua senha de tela bloqueada nas últimas 72 horas. Digite para continuar.</string>
+    <string name="keyguard_main_strong_auth_timeout_title">Você não usou sua senha de tela bloqueada nas últimas 72 horas. Digite para continuar.</string>
 </resources>

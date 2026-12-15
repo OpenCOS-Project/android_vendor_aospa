@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="keyguard_sub_reconfirm_state_title">Introduza a sua senha</string>
+    <string name="keyguard_sub_strong_auth_timeout_title">Não utilizou a sua senha de bloqueio de ecrã nas últimas 72 horas. Introduza-a para continuar.</string>
+    <string name="keyguard_main_strong_auth_timeout_title">Não utilizou a sua senha de bloqueio de ecrã nas últimas 72 horas. Introduza-a para continuar.</string>
+</resources>

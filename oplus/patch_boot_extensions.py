@@ -181,6 +181,31 @@ def patch_native_loads(first, second):
                  ".annotation runtime Landroid/graphics/animation/HasNativeInterpolator;\n.end annotation", "")
 
 
+def patch_default_collections(first, second):
+    kinds = {"List": "ArrayList", "Set": "HashSet", "Map": "HashMap",
+             "Collection": "ArrayList"}
+    pattern = re.compile(
+        r"(^\.method [^\n]*\)Ljava/util/(List|Set|Map|Collection);\n"
+        r"(?:(?!^\.end method).)*?^    )const/4 (v\d+), 0x0\n(\n    return-object \3$)",
+        re.M | re.S)
+    total = 0
+    for root in (first, second):
+        for path in root.rglob("*$Default.smali"):
+            source = path.read_text()
+
+            def replace(match):
+                return (match[1] + f"new-instance {match[3]}, Ljava/util/{kinds[match[2]]};\n\n"
+                        f"    invoke-direct {{{match[3]}}}, Ljava/util/{kinds[match[2]]};-><init>()V"
+                        + match[4])
+
+            source, replaced = pattern.subn(replace, source)
+            if replaced:
+                total += replaced
+                path.write_text(source)
+    if total != 101:
+        raise ValueError(f"Review the default collection entry points for this donor: {total}")
+
+
 if __name__ == "__main__":
     parser = argparse.ArgumentParser()
     parser.add_argument("first", type=Path, help="Unmodified baksmali tree of oplus-framework.jar")
@@ -191,3 +216,4 @@ if __name__ == "__main__":
         add_communication_interfaces(args.first, args.second)
         patch_animators(args.first, args.second)
     patch_native_loads(args.first, args.second)
+    patch_default_collections(args.first, args.second)
