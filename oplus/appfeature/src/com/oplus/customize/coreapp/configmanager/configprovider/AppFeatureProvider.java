@@ -8,6 +8,8 @@ import android.net.Uri;
 import android.os.Bundle;
 
 public final class AppFeatureProvider extends ContentProvider {
+    private static final String PREVENT_MODE_DEFAULT_OFF =
+            "com.android.systemui.prevent_mode_default_off";
     private static final String[] COLUMNS = {"_id", "featurename", "parameters", "lists"};
 
     @Override
@@ -15,35 +17,41 @@ public final class AppFeatureProvider extends ContentProvider {
         return true;
     }
 
+    private static boolean requestsPreventMode(String selection, String[] selectionArgs) {
+        if (selectionArgs != null) {
+            for (String feature : selectionArgs) {
+                if (PREVENT_MODE_DEFAULT_OFF.equals(feature)) {
+                    return true;
+                }
+            }
+        }
+        return selection == null || (selection.startsWith("featurename in(")
+                && selection.contains("'" + PREVENT_MODE_DEFAULT_OFF + "'"));
+    }
+
     @Override
     public Cursor query(Uri uri, String[] projection, String selection, String[] selectionArgs,
             String sortOrder) {
         String[] columns = projection == null || projection.length == 0 ? COLUMNS : projection;
         MatrixCursor cursor = new MatrixCursor(columns, 1);
-        if (selectionArgs != null) {
-            for (String feature : selectionArgs) {
-                if ("com.android.systemui.prevent_mode_default_off".equals(feature)) {
-                    Object[] row = new Object[columns.length];
-                    for (int i = 0; i < columns.length; i++) {
-                        switch (columns[i]) {
-                            case "_id":
-                                row[i] = 1;
-                                break;
-                            case "featurename":
-                                row[i] = feature;
-                                break;
-                            case "parameters":
-                                row[i] = "boolean:true";
-                                break;
-                            case "lists":
-                                row[i] = "";
-                                break;
-                            default:
-                                row[i] = null;
-                                break;
-                        }
-                    }
-                    cursor.addRow(row);
+        if (requestsPreventMode(selection, selectionArgs)) {
+            MatrixCursor.RowBuilder row = cursor.newRow();
+            for (String column : columns) {
+                switch (column) {
+                    case "_id":
+                        row.add(1);
+                        break;
+                    case "featurename":
+                        row.add(PREVENT_MODE_DEFAULT_OFF);
+                        break;
+                    case "parameters":
+                        row.add("boolean:true");
+                        break;
+                    case "lists":
+                        row.add("");
+                        break;
+                    default:
+                        row.add(null);
                 }
             }
         }

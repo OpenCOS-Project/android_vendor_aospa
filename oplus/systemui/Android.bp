@@ -1,12 +1,19 @@
+python_binary_host {
+    name: "oplus-patch-systemui",
+    main: "patch_systemui.py",
+    srcs: ["patch_systemui.py"],
+}
+
 genrule {
     name: "oplus-systemui-with-path-jni",
-    tools: ["merge_zips"],
+    tools: ["merge_zips", "oplus-patch-systemui"],
     srcs: [
         "SystemUI.apk",
         ":oplus-androidx-path-jni",
     ],
     out: ["SystemUI-with-path-jni.apk"],
-    cmd: "$(location merge_zips) $(out) $(in)",
+    cmd: "$(location oplus-patch-systemui) $(location SystemUI.apk) $(genDir)/patched.apk && " +
+        "$(location merge_zips) $(out) $(genDir)/patched.apk $(location :oplus-androidx-path-jni)",
 }
 
 android_app_import {

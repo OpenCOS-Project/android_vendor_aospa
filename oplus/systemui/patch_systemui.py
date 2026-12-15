@@ -1,0 +1,50 @@
+import hashlib
+import struct
+import sys
+import zipfile
+import zlib
+
+
+def patch_dex(data, digest, offset, original, replacement):
+    if hashlib.sha256(data).hexdigest() != digest:
+        raise ValueError("SystemUI donor changed, review the DEX instructions")
+    expected = bytes.fromhex(original)
+    updated = bytes.fromhex(replacement)
+    end = offset + len(expected)
+    if data[offset:end] != expected or len(expected) != len(updated):
+        raise ValueError(f"Unexpected instruction at 0x{offset:x}")
+    dex = bytearray(data)
+    dex[offset:end] = updated
+    dex[12:32] = hashlib.sha1(dex[32:]).digest()
+    struct.pack_into("<I", dex, 8, zlib.adler32(dex[12:]))
+    return dex
+
+
+def default_unset_prevent_mode_switch_to_off(data):
+    return patch_dex(data, "a9b590d469b2a2a728297ed40f967f4e6a207b40b5f2b8d4671a3d1b4babc556",
+                     0x46C93C, "1212 0f02", "1202 0f02")
+
+
+def skip_falsing_indication_message_startable(data):
+    return patch_dex(data, "c97f3a5d06fb87a2e195e6cd6e56b8f1a4e78accd0e3acad1adca32fe3d751ac",
+                     0x321F3C, "6300 fb00", "2900 0800")
+
+
+def main(source, destination):
+    patches = {
+        "classes2.dex": default_unset_prevent_mode_switch_to_off,
+        "classes3.dex": skip_falsing_indication_message_startable,
+    }
+    with zipfile.ZipFile(source) as donor, zipfile.ZipFile(destination, "w") as output:
+        for entry in donor.infolist():
+            data = donor.read(entry)
+            patch = patches.pop(entry.filename, None)
+            if patch:
+                data = patch(data)
+            output.writestr(entry, data)
+    if patches:
+        raise ValueError(f"Missing SystemUI dex files: {list(patches)}")
+
+
+if __name__ == "__main__":
+    main(*sys.argv[1:])
