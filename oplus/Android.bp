@@ -10,9 +10,6 @@ dex_import {
 
 java_library {
     name: "oplus-services",
-    dex_preopt: {
-        enabled: false,
-    },
     static_libs: ["oplus-services-prebuilt"],
     installable: true,
     sdk_version: "core_platform",
