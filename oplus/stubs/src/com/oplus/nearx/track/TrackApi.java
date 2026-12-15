@@ -61,6 +61,9 @@ public class TrackApi {
             StaticConfig config) {
     }
 
+    public static void m(boolean arg0) {
+    }
+
     public boolean init(Config config) {
         return false;
     }
