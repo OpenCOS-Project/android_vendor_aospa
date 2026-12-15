@@ -206,6 +206,80 @@ def patch_default_collections(first, second):
         raise ValueError(f"Review the default collection entry points for this donor: {total}")
 
 
+def patch_wifi_service_fallback(first, second):
+    default = "Landroid/net/wifi/IOplusWifiManager$Default;"
+    lookup = ("invoke-static {v0}, Landroid/net/wifi/IOplusWifiManager$Stub;->"
+              "asInterface(Landroid/os/IBinder;)Landroid/net/wifi/IOplusWifiManager;\n\n"
+              "    move-result-object v0\n\n    ")
+    for relative in ("android/net/wifi/OplusWifiManager.smali",
+                     "android/net/wifi/oplus/p2p/OplusWifiP2pManager.smali"):
+        path = first / relative
+        source = path.read_text()
+        pattern = re.compile(re.escape(lookup) + r"(iput-object v0, p0, L[^;]+;->mService:"
+                             r"Landroid/net/wifi/IOplusWifiManager;\n\n    \.line \d+\n"
+                             r"    return-void\n\.end method)")
+        source, replaced = pattern.subn(
+            lookup + "if-nez v0, :cond_wifi_service\n\n"
+            f"    new-instance v0, {default}\n\n"
+            f"    invoke-direct {{v0}}, {default}-><init>()V\n\n"
+            "    :cond_wifi_service\n    " + r"\1", source)
+        if replaced != 1:
+            raise ValueError(f"Unexpected wifi constructor in {path}: {replaced}")
+        path.write_text(source)
+
+    manager = first / "android/net/wifi/OplusWifiManager.smali"
+    source = manager.read_text()
+    start = source.index(".method public notifyBatteryInfoChanged(II)V")
+    end = source.index(".end method", start)
+    body = source[start:end]
+    original = ("    :try_start_0\n    iget-object v0, p0, "
+                "Landroid/net/wifi/OplusWifiManager;->mService:"
+                "Landroid/net/wifi/IOplusWifiManager;\n\n    if-nez v0, :cond_16\n")
+    if body.count(original) != 1:
+        raise ValueError("Unexpected notifyBatteryInfoChanged service check")
+    body = body.replace(original,
+                        "    :try_start_0\n    iget-object v0, p0, "
+                        "Landroid/net/wifi/OplusWifiManager;->mService:"
+                        "Landroid/net/wifi/IOplusWifiManager;\n\n"
+                        "    if-eqz v0, :cond_wifi_relookup\n\n"
+                        f"    instance-of v0, v0, {default}\n\n"
+                        "    if-eqz v0, :cond_16\n\n"
+                        "    :cond_wifi_relookup\n")
+    store = ("    iput-object v0, p0, Landroid/net/wifi/OplusWifiManager;->mService:"
+             "Landroid/net/wifi/IOplusWifiManager;\n")
+    if body.count(store) != 1:
+        raise ValueError("Unexpected notifyBatteryInfoChanged service store")
+    body = body.replace(store,
+                        "    if-eqz v0, :cond_wifi_battery\n\n" + store +
+                        "\n    :cond_wifi_battery\n")
+    manager.write_text(source[:start] + body + source[end:])
+
+
+def patch_default_arrays(first, second):
+    pattern = re.compile(
+        r"(^\.method [^\n]*\)(\[+(?:L[A-Za-z0-9/$]+;|[ZBCSIFJD]))\n"
+        r"(?:(?!^\.end method).)*?^    )const/4 (v\d+), 0x0\n(\n    return-object \3$)",
+        re.M | re.S)
+    total = 0
+    for root in (first, second):
+        for path in root.rglob("*.smali"):
+            if not path.name.endswith("$Default.smali"):
+                continue
+            source = path.read_text()
+
+            def replace(match):
+                return (match[1] + f"const/4 {match[3]}, 0x0\n\n"
+                        f"    new-array {match[3]}, {match[3]}, {match[2]}"
+                        + match[4])
+
+            source, replaced = pattern.subn(replace, source)
+            if replaced:
+                total += replaced
+                path.write_text(source)
+    if total != 50:
+        raise ValueError(f"Review the default array entry points for this donor: {total}")
+
+
 if __name__ == "__main__":
     parser = argparse.ArgumentParser()
     parser.add_argument("first", type=Path, help="Unmodified baksmali tree of oplus-framework.jar")
@@ -217,3 +291,5 @@ if __name__ == "__main__":
         patch_animators(args.first, args.second)
     patch_native_loads(args.first, args.second)
     patch_default_collections(args.first, args.second)
+    patch_wifi_service_fallback(args.first, args.second)
+    patch_default_arrays(args.first, args.second)
