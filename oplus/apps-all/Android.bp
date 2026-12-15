@@ -1,0 +1,2752 @@
+android_app_import {
+    enforce_uses_libs: false,
+    dex_preopt: {
+        enabled: false,
+    },
+    name: "OpenColor.com.heytap.browser",
+    apk: "apks/com.heytap.browser.apk",
+    certificate: "platform",
+    privileged: false,
+    overrides: ["Chrome64"],
+    optional_uses_libs: ["org.apache.http.legacy", "androidx.window.extensions", "androidx.window.sidecar"],
+    system_ext_specific: true,
+}
+
+android_app_import {
+    enforce_uses_libs: false,
+    dex_preopt: {
+        enabled: false,
+    },
+    name: "OpenColor.com.coloros.note",
+    apk: "apks/com.coloros.note.apk",
+    certificate: "platform",
+    privileged: false,
+    optional_uses_libs: ["androidx.window.extensions", "androidx.window.sidecar", "com.android.extensions.appfunctions"],
+    system_ext_specific: true,
+}
+
+android_app_import {
+    enforce_uses_libs: false,
+    dex_preopt: {
+        enabled: false,
+    },
+    name: "OpenColor.com.heytap.health",
+    apk: "apks/com.heytap.health.apk",
+    certificate: "platform",
+    privileged: false,
+    optional_uses_libs: ["org.apache.http.legacy", "vendor-oplus-hardware-cryptoeng-V1.0", "androidx.window.extensions", "androidx.window.sidecar"],
+    system_ext_specific: true,
+}
+
+android_app_import {
+    enforce_uses_libs: false,
+    dex_preopt: {
+        enabled: false,
+    },
+    name: "OpenColor.andes.oplus.documentsreader",
+    apk: "apks/andes.oplus.documentsreader.apk",
+    certificate: "platform",
+    privileged: false,
+    optional_uses_libs: ["androidx.window.extensions", "androidx.window.sidecar", "org.apache.http.legacy"],
+    system_ext_specific: true,
+}
+
+android_app_import {
+    enforce_uses_libs: false,
+    dex_preopt: {
+        enabled: false,
+    },
+    name: "OpenColor.com.oplus.keyboard",
+    apk: "apks/com.oplus.keyboard.apk",
+    certificate: "platform",
+    privileged: false,
+    overrides: ["LatinImeGoogle"],
+    optional_uses_libs: ["androidx.window.extensions", "androidx.window.sidecar", "org.apache.http.legacy"],
+    system_ext_specific: true,
+}
+
+android_app_import {
+    enforce_uses_libs: false,
+    dex_preopt: {
+        enabled: false,
+    },
+    name: "OpenColor.com.heytap.yoli",
+    apk: "apks/com.heytap.yoli.apk",
+    certificate: "platform",
+    privileged: false,
+    optional_uses_libs: ["org.apache.http.legacy", "androidx.window.extensions", "androidx.window.sidecar"],
+    system_ext_specific: true,
+}
+
+android_app_import {
+    enforce_uses_libs: false,
+    dex_preopt: {
+        enabled: false,
+    },
+    name: "OpenColor.com.coloros.calendar",
+    apk: "apks/com.coloros.calendar.apk",
+    certificate: "platform",
+    privileged: false,
+    overrides: ["CalendarGoogle"],
+    optional_uses_libs: ["vendor-oplus-hardware-cryptoeng-V1.0", "androidx.window.extensions", "androidx.window.sidecar"],
+    system_ext_specific: true,
+}
+
+android_app_import {
+    enforce_uses_libs: false,
+    dex_preopt: {
+        enabled: false,
+    },
+    name: "OpenColor.com.heytap.music",
+    apk: "apks/com.heytap.music.apk",
+    certificate: "platform",
+    privileged: false,
+    optional_uses_libs: ["org.apache.http.legacy", "androidx.window.extensions", "androidx.window.sidecar"],
+    system_ext_specific: true,
+}
+
+android_app_import {
+    enforce_uses_libs: false,
+    dex_preopt: {
+        enabled: false,
+    },
+    name: "OpenColor.com.coloros.weather2",
+    apk: "apks/com.coloros.weather2.apk",
+    certificate: "platform",
+    privileged: false,
+    optional_uses_libs: ["vendor-oplus-hardware-cryptoeng-V1.0", "androidx.window.extensions", "androidx.window.sidecar"],
+    system_ext_specific: true,
+}
+
+android_app_import {
+    enforce_uses_libs: false,
+    dex_preopt: {
+        enabled: false,
+    },
+    name: "OpenColor.com.coloros.soundrecorder",
+    apk: "apks/com.coloros.soundrecorder.apk",
+    certificate: "platform",
+    privileged: false,
+    optional_uses_libs: ["androidx.window.extensions", "androidx.window.sidecar", "org.apache.http.legacy"],
+    system_ext_specific: true,
+}
+
+android_app_import {
+    enforce_uses_libs: false,
+    dex_preopt: {
+        enabled: false,
+    },
+    name: "OpenColor.com.heytap.reader",
+    apk: "apks/com.heytap.reader.apk",
+    certificate: "platform",
+    privileged: false,
+    optional_uses_libs: ["org.apache.http.legacy", "androidx.window.extensions", "androidx.window.sidecar"],
+    system_ext_specific: true,
+}
+
+android_app_import {
+    enforce_uses_libs: false,
+    dex_preopt: {
+        enabled: false,
+    },
+    name: "OpenColor.com.oneplus.brickmode",
+    apk: "apks/com.oneplus.brickmode.apk",
+    certificate: "platform",
+    privileged: false,
+    optional_uses_libs: ["androidx.window.extensions", "androidx.window.sidecar", "vendor-oplus-hardware-cryptoeng-V1.0"],
+    system_ext_specific: true,
+}
+
+android_app_import {
+    enforce_uses_libs: false,
+    dex_preopt: {
+        enabled: false,
+    },
+    name: "OpenColor.com.coloros.accessibilityassistant",
+    apk: "apks/com.coloros.accessibilityassistant.apk",
+    certificate: "platform",
+    privileged: false,
+    overrides: ["AccessibilityMenu"],
+    optional_uses_libs: ["androidx.window.extensions", "androidx.window.sidecar"],
+    system_ext_specific: true,
+}
+
+android_app_import {
+    enforce_uses_libs: false,
+    dex_preopt: {
+        enabled: false,
+    },
+    name: "OpenColor.com.coloros.alarmclock",
+    apk: "apks/com.coloros.alarmclock.apk",
+    certificate: "platform",
+    privileged: false,
+    overrides: ["DeskClockGoogle"],
+    optional_uses_libs: ["androidx.window.extensions", "androidx.window.sidecar"],
+    system_ext_specific: true,
+}
+
+android_app_import {
+    enforce_uses_libs: false,
+    dex_preopt: {
+        enabled: false,
+    },
+    name: "OpenColor.com.oplus.consumerIRApp",
+    apk: "apks/com.oplus.consumerIRApp.apk",
+    certificate: "platform",
+    privileged: false,
+    optional_uses_libs: ["androidx.window.extensions", "androidx.window.sidecar"],
+    system_ext_specific: true,
+}
+
+android_app_import {
+    enforce_uses_libs: false,
+    dex_preopt: {
+        enabled: false,
+    },
+    name: "OpenColor.com.coloros.floatassistant",
+    apk: "apks/com.coloros.floatassistant.apk",
+    certificate: "platform",
+    privileged: false,
+    optional_uses_libs: ["androidx.window.extensions", "androidx.window.sidecar"],
+    system_ext_specific: true,
+}
+
+android_app_import {
+    enforce_uses_libs: false,
+    dex_preopt: {
+        enabled: false,
+    },
+    name: "OpenColor.com.coloros.sharescreen",
+    apk: "apks/com.coloros.sharescreen.apk",
+    certificate: "platform",
+    privileged: false,
+    optional_uses_libs: ["androidx.window.extensions", "androidx.window.sidecar"],
+    system_ext_specific: true,
+}
+
+android_app_import {
+    enforce_uses_libs: false,
+    dex_preopt: {
+        enabled: false,
+    },
+    name: "OpenColor.com.coloros.childrenspace",
+    apk: "apks/com.coloros.childrenspace.apk",
+    certificate: "platform",
+    privileged: false,
+    optional_uses_libs: ["androidx.window.extensions", "androidx.window.sidecar"],
+    system_ext_specific: true,
+}
+
+android_app_import {
+    enforce_uses_libs: false,
+    dex_preopt: {
+        enabled: false,
+    },
+    name: "OpenColor.com.oplus.melody",
+    apk: "apks/com.oplus.melody.apk",
+    certificate: "platform",
+    privileged: false,
+    optional_uses_libs: ["androidx.window.extensions", "androidx.window.sidecar"],
+    system_ext_specific: true,
+}
+
+android_app_import {
+    enforce_uses_libs: false,
+    dex_preopt: {
+        enabled: false,
+    },
+    name: "OpenColor.com.coloros.operationManual",
+    apk: "apks/com.coloros.operationManual.apk",
+    certificate: "platform",
+    privileged: false,
+    optional_uses_libs: ["org.apache.http.legacy", "androidx.window.extensions", "androidx.window.sidecar"],
+    system_ext_specific: true,
+}
+
+android_app_import {
+    enforce_uses_libs: false,
+    dex_preopt: {
+        enabled: false,
+    },
+    name: "OpenColor.com.coloros.shortcuts",
+    apk: "apks/com.coloros.shortcuts.apk",
+    certificate: "platform",
+    privileged: false,
+    optional_uses_libs: ["androidx.window.extensions", "androidx.window.sidecar"],
+    system_ext_specific: true,
+}
+
+android_app_import {
+    enforce_uses_libs: false,
+    dex_preopt: {
+        enabled: false,
+    },
+    name: "OpenColor.com.coloros.smartsidebar",
+    apk: "apks/com.coloros.smartsidebar.apk",
+    certificate: "platform",
+    privileged: false,
+    optional_uses_libs: ["androidx.window.extensions", "androidx.window.sidecar", "org.apache.http.legacy"],
+    system_ext_specific: true,
+}
+
+android_app_import {
+    enforce_uses_libs: false,
+    dex_preopt: {
+        enabled: false,
+    },
+    name: "OpenColor.com.coloros.calculator",
+    apk: "apks/com.coloros.calculator.apk",
+    certificate: "platform",
+    privileged: false,
+    overrides: ["CalculatorGoogle"],
+    optional_uses_libs: ["androidx.window.extensions", "androidx.window.sidecar"],
+    system_ext_specific: true,
+}
+
+android_app_import {
+    enforce_uses_libs: false,
+    dex_preopt: {
+        enabled: false,
+    },
+    name: "OpenColor.com.coloros.digitalwellbeing",
+    apk: "apks/com.coloros.digitalwellbeing.apk",
+    certificate: "platform",
+    privileged: false,
+    overrides: ["Wellbeing"],
+    optional_uses_libs: ["vendor-oplus-hardware-cryptoeng-V1.0", "androidx.window.extensions", "androidx.window.sidecar"],
+    system_ext_specific: true,
+}
+
+android_app_import {
+    enforce_uses_libs: false,
+    dex_preopt: {
+        enabled: false,
+    },
+    name: "OpenColor.com.oplus.tips",
+    apk: "apks/com.oplus.tips.apk",
+    certificate: "platform",
+    privileged: false,
+    optional_uses_libs: ["androidx.window.extensions", "androidx.window.sidecar"],
+    system_ext_specific: true,
+}
+
+android_app_import {
+    enforce_uses_libs: false,
+    dex_preopt: {
+        enabled: false,
+    },
+    name: "OpenColor.com.coloros.karaoke",
+    apk: "apks/com.coloros.karaoke.apk",
+    certificate: "platform",
+    privileged: false,
+    optional_uses_libs: ["androidx.window.extensions", "androidx.window.sidecar"],
+    system_ext_specific: true,
+}
+
+android_app_import {
+    enforce_uses_libs: false,
+    dex_preopt: {
+        enabled: false,
+    },
+    name: "OpenColor.com.coloros.scenemode",
+    apk: "apks/com.coloros.scenemode.apk",
+    certificate: "platform",
+    privileged: false,
+    optional_uses_libs: ["androidx.window.extensions", "androidx.window.sidecar"],
+    system_ext_specific: true,
+}
+
+android_app_import {
+    enforce_uses_libs: false,
+    dex_preopt: {
+        enabled: false,
+    },
+    name: "OpenColor.com.oplus.riderMode",
+    apk: "apks/com.oplus.riderMode.apk",
+    certificate: "platform",
+    privileged: false,
+    optional_uses_libs: ["androidx.window.extensions", "androidx.window.sidecar"],
+    system_ext_specific: true,
+}
+
+android_app_import {
+    enforce_uses_libs: false,
+    dex_preopt: {
+        enabled: false,
+    },
+    name: "OpenColor.com.coloros.compass2",
+    apk: "apks/com.coloros.compass2.apk",
+    certificate: "platform",
+    privileged: false,
+    optional_uses_libs: ["androidx.window.extensions", "androidx.window.sidecar"],
+    system_ext_specific: true,
+}
+
+android_app_import {
+    enforce_uses_libs: false,
+    dex_preopt: {
+        enabled: false,
+    },
+    name: "OpenColor.com.oplus.smartmediacontroller",
+    apk: "apks/com.oplus.smartmediacontroller.apk",
+    certificate: "platform",
+    privileged: false,
+    optional_uses_libs: ["androidx.window.extensions", "androidx.window.sidecar"],
+    system_ext_specific: true,
+}
+
+android_app_import {
+    enforce_uses_libs: false,
+    dex_preopt: {
+        enabled: false,
+    },
+    name: "OpenColor.com.coloros.gallery3d",
+    apk: "apks/com.coloros.gallery3d.apk",
+    certificate: "platform",
+    privileged: true,
+    overrides: ["Photos"],
+    optional_uses_libs: ["androidx.window.extensions", "androidx.window.sidecar", "com.android.extensions.appfunctions", "vendor-oplus-hardware-cryptoeng-V1.0", "org.apache.http.legacy"],
+    system_ext_specific: true,
+}
+
+android_app_import {
+    enforce_uses_libs: false,
+    dex_preopt: {
+        enabled: false,
+    },
+    name: "OpenColor.com.oplus.games",
+    apk: "apks/com.oplus.games.apk",
+    certificate: "platform",
+    privileged: true,
+    optional_uses_libs: ["org.apache.http.legacy", "androidx.window.extensions", "androidx.window.sidecar"],
+    system_ext_specific: true,
+}
+
+android_app_import {
+    enforce_uses_libs: false,
+    dex_preopt: {
+        enabled: false,
+    },
+    name: "OpenColor.com.oplus.wallpapers",
+    apk: "apks/com.oplus.wallpapers.apk",
+    certificate: "platform",
+    privileged: true,
+    overrides: ["ThemePicker", "ParanoidPapers", "Abstruct"],
+    optional_uses_libs: ["androidx.window.extensions", "androidx.window.sidecar", "vendor-oplus-hardware-cryptoeng-V1.0", "org.apache.http.legacy"],
+    system_ext_specific: true,
+}
+
+android_app_import {
+    enforce_uses_libs: false,
+    dex_preopt: {
+        enabled: false,
+    },
+    name: "OpenColor.com.oplus.linker",
+    apk: "apks/com.oplus.linker.apk",
+    certificate: "platform",
+    privileged: true,
+    optional_uses_libs: ["com.android.extensions.appfunctions", "androidx.window.extensions", "androidx.window.sidecar"],
+    system_ext_specific: true,
+}
+
+android_app_import {
+    enforce_uses_libs: false,
+    dex_preopt: {
+        enabled: false,
+    },
+    name: "OpenColor.com.coloros.phonemanager",
+    apk: "apks/com.coloros.phonemanager.apk",
+    certificate: "platform",
+    privileged: true,
+    overrides: ["StorageManager", "Flipendo"],
+    optional_uses_libs: ["org.apache.http.legacy", "androidx.window.extensions", "androidx.window.sidecar"],
+    system_ext_specific: true,
+}
+
+android_app_import {
+    enforce_uses_libs: false,
+    dex_preopt: {
+        enabled: false,
+    },
+    name: "OpenColor.com.oplus.remotecontrol",
+    apk: "apks/com.oplus.remotecontrol.apk",
+    certificate: "platform",
+    privileged: true,
+    optional_uses_libs: ["androidx.window.extensions", "androidx.window.sidecar"],
+    system_ext_specific: true,
+}
+
+android_app_import {
+    enforce_uses_libs: false,
+    dex_preopt: {
+        enabled: false,
+    },
+    name: "OpenColor.com.oplus.screenshot",
+    apk: "apks/com.oplus.screenshot.apk",
+    certificate: "platform",
+    privileged: true,
+    optional_uses_libs: ["androidx.window.extensions", "androidx.window.sidecar"],
+    system_ext_specific: true,
+}
+
+android_app_import {
+    enforce_uses_libs: false,
+    dex_preopt: {
+        enabled: false,
+    },
+    name: "OpenColor.com.oplus.ocar",
+    apk: "apks/com.oplus.ocar.apk",
+    certificate: "platform",
+    privileged: true,
+    optional_uses_libs: ["androidx.window.extensions", "androidx.window.sidecar"],
+    system_ext_specific: true,
+}
+
+android_app_import {
+    enforce_uses_libs: false,
+    dex_preopt: {
+        enabled: false,
+    },
+    name: "OpenColor.com.coloros.codebook",
+    apk: "apks/com.coloros.codebook.apk",
+    certificate: "platform",
+    privileged: true,
+    optional_uses_libs: ["vendor-oplus-hardware-cryptoeng-V1.0", "androidx.window.extensions", "androidx.window.sidecar"],
+    system_ext_specific: true,
+}
+
+android_app_import {
+    enforce_uses_libs: false,
+    dex_preopt: {
+        enabled: false,
+    },
+    name: "OpenColor.com.oplus.upgradeguide",
+    apk: "apks/com.oplus.upgradeguide.apk",
+    certificate: "platform",
+    privileged: true,
+    optional_uses_libs: ["androidx.window.extensions", "androidx.window.sidecar"],
+    system_ext_specific: true,
+}
+
+android_app_import {
+    enforce_uses_libs: false,
+    dex_preopt: {
+        enabled: false,
+    },
+    name: "OpenColor.com.oplus.devicehub",
+    apk: "apks/com.oplus.devicehub.apk",
+    certificate: "platform",
+    privileged: true,
+    optional_uses_libs: ["androidx.window.extensions", "androidx.window.sidecar"],
+    system_ext_specific: true,
+}
+
+android_app_import {
+    enforce_uses_libs: false,
+    dex_preopt: {
+        enabled: false,
+    },
+    name: "OpenColor.com.coloros.gamesettings",
+    apk: "apks/com.coloros.gamesettings.apk",
+    certificate: "platform",
+    privileged: true,
+    optional_uses_libs: ["androidx.window.extensions", "androidx.window.sidecar"],
+    system_ext_specific: true,
+}
+
+android_app_import {
+    enforce_uses_libs: false,
+    dex_preopt: {
+        enabled: false,
+    },
+    name: "OpenColor.com.coloros.oshare",
+    apk: "apks/com.coloros.oshare.apk",
+    certificate: "platform",
+    privileged: true,
+    optional_uses_libs: ["vendor-oplus-hardware-cryptoeng-V1.0", "androidx.window.extensions", "androidx.window.sidecar"],
+    system_ext_specific: true,
+}
+
+android_app_import {
+    enforce_uses_libs: false,
+    dex_preopt: {
+        enabled: false,
+    },
+    name: "OpenColor.com.coloros.video",
+    apk: "apks/com.coloros.video.apk",
+    certificate: "platform",
+    privileged: true,
+    optional_uses_libs: ["androidx.window.extensions", "androidx.window.sidecar"],
+    system_ext_specific: true,
+}
+
+android_app_import {
+    enforce_uses_libs: false,
+    dex_preopt: {
+        enabled: false,
+    },
+    name: "OpenColor.com.oplus.sos",
+    apk: "apks/com.oplus.sos.apk",
+    certificate: "platform",
+    privileged: true,
+    overrides: ["EmergencyInfo"],
+    optional_uses_libs: ["org.apache.http.legacy", "androidx.window.extensions", "androidx.window.sidecar"],
+    system_ext_specific: true,
+}
+
+android_app_import {
+    enforce_uses_libs: false,
+    dex_preopt: {
+        enabled: false,
+    },
+    name: "OpenColor.com.oplus.contentportal",
+    apk: "apks/com.oplus.contentportal.apk",
+    certificate: "platform",
+    privileged: true,
+    optional_uses_libs: ["androidx.window.extensions", "androidx.window.sidecar"],
+    system_ext_specific: true,
+}
+
+android_app_import {
+    enforce_uses_libs: false,
+    dex_preopt: {
+        enabled: false,
+    },
+    name: "OpenColor.com.oplus.cast",
+    apk: "apks/com.oplus.cast.apk",
+    certificate: "platform",
+    privileged: true,
+    optional_uses_libs: ["org.apache.http.legacy", "androidx.window.extensions", "androidx.window.sidecar"],
+    system_ext_specific: true,
+}
+
+android_app_import {
+    enforce_uses_libs: false,
+    dex_preopt: {
+        enabled: false,
+    },
+    name: "OpenColor.com.coloros.systemclone",
+    apk: "apks/com.coloros.systemclone.apk",
+    certificate: "platform",
+    privileged: true,
+    optional_uses_libs: ["androidx.window.extensions", "androidx.window.sidecar"],
+    system_ext_specific: true,
+}
+
+android_app_import {
+    enforce_uses_libs: false,
+    dex_preopt: {
+        enabled: false,
+    },
+    name: "OpenColor.com.oplus.screenrecorder",
+    apk: "apks/com.oplus.screenrecorder.apk",
+    certificate: "platform",
+    privileged: true,
+    optional_uses_libs: ["androidx.window.extensions", "androidx.window.sidecar"],
+    system_ext_specific: true,
+}
+
+android_app_import {
+    enforce_uses_libs: false,
+    dex_preopt: {
+        enabled: false,
+    },
+    name: "OpenColor.com.coloros.lockassistant",
+    apk: "apks/com.coloros.lockassistant.apk",
+    certificate: "platform",
+    privileged: true,
+    optional_uses_libs: ["org.apache.http.legacy", "androidx.window.extensions", "androidx.window.sidecar"],
+    system_ext_specific: true,
+}
+
+android_app_import {
+    enforce_uses_libs: false,
+    dex_preopt: {
+        enabled: false,
+    },
+    name: "OpenColor.com.oplus.stdsp",
+    apk: "apks/com.oplus.stdsp.apk",
+    certificate: "platform",
+    privileged: false,
+    optional_uses_libs: ["androidx.window.extensions", "androidx.window.sidecar"],
+    system_ext_specific: true,
+}
+
+android_app_import {
+    enforce_uses_libs: false,
+    dex_preopt: {
+        enabled: false,
+    },
+    name: "OpenColor.com.heytap.accessory",
+    apk: "apks/com.heytap.accessory.apk",
+    certificate: "platform",
+    privileged: true,
+    optional_uses_libs: ["vendor-oplus-hardware-cryptoeng-V1.0", "androidx.window.extensions", "androidx.window.sidecar"],
+    system_ext_specific: true,
+}
+
+android_app_import {
+    enforce_uses_libs: false,
+    dex_preopt: {
+        enabled: false,
+    },
+    name: "OpenColor.com.oplus.matrix",
+    apk: "apks/com.oplus.matrix.apk",
+    certificate: "platform",
+    privileged: false,
+    optional_uses_libs: ["vendor-oplus-hardware-cryptoeng-V1.0", "androidx.window.extensions", "androidx.window.sidecar"],
+    system_ext_specific: true,
+}
+
+android_app_import {
+    enforce_uses_libs: false,
+    dex_preopt: {
+        enabled: false,
+    },
+    name: "OpenColor.com.oplus.aod",
+    apk: "apks/com.oplus.aod.apk",
+    certificate: "platform",
+    privileged: false,
+    optional_uses_libs: ["com.android.extensions.appfunctions", "androidx.window.extensions", "androidx.window.sidecar"],
+    system_ext_specific: true,
+}
+
+android_app_import {
+    enforce_uses_libs: false,
+    dex_preopt: {
+        enabled: false,
+    },
+    name: "OpenColor.com.heytap.colorfulengine",
+    apk: "apks/com.heytap.colorfulengine.apk",
+    certificate: "platform",
+    privileged: true,
+    optional_uses_libs: ["androidx.window.extensions", "androidx.window.sidecar"],
+    system_ext_specific: true,
+}
+
+android_app_import {
+    enforce_uses_libs: false,
+    dex_preopt: {
+        enabled: false,
+    },
+    name: "OpenColor.com.oplus.logtrial",
+    apk: "apks/com.oplus.logtrial.apk",
+    certificate: "platform",
+    privileged: false,
+    optional_uses_libs: ["androidx.window.extensions", "androidx.window.sidecar"],
+    system_ext_specific: true,
+}
+
+android_app_import {
+    enforce_uses_libs: false,
+    dex_preopt: {
+        enabled: false,
+    },
+    name: "OpenColor.com.oplus.gleanerservice",
+    apk: "apks/com.oplus.gleanerservice.apk",
+    certificate: "platform",
+    privileged: false,
+    optional_uses_libs: ["androidx.window.extensions", "androidx.window.sidecar"],
+    system_ext_specific: true,
+}
+
+android_app_import {
+    enforce_uses_libs: false,
+    dex_preopt: {
+        enabled: false,
+    },
+    name: "OpenColor.com.oplus.engineercamera",
+    apk: "apks/com.oplus.engineercamera.apk",
+    certificate: "platform",
+    privileged: false,
+    optional_uses_libs: ["androidx.window.extensions", "androidx.window.sidecar"],
+    system_ext_specific: true,
+}
+
+android_app_import {
+    enforce_uses_libs: false,
+    dex_preopt: {
+        enabled: false,
+    },
+    name: "OpenColor.com.coloros.mapcom.frame",
+    apk: "apks/com.coloros.mapcom.frame.apk",
+    certificate: "platform",
+    privileged: false,
+    system_ext_specific: true,
+}
+
+android_app_import {
+    enforce_uses_libs: false,
+    dex_preopt: {
+        enabled: false,
+    },
+    name: "OpenColor.com.oplus.postmanservice",
+    apk: "apks/com.oplus.postmanservice.apk",
+    certificate: "platform",
+    privileged: false,
+    optional_uses_libs: ["vendor-oplus-hardware-cryptoeng-V1.0", "vendor.oplus.hardware.charger-V1", "org.apache.http.legacy", "androidx.window.extensions", "androidx.window.sidecar"],
+    system_ext_specific: true,
+}
+
+android_app_import {
+    enforce_uses_libs: false,
+    dex_preopt: {
+        enabled: false,
+    },
+    name: "OpenColor.com.android.wallpaper.livepicker",
+    apk: "apks/com.android.wallpaper.livepicker.apk",
+    certificate: "platform",
+    privileged: false,
+    overrides: ["LiveWallpapersPicker"],
+    optional_uses_libs: ["androidx.window.extensions", "androidx.window.sidecar"],
+    system_ext_specific: true,
+}
+
+android_app_import {
+    enforce_uses_libs: false,
+    dex_preopt: {
+        enabled: false,
+    },
+    name: "OpenColor.com.oplus.location",
+    apk: "apks/com.oplus.location.apk",
+    certificate: "platform",
+    privileged: false,
+    uses_libs: ["com.android.location.provider"],
+    optional_uses_libs: ["androidx.window.extensions", "androidx.window.sidecar"],
+    system_ext_specific: true,
+}
+
+android_app_import {
+    enforce_uses_libs: false,
+    dex_preopt: {
+        enabled: false,
+    },
+    name: "OpenColor.com.oplus.beaconlink",
+    apk: "apks/com.oplus.beaconlink.apk",
+    certificate: "platform",
+    privileged: false,
+    optional_uses_libs: ["androidx.window.extensions", "androidx.window.sidecar", "vendor-oplus-hardware-cryptoeng-V1.0"],
+    system_ext_specific: true,
+}
+
+android_app_import {
+    enforce_uses_libs: false,
+    dex_preopt: {
+        enabled: false,
+    },
+    name: "OpenColor.com.oplus.gesture",
+    apk: "apks/com.oplus.gesture.apk",
+    certificate: "platform",
+    privileged: false,
+    optional_uses_libs: ["com.android.extensions.appfunctions", "androidx.window.extensions", "androidx.window.sidecar"],
+    system_ext_specific: true,
+}
+
+android_app_import {
+    enforce_uses_libs: false,
+    dex_preopt: {
+        enabled: false,
+    },
+    name: "OpenColor.com.oplus.dfs",
+    apk: "apks/com.oplus.dfs.apk",
+    certificate: "platform",
+    privileged: true,
+    optional_uses_libs: ["androidx.window.extensions", "androidx.window.sidecar"],
+    system_ext_specific: true,
+}
+
+android_app_import {
+    enforce_uses_libs: false,
+    dex_preopt: {
+        enabled: false,
+    },
+    name: "OpenColor.com.oplus.battery",
+    apk: "apks/com.oplus.battery.apk",
+    certificate: "platform",
+    privileged: false,
+    optional_uses_libs: ["androidx.window.extensions", "androidx.window.sidecar", "vendor-oplus-hardware-cryptoeng-V1.0"],
+    system_ext_specific: true,
+}
+
+android_app_import {
+    enforce_uses_libs: false,
+    dex_preopt: {
+        enabled: false,
+    },
+    name: "OpenColor.com.oplus.colorx",
+    apk: "apks/com.oplus.colorx.apk",
+    certificate: "platform",
+    privileged: false,
+    system_ext_specific: true,
+}
+
+android_app_import {
+    enforce_uses_libs: false,
+    dex_preopt: {
+        enabled: false,
+    },
+    name: "OpenColor.com.oplus.ota",
+    apk: "apks/com.oplus.ota.apk",
+    certificate: "platform",
+    privileged: false,
+    optional_uses_libs: ["org.apache.http.legacy", "vendor-oplus-hardware-cryptoeng-V1.0", "androidx.window.extensions", "androidx.window.sidecar"],
+    system_ext_specific: true,
+}
+
+android_app_import {
+    enforce_uses_libs: false,
+    dex_preopt: {
+        enabled: false,
+    },
+    name: "OpenColor.com.heytap.opluscarlink",
+    apk: "apks/com.heytap.opluscarlink.apk",
+    certificate: "platform",
+    privileged: false,
+    optional_uses_libs: ["androidx.window.extensions", "androidx.window.sidecar"],
+    system_ext_specific: true,
+}
+
+android_app_import {
+    enforce_uses_libs: false,
+    dex_preopt: {
+        enabled: false,
+    },
+    name: "OpenColor.com.oplus.engineernetwork",
+    apk: "apks/com.oplus.engineernetwork.apk",
+    certificate: "platform",
+    privileged: false,
+    optional_uses_libs: ["qti-telephony-utils", "androidx.window.extensions", "androidx.window.sidecar"],
+    system_ext_specific: true,
+}
+
+android_app_import {
+    enforce_uses_libs: false,
+    dex_preopt: {
+        enabled: false,
+    },
+    name: "OpenColor.com.oplus.exsystemservice",
+    apk: "apks/com.oplus.exsystemservice.apk",
+    certificate: "platform",
+    privileged: true,
+    optional_uses_libs: ["vendor-oplus-hardware-cryptoeng-V1.0", "androidx.window.extensions", "androidx.window.sidecar"],
+    system_ext_specific: true,
+}
+
+android_app_import {
+    enforce_uses_libs: false,
+    dex_preopt: {
+        enabled: false,
+    },
+    name: "OpenColor.com.oplus.wirelesssettings",
+    apk: "apks/com.oplus.wirelesssettings.apk",
+    certificate: "platform",
+    privileged: true,
+    optional_uses_libs: ["com.nxp.nfc.nq", "com.android.extensions.appfunctions", "androidx.window.extensions", "androidx.window.sidecar"],
+    system_ext_specific: true,
+}
+
+android_app_import {
+    enforce_uses_libs: false,
+    dex_preopt: {
+        enabled: false,
+    },
+    name: "OpenColor.com.oplus.uxdesign",
+    apk: "apks/com.oplus.uxdesign.apk",
+    certificate: "platform",
+    privileged: false,
+    optional_uses_libs: ["com.android.extensions.appfunctions", "androidx.window.extensions", "androidx.window.sidecar"],
+    system_ext_specific: true,
+}
+
+android_app_import {
+    enforce_uses_libs: false,
+    dex_preopt: {
+        enabled: false,
+    },
+    name: "OpenColor.com.oplus.securitypermission",
+    apk: "apks/com.oplus.securitypermission.apk",
+    certificate: "platform",
+    privileged: false,
+    optional_uses_libs: ["androidx.window.extensions", "androidx.window.sidecar", "vendor-oplus-hardware-cryptoeng-V1.0"],
+    system_ext_specific: true,
+}
+
+android_app_import {
+    enforce_uses_libs: false,
+    dex_preopt: {
+        enabled: false,
+    },
+    name: "OpenColor.com.oplus.encryption",
+    apk: "apks/com.oplus.encryption.apk",
+    certificate: "platform",
+    privileged: false,
+    optional_uses_libs: ["androidx.window.extensions", "androidx.window.sidecar"],
+    system_ext_specific: true,
+}
+
+android_app_import {
+    enforce_uses_libs: false,
+    dex_preopt: {
+        enabled: false,
+    },
+    name: "OpenColor.com.oplus.trafficmonitor",
+    apk: "apks/com.oplus.trafficmonitor.apk",
+    certificate: "platform",
+    privileged: true,
+    uses_libs: ["org.apache.http.legacy"],
+    optional_uses_libs: ["androidx.window.extensions", "androidx.window.sidecar", "com.android.extensions.appfunctions"],
+    system_ext_specific: true,
+}
+
+android_app_import {
+    enforce_uses_libs: false,
+    dex_preopt: {
+        enabled: false,
+    },
+    name: "OpenColor.com.oplus.engineermode",
+    apk: "apks/com.oplus.engineermode.apk",
+    certificate: "platform",
+    privileged: false,
+    optional_uses_libs: ["vendor-oplus-hardware-cryptoeng-V1.0", "qti-telephony-utils", "androidx.window.extensions", "androidx.window.sidecar"],
+    system_ext_specific: true,
+}
+
+android_app_import {
+    enforce_uses_libs: false,
+    dex_preopt: {
+        enabled: false,
+    },
+    name: "OpenColor.com.oplus.viewtalk",
+    apk: "apks/com.oplus.viewtalk.apk",
+    certificate: "platform",
+    privileged: false,
+    optional_uses_libs: ["vendor-oplus-hardware-cryptoeng-V1.0", "androidx.window.extensions", "androidx.window.sidecar", "org.apache.http.legacy"],
+    system_ext_specific: true,
+}
+
+android_app_import {
+    enforce_uses_libs: false,
+    dex_preopt: {
+        enabled: false,
+    },
+    name: "OpenColor.com.oplus.notificationmanager",
+    apk: "apks/com.oplus.notificationmanager.apk",
+    certificate: "platform",
+    privileged: false,
+    optional_uses_libs: ["androidx.window.extensions", "androidx.window.sidecar", "com.android.extensions.appfunctions"],
+    system_ext_specific: true,
+}
+
+android_app_import {
+    enforce_uses_libs: false,
+    dex_preopt: {
+        enabled: false,
+    },
+    name: "OpenColor.com.oplus.uiengine",
+    apk: "apks/com.oplus.uiengine.apk",
+    certificate: "platform",
+    privileged: false,
+    system_ext_specific: true,
+}
+
+android_app_import {
+    enforce_uses_libs: false,
+    dex_preopt: {
+        enabled: false,
+    },
+    name: "OpenColor.com.coloros.weather.service",
+    apk: "apks/com.coloros.weather.service.apk",
+    certificate: "platform",
+    privileged: false,
+    optional_uses_libs: ["vendor-oplus-hardware-cryptoeng-V1.0", "androidx.window.extensions", "androidx.window.sidecar"],
+    system_ext_specific: true,
+}
+
+android_app_import {
+    enforce_uses_libs: false,
+    dex_preopt: {
+        enabled: false,
+    },
+    name: "OpenColor.com.oplus.eyeprotect",
+    apk: "apks/com.oplus.eyeprotect.apk",
+    certificate: "platform",
+    privileged: false,
+    optional_uses_libs: ["androidx.window.extensions", "androidx.window.sidecar", "com.android.extensions.appfunctions"],
+    system_ext_specific: true,
+}
+
+android_app_import {
+    enforce_uses_libs: false,
+    dex_preopt: {
+        enabled: false,
+    },
+    name: "OpenColor.com.coloros.securepay",
+    apk: "apks/com.coloros.securepay.apk",
+    certificate: "platform",
+    privileged: false,
+    optional_uses_libs: ["androidx.window.extensions", "androidx.window.sidecar"],
+    system_ext_specific: true,
+}
+
+android_app_import {
+    enforce_uses_libs: false,
+    dex_preopt: {
+        enabled: false,
+    },
+    name: "OpenColor.com.oplus.framework.network.drs",
+    apk: "apks/com.oplus.framework.network.drs.apk",
+    certificate: "platform",
+    privileged: true,
+    optional_uses_libs: ["vendor-oplus-hardware-cryptoeng-V1.0", "org.apache.http.legacy"],
+    system_ext_specific: true,
+}
+
+android_app_import {
+    enforce_uses_libs: false,
+    dex_preopt: {
+        enabled: false,
+    },
+    name: "OpenColor.com.oplus.cosa",
+    apk: "apks/com.oplus.cosa.apk",
+    certificate: "platform",
+    privileged: false,
+    optional_uses_libs: ["androidx.window.extensions", "androidx.window.sidecar"],
+    system_ext_specific: true,
+}
+
+android_app_import {
+    enforce_uses_libs: false,
+    dex_preopt: {
+        enabled: false,
+    },
+    name: "OpenColor.com.oplus.wifibackuprestore",
+    apk: "apks/com.oplus.wifibackuprestore.apk",
+    certificate: "platform",
+    privileged: false,
+    optional_uses_libs: ["androidx.window.extensions", "androidx.window.sidecar"],
+    system_ext_specific: true,
+}
+
+android_app_import {
+    enforce_uses_libs: false,
+    dex_preopt: {
+        enabled: false,
+    },
+    name: "OpenColor.com.oplus.vdc",
+    apk: "apks/com.oplus.vdc.apk",
+    certificate: "platform",
+    privileged: true,
+    optional_uses_libs: ["androidx.window.extensions", "androidx.window.sidecar"],
+    system_ext_specific: true,
+}
+
+android_app_import {
+    enforce_uses_libs: false,
+    dex_preopt: {
+        enabled: false,
+    },
+    name: "OpenColor.com.oplus.cardigitalkey",
+    apk: "apks/com.oplus.cardigitalkey.apk",
+    certificate: "platform",
+    privileged: false,
+    optional_uses_libs: ["vendor-oplus-hardware-cryptoeng-V1.0", "androidx.window.extensions", "androidx.window.sidecar"],
+    system_ext_specific: true,
+}
+
+android_app_import {
+    enforce_uses_libs: false,
+    dex_preopt: {
+        enabled: false,
+    },
+    name: "OpenColor.com.oplus.thirdkit",
+    apk: "apks/com.oplus.thirdkit.apk",
+    certificate: "platform",
+    privileged: true,
+    optional_uses_libs: ["androidx.window.extensions", "androidx.window.sidecar"],
+    system_ext_specific: true,
+}
+
+android_app_import {
+    enforce_uses_libs: false,
+    dex_preopt: {
+        enabled: false,
+    },
+    name: "OpenColor.com.oplus.sau",
+    apk: "apks/com.oplus.sau.apk",
+    certificate: "platform",
+    privileged: false,
+    optional_uses_libs: ["org.apache.http.legacy", "qti-telephony-utils", "androidx.window.extensions", "androidx.window.sidecar"],
+    system_ext_specific: true,
+}
+
+android_app_import {
+    enforce_uses_libs: false,
+    dex_preopt: {
+        enabled: false,
+    },
+    name: "OpenColor.com.oplus.pscanvas",
+    apk: "apks/com.oplus.pscanvas.apk",
+    certificate: "platform",
+    privileged: false,
+    optional_uses_libs: ["androidx.window.extensions", "androidx.window.sidecar"],
+    system_ext_specific: true,
+}
+
+android_app_import {
+    enforce_uses_libs: false,
+    dex_preopt: {
+        enabled: false,
+    },
+    name: "OpenColor.com.oplus.locationproxy",
+    apk: "apks/com.oplus.locationproxy.apk",
+    certificate: "platform",
+    privileged: false,
+    system_ext_specific: true,
+}
+
+android_app_import {
+    enforce_uses_libs: false,
+    dex_preopt: {
+        enabled: false,
+    },
+    name: "OpenColor.com.oplus.ndsf",
+    apk: "apks/com.oplus.ndsf.apk",
+    certificate: "platform",
+    privileged: true,
+    optional_uses_libs: ["vendor-oplus-hardware-cryptoeng-V1.0", "androidx.window.extensions", "androidx.window.sidecar"],
+    system_ext_specific: true,
+}
+
+android_app_import {
+    enforce_uses_libs: false,
+    dex_preopt: {
+        enabled: false,
+    },
+    name: "OpenColor.com.oplus.mediaturbo",
+    apk: "apks/com.oplus.mediaturbo.apk",
+    certificate: "platform",
+    privileged: true,
+    optional_uses_libs: ["androidx.window.extensions", "androidx.window.sidecar"],
+    system_ext_specific: true,
+}
+
+android_app_import {
+    enforce_uses_libs: false,
+    dex_preopt: {
+        enabled: false,
+    },
+    name: "OpenColor.com.coloros.smartlock",
+    apk: "apks/com.coloros.smartlock.apk",
+    certificate: "platform",
+    privileged: false,
+    optional_uses_libs: ["androidx.window.extensions", "androidx.window.sidecar"],
+    system_ext_specific: true,
+}
+
+android_app_import {
+    enforce_uses_libs: false,
+    dex_preopt: {
+        enabled: false,
+    },
+    name: "OpenColor.com.coloros.ocs.opencapabilityservice",
+    apk: "apks/com.coloros.ocs.opencapabilityservice.apk",
+    certificate: "platform",
+    privileged: false,
+    optional_uses_libs: ["androidx.window.extensions", "androidx.window.sidecar"],
+    system_ext_specific: true,
+}
+
+android_app_import {
+    enforce_uses_libs: false,
+    dex_preopt: {
+        enabled: false,
+    },
+    name: "OpenColor.com.coloros.securityguard",
+    apk: "apks/com.coloros.securityguard.apk",
+    certificate: "platform",
+    privileged: true,
+    optional_uses_libs: ["vendor-oplus-hardware-cryptoeng-V1.0"],
+    system_ext_specific: true,
+}
+
+android_app_import {
+    enforce_uses_libs: false,
+    dex_preopt: {
+        enabled: false,
+    },
+    name: "OpenColor.com.oplus.multiapp",
+    apk: "apks/com.oplus.multiapp.apk",
+    certificate: "platform",
+    privileged: false,
+    optional_uses_libs: ["androidx.window.extensions", "androidx.window.sidecar", "com.android.extensions.appfunctions"],
+    system_ext_specific: true,
+}
+
+android_app_import {
+    enforce_uses_libs: false,
+    dex_preopt: {
+        enabled: false,
+    },
+    name: "OpenColor.com.oplus.olc",
+    apk: "apks/com.oplus.olc.apk",
+    certificate: "platform",
+    privileged: false,
+    system_ext_specific: true,
+}
+
+android_app_import {
+    enforce_uses_libs: false,
+    dex_preopt: {
+        enabled: false,
+    },
+    name: "OpenColor.com.oplus.onetrace",
+    apk: "apks/com.oplus.onetrace.apk",
+    certificate: "platform",
+    privileged: false,
+    system_ext_specific: true,
+}
+
+android_app_import {
+    enforce_uses_libs: false,
+    dex_preopt: {
+        enabled: false,
+    },
+    name: "OpenColor.com.oplus.apprecover",
+    apk: "apks/com.oplus.apprecover.apk",
+    certificate: "platform",
+    privileged: true,
+    optional_uses_libs: ["org.apache.http.legacy", "androidx.window.extensions", "androidx.window.sidecar"],
+    system_ext_specific: true,
+}
+
+android_app_import {
+    enforce_uses_libs: false,
+    dex_preopt: {
+        enabled: false,
+    },
+    name: "OpenColor.com.oplus.appbooster",
+    apk: "apks/com.oplus.appbooster.apk",
+    certificate: "platform",
+    privileged: true,
+    optional_uses_libs: ["androidx.window.extensions", "androidx.window.sidecar"],
+    system_ext_specific: true,
+}
+
+android_app_import {
+    enforce_uses_libs: false,
+    dex_preopt: {
+        enabled: false,
+    },
+    name: "OpenColor.com.oplus.plugin",
+    apk: "apks/com.oplus.plugin.apk",
+    certificate: "platform",
+    privileged: true,
+    system_ext_specific: true,
+}
+
+android_app_import {
+    enforce_uses_libs: false,
+    dex_preopt: {
+        enabled: false,
+    },
+    name: "OpenColor.com.oplus.nas.network",
+    apk: "apks/com.oplus.nas.network.apk",
+    certificate: "platform",
+    privileged: false,
+    system_ext_specific: true,
+}
+
+android_app_import {
+    enforce_uses_libs: false,
+    dex_preopt: {
+        enabled: false,
+    },
+    name: "OpenColor.com.oplus.athena",
+    apk: "apks/com.oplus.athena.apk",
+    certificate: "platform",
+    privileged: false,
+    optional_uses_libs: ["org.apache.http.legacy"],
+    system_ext_specific: true,
+}
+
+android_app_import {
+    enforce_uses_libs: false,
+    dex_preopt: {
+        enabled: false,
+    },
+    name: "OpenColor.com.oplus.nhs",
+    apk: "apks/com.oplus.nhs.apk",
+    certificate: "platform",
+    privileged: false,
+    optional_uses_libs: ["vendor.oplus.hardware.charger-V1"],
+    system_ext_specific: true,
+}
+
+android_app_import {
+    enforce_uses_libs: false,
+    dex_preopt: {
+        enabled: false,
+    },
+    name: "OpenColor.com.oplus.powermonitor",
+    apk: "apks/com.oplus.powermonitor.apk",
+    certificate: "platform",
+    privileged: false,
+    system_ext_specific: true,
+}
+
+android_app_import {
+    enforce_uses_libs: false,
+    dex_preopt: {
+        enabled: false,
+    },
+    name: "OpenColor.com.globaldrag.dragplugin",
+    apk: "apks/com.globaldrag.dragplugin.apk",
+    certificate: "platform",
+    privileged: true,
+    system_ext_specific: true,
+}
+
+android_app_import {
+    enforce_uses_libs: false,
+    dex_preopt: {
+        enabled: false,
+    },
+    name: "OpenColor.com.oplus.romupdate",
+    apk: "apks/com.oplus.romupdate.apk",
+    certificate: "platform",
+    privileged: false,
+    optional_uses_libs: ["org.apache.http.legacy"],
+    system_ext_specific: true,
+}
+
+android_app_import {
+    enforce_uses_libs: false,
+    dex_preopt: {
+        enabled: false,
+    },
+    name: "OpenColor.com.oplus.nas.recovery",
+    apk: "apks/com.oplus.nas.recovery.apk",
+    certificate: "platform",
+    privileged: false,
+    optional_uses_libs: ["vendor-oplus-hardware-cryptoeng-V1.0"],
+    system_ext_specific: true,
+}
+
+android_app_import {
+    enforce_uses_libs: false,
+    dex_preopt: {
+        enabled: false,
+    },
+    name: "OpenColor.com.oplus.ether",
+    apk: "apks/com.oplus.ether.apk",
+    certificate: "platform",
+    privileged: false,
+    system_ext_specific: true,
+}
+
+android_app_import {
+    enforce_uses_libs: false,
+    dex_preopt: {
+        enabled: false,
+    },
+    name: "OpenColor.com.oplus.qualityprotect",
+    apk: "apks/com.oplus.qualityprotect.apk",
+    certificate: "platform",
+    privileged: false,
+    system_ext_specific: true,
+}
+
+android_app_import {
+    enforce_uses_libs: false,
+    dex_preopt: {
+        enabled: false,
+    },
+    name: "OpenColor.com.oplus.cellularqoe",
+    apk: "apks/com.oplus.cellularqoe.apk",
+    certificate: "platform",
+    privileged: false,
+    system_ext_specific: true,
+}
+
+android_app_import {
+    enforce_uses_libs: false,
+    dex_preopt: {
+        enabled: false,
+    },
+    name: "OpenColor.com.oplus.nas.virtualdata",
+    apk: "apks/com.oplus.nas.virtualdata.apk",
+    certificate: "platform",
+    privileged: false,
+    system_ext_specific: true,
+}
+
+android_app_import {
+    enforce_uses_libs: false,
+    dex_preopt: {
+        enabled: false,
+    },
+    name: "OpenColor.com.oplus.sense.netprediction",
+    apk: "apks/com.oplus.sense.netprediction.apk",
+    certificate: "platform",
+    privileged: false,
+    system_ext_specific: true,
+}
+
+android_app_import {
+    enforce_uses_libs: false,
+    dex_preopt: {
+        enabled: false,
+    },
+    name: "OpenColor.com.oplus.phonemanagerlite",
+    apk: "apks/com.oplus.phonemanagerlite.apk",
+    certificate: "platform",
+    privileged: false,
+    system_ext_specific: true,
+}
+
+android_app_import {
+    enforce_uses_libs: false,
+    dex_preopt: {
+        enabled: false,
+    },
+    name: "OpenColor.com.oplus.blur",
+    apk: "apks/com.oplus.blur.apk",
+    certificate: "platform",
+    privileged: true,
+    system_ext_specific: true,
+}
+
+android_app_import {
+    enforce_uses_libs: false,
+    dex_preopt: {
+        enabled: false,
+    },
+    name: "OpenColor.com.oplus.nearcomm",
+    apk: "apks/com.oplus.nearcomm.apk",
+    certificate: "platform",
+    privileged: true,
+    system_ext_specific: true,
+}
+
+android_app_import {
+    enforce_uses_libs: false,
+    dex_preopt: {
+        enabled: false,
+    },
+    name: "OpenColor.com.oplus.nas.smartcommu",
+    apk: "apks/com.oplus.nas.smartcommu.apk",
+    certificate: "platform",
+    privileged: false,
+    system_ext_specific: true,
+}
+
+android_app_import {
+    enforce_uses_libs: false,
+    dex_preopt: {
+        enabled: false,
+    },
+    name: "OpenColor.com.oplus.subsys",
+    apk: "apks/com.oplus.subsys.apk",
+    certificate: "platform",
+    privileged: false,
+    optional_uses_libs: ["vendor.oplus.hardware.charger-V1"],
+    system_ext_specific: true,
+}
+
+android_app_import {
+    enforce_uses_libs: false,
+    dex_preopt: {
+        enabled: false,
+    },
+    name: "OpenColor.com.oplus.audio.effectcenter",
+    apk: "apks/com.oplus.audio.effectcenter.apk",
+    certificate: "platform",
+    privileged: false,
+    system_ext_specific: true,
+}
+
+android_app_import {
+    enforce_uses_libs: false,
+    dex_preopt: {
+        enabled: false,
+    },
+    name: "OpenColor.com.oplus.sandbox.runtime",
+    apk: "apks/com.oplus.sandbox.runtime.apk",
+    certificate: "platform",
+    privileged: true,
+    system_ext_specific: true,
+}
+
+android_app_import {
+    enforce_uses_libs: false,
+    dex_preopt: {
+        enabled: false,
+    },
+    name: "OpenColor.com.oplus.nas.data",
+    apk: "apks/com.oplus.nas.data.apk",
+    certificate: "platform",
+    privileged: false,
+    system_ext_specific: true,
+}
+
+android_app_import {
+    enforce_uses_libs: false,
+    dex_preopt: {
+        enabled: false,
+    },
+    name: "OpenColor.com.oplus.atlas",
+    apk: "apks/com.oplus.atlas.apk",
+    certificate: "platform",
+    privileged: false,
+    system_ext_specific: true,
+}
+
+android_app_import {
+    enforce_uses_libs: false,
+    dex_preopt: {
+        enabled: false,
+    },
+    name: "OpenColor.com.oplus.motionsense",
+    apk: "apks/com.oplus.motionsense.apk",
+    certificate: "platform",
+    privileged: false,
+    system_ext_specific: true,
+}
+
+android_app_import {
+    enforce_uses_libs: false,
+    dex_preopt: {
+        enabled: false,
+    },
+    name: "OpenColor.com.oplus.securitykeyboard",
+    apk: "apks/com.oplus.securitykeyboard.apk",
+    certificate: "platform",
+    privileged: false,
+    system_ext_specific: true,
+}
+
+android_app_import {
+    enforce_uses_libs: false,
+    dex_preopt: {
+        enabled: false,
+    },
+    name: "OpenColor.com.oplus.healthservice",
+    apk: "apks/com.oplus.healthservice.apk",
+    certificate: "platform",
+    privileged: false,
+    system_ext_specific: true,
+}
+
+android_app_import {
+    enforce_uses_libs: false,
+    dex_preopt: {
+        enabled: false,
+    },
+    name: "OpenColor.com.oplus.networksense",
+    apk: "apks/com.oplus.networksense.apk",
+    certificate: "platform",
+    privileged: false,
+    system_ext_specific: true,
+}
+
+android_app_import {
+    enforce_uses_libs: false,
+    dex_preopt: {
+        enabled: false,
+    },
+    name: "OpenColor.com.oplus.nas.dds",
+    apk: "apks/com.oplus.nas.dds.apk",
+    certificate: "platform",
+    privileged: false,
+    system_ext_specific: true,
+}
+
+android_app_import {
+    enforce_uses_libs: false,
+    dex_preopt: {
+        enabled: false,
+    },
+    name: "OpenColor.com.oplus.tai.wifiqoe",
+    apk: "apks/com.oplus.tai.wifiqoe.apk",
+    certificate: "platform",
+    privileged: false,
+    system_ext_specific: true,
+}
+
+android_app_import {
+    enforce_uses_libs: false,
+    dex_preopt: {
+        enabled: false,
+    },
+    name: "OpenColor.com.oplus.sense.netscore",
+    apk: "apks/com.oplus.sense.netscore.apk",
+    certificate: "platform",
+    privileged: false,
+    system_ext_specific: true,
+}
+
+android_app_import {
+    enforce_uses_libs: false,
+    dex_preopt: {
+        enabled: false,
+    },
+    name: "OpenColor.com.oplus.appsense",
+    apk: "apks/com.oplus.appsense.apk",
+    certificate: "platform",
+    privileged: false,
+    system_ext_specific: true,
+}
+
+android_app_import {
+    enforce_uses_libs: false,
+    dex_preopt: {
+        enabled: false,
+    },
+    name: "OpenColor.com.oplus.lfeh",
+    apk: "apks/com.oplus.lfeh.apk",
+    certificate: "platform",
+    privileged: false,
+    system_ext_specific: true,
+}
+
+android_app_import {
+    enforce_uses_libs: false,
+    dex_preopt: {
+        enabled: false,
+    },
+    name: "OpenColor.com.oplus.nwestimate",
+    apk: "apks/com.oplus.nwestimate.apk",
+    certificate: "platform",
+    privileged: false,
+    system_ext_specific: true,
+}
+
+android_app_import {
+    enforce_uses_libs: false,
+    dex_preopt: {
+        enabled: false,
+    },
+    name: "OpenColor.com.oplus.cell.map",
+    apk: "apks/com.oplus.cell.map.apk",
+    certificate: "platform",
+    privileged: false,
+    system_ext_specific: true,
+}
+
+android_app_import {
+    enforce_uses_libs: false,
+    dex_preopt: {
+        enabled: false,
+    },
+    name: "OpenColor.com.oplus.appplatform",
+    apk: "apks/com.oplus.appplatform.apk",
+    certificate: "platform",
+    privileged: true,
+    system_ext_specific: true,
+}
+
+android_app_import {
+    enforce_uses_libs: false,
+    dex_preopt: {
+        enabled: false,
+    },
+    name: "OpenColor.com.oplus.nas.acc",
+    apk: "apks/com.oplus.nas.acc.apk",
+    certificate: "platform",
+    privileged: false,
+    system_ext_specific: true,
+}
+
+android_app_import {
+    enforce_uses_libs: false,
+    dex_preopt: {
+        enabled: false,
+    },
+    name: "OpenColor.com.oplus.bttestmode",
+    apk: "apks/com.oplus.bttestmode.apk",
+    certificate: "platform",
+    privileged: false,
+    system_ext_specific: true,
+}
+
+android_app_import {
+    enforce_uses_libs: false,
+    dex_preopt: {
+        enabled: false,
+    },
+    name: "OpenColor.com.oplus.nfcengineertest",
+    apk: "apks/com.oplus.nfcengineertest.apk",
+    certificate: "platform",
+    privileged: false,
+    system_ext_specific: true,
+}
+
+android_app_import {
+    enforce_uses_libs: false,
+    dex_preopt: {
+        enabled: false,
+    },
+    name: "OpenColor.com.oplus.tai.borderpresearch",
+    apk: "apks/com.oplus.tai.borderpresearch.apk",
+    certificate: "platform",
+    privileged: false,
+    system_ext_specific: true,
+}
+
+android_app_import {
+    enforce_uses_libs: false,
+    dex_preopt: {
+        enabled: false,
+    },
+    name: "OpenColor.com.oplus.owkservice",
+    apk: "apks/com.oplus.owkservice.apk",
+    certificate: "platform",
+    privileged: false,
+    system_ext_specific: true,
+}
+
+android_app_import {
+    enforce_uses_libs: false,
+    dex_preopt: {
+        enabled: false,
+    },
+    name: "OpenColor.com.oplus.audiomonitor",
+    apk: "apks/com.oplus.audiomonitor.apk",
+    certificate: "platform",
+    privileged: false,
+    system_ext_specific: true,
+}
+
+android_app_import {
+    enforce_uses_libs: false,
+    dex_preopt: {
+        enabled: false,
+    },
+    name: "OpenColor.com.oplus.sauhelper",
+    apk: "apks/com.oplus.sauhelper.apk",
+    certificate: "platform",
+    privileged: false,
+    system_ext_specific: true,
+}
+
+android_app_import {
+    enforce_uses_libs: false,
+    dex_preopt: {
+        enabled: false,
+    },
+    name: "OpenColor.com.android.contacts",
+    apk: "apks/com.android.contacts.apk",
+    certificate: "platform",
+    privileged: true,
+    overrides: ["Contacts", "GoogleContacts"],
+    optional_uses_libs: ["org.apache.http.legacy", "androidx.window.extensions", "androidx.window.sidecar"],
+    system_ext_specific: true,
+}
+
+android_app_import {
+    enforce_uses_libs: false,
+    dex_preopt: {
+        enabled: false,
+    },
+    name: "OpenColor.com.android.mms",
+    apk: "apks/com.android.mms.apk",
+    certificate: "platform",
+    privileged: true,
+    overrides: ["Messages"],
+    optional_uses_libs: ["org.apache.http.legacy", "androidx.window.extensions", "androidx.window.sidecar"],
+    system_ext_specific: true,
+}
+
+android_app_import {
+    enforce_uses_libs: false,
+    dex_preopt: {
+        enabled: false,
+    },
+    name: "OpenColor.com.android.phone",
+    apk: "apks/com.android.phone.apk",
+    certificate: "platform",
+    privileged: true,
+    overrides: ["TeleService"],
+    optional_uses_libs: ["ims-ext-common", "androidx.window.extensions", "androidx.window.sidecar"],
+    system_ext_specific: true,
+}
+
+android_app_import {
+    enforce_uses_libs: false,
+    dex_preopt: {
+        enabled: false,
+    },
+    name: "OpenColor.com.android.incallui",
+    apk: "apks/com.android.incallui.apk",
+    certificate: "platform",
+    privileged: true,
+    overrides: ["GoogleDialer"],
+    optional_uses_libs: ["androidx.window.extensions", "androidx.window.sidecar"],
+    system_ext_specific: true,
+}
+
+android_app_import {
+    enforce_uses_libs: false,
+    dex_preopt: {
+        enabled: false,
+    },
+    name: "OpenColor.com.oplus.blacklistapp",
+    apk: "apks/com.oplus.blacklistapp.apk",
+    certificate: "platform",
+    privileged: true,
+    optional_uses_libs: ["androidx.window.extensions", "androidx.window.sidecar"],
+    system_ext_specific: true,
+}
+
+android_app_import {
+    enforce_uses_libs: false,
+    dex_preopt: {
+        enabled: false,
+    },
+    name: "OpenColor.com.android.server.telecom",
+    apk: "apks/com.android.server.telecom.apk",
+    certificate: "platform",
+    privileged: true,
+    overrides: ["Telecom"],
+    optional_uses_libs: ["ims-ext-common", "androidx.window.extensions", "androidx.window.sidecar"],
+    system_ext_specific: true,
+}
+
+android_app_import {
+    enforce_uses_libs: false,
+    dex_preopt: {
+        enabled: false,
+    },
+    name: "OpenColor.com.android.providers.contacts",
+    apk: "apks/com.android.providers.contacts.apk",
+    certificate: "platform",
+    privileged: true,
+    overrides: ["ContactsProvider"],
+    system_ext_specific: true,
+}
+
+android_app_import {
+    enforce_uses_libs: false,
+    dex_preopt: {
+        enabled: false,
+    },
+    name: "OpenColor.com.os.callservice",
+    apk: "apks/com.os.callservice.apk",
+    certificate: "platform",
+    privileged: true,
+    system_ext_specific: true,
+}
+
+android_app_import {
+    enforce_uses_libs: false,
+    dex_preopt: {
+        enabled: false,
+    },
+    name: "OpenColor.com.android.mms.service",
+    apk: "apks/com.android.mms.service.apk",
+    certificate: "platform",
+    privileged: true,
+    overrides: ["MmsService"],
+    system_ext_specific: true,
+}
+
+android_app_import {
+    enforce_uses_libs: false,
+    dex_preopt: {
+        enabled: false,
+    },
+    name: "OpenColor.com.android.providers.telephony",
+    apk: "apks/com.android.providers.telephony.apk",
+    certificate: "platform",
+    privileged: true,
+    overrides: ["TelephonyProvider"],
+    system_ext_specific: true,
+}
+
+android_app_import {
+    enforce_uses_libs: false,
+    dex_preopt: {
+        enabled: false,
+    },
+    name: "OpenColor.com.oplus.nas.voice",
+    apk: "apks/com.oplus.nas.voice.apk",
+    certificate: "platform",
+    privileged: false,
+    system_ext_specific: true,
+}
+
+android_app_import {
+    enforce_uses_libs: false,
+    dex_preopt: {
+        enabled: false,
+    },
+    name: "OpenColor.com.oplus.nrMode",
+    apk: "apks/com.oplus.nrMode.apk",
+    certificate: "platform",
+    privileged: true,
+    system_ext_specific: true,
+}
+
+android_app_import {
+    enforce_uses_libs: false,
+    dex_preopt: {
+        enabled: false,
+    },
+    name: "OpenColor.com.heytap.speechassist",
+    apk: "apks/com.heytap.speechassist.apk",
+    certificate: "platform",
+    privileged: true,
+    optional_uses_libs: ["vendor.oplus.hardware.charger-V1", "androidx.window.extensions", "androidx.window.sidecar", "org.apache.http.legacy"],
+    system_ext_specific: true,
+}
+
+android_app_import {
+    enforce_uses_libs: false,
+    dex_preopt: {
+        enabled: false,
+    },
+    name: "OpenColor.com.oppo.store",
+    apk: "apks/com.oppo.store.apk",
+    certificate: "platform",
+    privileged: false,
+    optional_uses_libs: ["org.apache.http.legacy", "androidx.window.extensions", "androidx.window.sidecar"],
+    system_ext_specific: true,
+}
+
+android_app_import {
+    enforce_uses_libs: false,
+    dex_preopt: {
+        enabled: false,
+    },
+    name: "OpenColor.com.heytap.pictorial",
+    apk: "apks/com.heytap.pictorial.apk",
+    certificate: "platform",
+    privileged: false,
+    optional_uses_libs: ["org.apache.http.legacy", "androidx.window.extensions", "androidx.window.sidecar"],
+    system_ext_specific: true,
+}
+
+android_app_import {
+    enforce_uses_libs: false,
+    dex_preopt: {
+        enabled: false,
+    },
+    name: "OpenColor.com.nearme.instant.platform",
+    apk: "apks/com.nearme.instant.platform.apk",
+    certificate: "platform",
+    privileged: false,
+    optional_uses_libs: ["org.apache.http.legacy", "androidx.window.extensions", "androidx.window.sidecar"],
+    system_ext_specific: true,
+}
+
+android_app_import {
+    enforce_uses_libs: false,
+    dex_preopt: {
+        enabled: false,
+    },
+    name: "OpenColor.com.oplus.pantanal.ums",
+    apk: "apks/com.oplus.pantanal.ums.apk",
+    certificate: "platform",
+    privileged: true,
+    optional_uses_libs: ["androidx.window.extensions", "androidx.window.sidecar"],
+    system_ext_specific: true,
+}
+
+android_app_import {
+    enforce_uses_libs: false,
+    dex_preopt: {
+        enabled: false,
+    },
+    name: "OpenColor.com.heytap.htms",
+    apk: "apks/com.heytap.htms.apk",
+    certificate: "platform",
+    privileged: false,
+    optional_uses_libs: ["org.apache.http.legacy", "androidx.window.extensions", "androidx.window.sidecar"],
+    system_ext_specific: true,
+}
+
+android_app_import {
+    enforce_uses_libs: false,
+    dex_preopt: {
+        enabled: false,
+    },
+    name: "OpenColor.com.oplus.aiunit",
+    apk: "apks/com.oplus.aiunit.apk",
+    certificate: "platform",
+    privileged: true,
+    optional_uses_libs: ["vendor-oplus-hardware-cryptoeng-V1.0", "androidx.window.extensions", "androidx.window.sidecar"],
+    system_ext_specific: true,
+}
+
+android_app_import {
+    enforce_uses_libs: false,
+    dex_preopt: {
+        enabled: false,
+    },
+    name: "OpenColor.com.coloros.ocrscanner",
+    apk: "apks/com.coloros.ocrscanner.apk",
+    certificate: "platform",
+    privileged: false,
+    optional_uses_libs: ["org.apache.http.legacy", "androidx.window.extensions", "androidx.window.sidecar"],
+    system_ext_specific: true,
+}
+
+android_app_import {
+    enforce_uses_libs: false,
+    dex_preopt: {
+        enabled: false,
+    },
+    name: "OpenColor.com.coloros.translate",
+    apk: "apks/com.coloros.translate.apk",
+    certificate: "platform",
+    privileged: false,
+    optional_uses_libs: ["androidx.window.extensions", "androidx.window.sidecar"],
+    system_ext_specific: true,
+}
+
+android_app_import {
+    enforce_uses_libs: false,
+    dex_preopt: {
+        enabled: false,
+    },
+    name: "OpenColor.com.coloros.assistantscreen",
+    apk: "apks/com.coloros.assistantscreen.apk",
+    certificate: "platform",
+    privileged: false,
+    optional_uses_libs: ["androidx.window.extensions", "androidx.window.sidecar"],
+    system_ext_specific: true,
+}
+
+android_app_import {
+    enforce_uses_libs: false,
+    dex_preopt: {
+        enabled: false,
+    },
+    name: "OpenColor.com.oplus.aipaper",
+    apk: "apks/com.oplus.aipaper.apk",
+    certificate: "platform",
+    privileged: false,
+    optional_uses_libs: ["androidx.window.extensions", "androidx.window.sidecar", "org.apache.http.legacy"],
+    system_ext_specific: true,
+}
+
+android_app_import {
+    enforce_uses_libs: false,
+    dex_preopt: {
+        enabled: false,
+    },
+    name: "OpenColor.com.heytap.market",
+    apk: "apks/com.heytap.market.apk",
+    certificate: "platform",
+    privileged: true,
+    optional_uses_libs: ["org.apache.http.legacy", "androidx.window.extensions", "androidx.window.sidecar"],
+    system_ext_specific: true,
+}
+
+android_app_import {
+    enforce_uses_libs: false,
+    dex_preopt: {
+        enabled: false,
+    },
+    name: "OpenColor.com.oplus.aimemory",
+    apk: "apks/com.oplus.aimemory.apk",
+    certificate: "platform",
+    privileged: false,
+    optional_uses_libs: ["androidx.window.extensions", "androidx.window.sidecar", "org.apache.http.legacy", "vendor-oplus-hardware-cryptoeng-V1.0"],
+    system_ext_specific: true,
+}
+
+android_app_import {
+    enforce_uses_libs: false,
+    dex_preopt: {
+        enabled: false,
+    },
+    name: "OpenColor.com.oplus.dmp",
+    apk: "apks/com.oplus.dmp.apk",
+    certificate: "platform",
+    privileged: true,
+    optional_uses_libs: ["androidx.window.extensions", "androidx.window.sidecar"],
+    system_ext_specific: true,
+}
+
+android_app_import {
+    enforce_uses_libs: false,
+    dex_preopt: {
+        enabled: false,
+    },
+    name: "OpenColor.com.heytap.quicksearchbox",
+    apk: "apks/com.heytap.quicksearchbox.apk",
+    certificate: "platform",
+    privileged: true,
+    overrides: ["Velvet"],
+    optional_uses_libs: ["androidx.window.extensions", "androidx.window.sidecar"],
+    system_ext_specific: true,
+}
+
+android_app_import {
+    enforce_uses_libs: false,
+    dex_preopt: {
+        enabled: false,
+    },
+    name: "OpenColor.com.coloros.familyguard",
+    apk: "apks/com.coloros.familyguard.apk",
+    certificate: "platform",
+    privileged: false,
+    optional_uses_libs: ["androidx.window.extensions", "androidx.window.sidecar"],
+    system_ext_specific: true,
+}
+
+android_app_import {
+    enforce_uses_libs: false,
+    dex_preopt: {
+        enabled: false,
+    },
+    name: "OpenColor.com.heytap.themestore",
+    apk: "apks/com.heytap.themestore.apk",
+    certificate: "platform",
+    privileged: false,
+    optional_uses_libs: ["org.apache.http.legacy", "androidx.window.extensions", "androidx.window.sidecar"],
+    system_ext_specific: true,
+}
+
+android_app_import {
+    enforce_uses_libs: false,
+    dex_preopt: {
+        enabled: false,
+    },
+    name: "OpenColor.com.coloros.sceneservice",
+    apk: "apks/com.coloros.sceneservice.apk",
+    certificate: "platform",
+    privileged: true,
+    optional_uses_libs: ["org.apache.http.legacy", "vendor-oplus-hardware-cryptoeng-V1.0", "androidx.window.extensions", "androidx.window.sidecar"],
+    system_ext_specific: true,
+}
+
+android_app_import {
+    enforce_uses_libs: false,
+    dex_preopt: {
+        enabled: false,
+    },
+    name: "OpenColor.com.coloros.colordirectservice",
+    apk: "apks/com.coloros.colordirectservice.apk",
+    certificate: "platform",
+    privileged: false,
+    optional_uses_libs: ["androidx.window.extensions", "androidx.window.sidecar", "org.apache.http.legacy"],
+    system_ext_specific: true,
+}
+
+android_app_import {
+    enforce_uses_libs: false,
+    dex_preopt: {
+        enabled: false,
+    },
+    name: "OpenColor.com.oplus.account",
+    apk: "apks/com.oplus.account.apk",
+    certificate: "platform",
+    privileged: true,
+    optional_uses_libs: ["org.apache.http.legacy", "androidx.window.extensions", "androidx.window.sidecar"],
+    system_ext_specific: true,
+}
+
+android_app_import {
+    enforce_uses_libs: false,
+    dex_preopt: {
+        enabled: false,
+    },
+    name: "OpenColor.com.oneplus.member",
+    apk: "apks/com.oneplus.member.apk",
+    certificate: "platform",
+    privileged: false,
+    optional_uses_libs: ["org.apache.http.legacy", "androidx.window.extensions", "androidx.window.sidecar"],
+    system_ext_specific: true,
+}
+
+android_app_import {
+    enforce_uses_libs: false,
+    dex_preopt: {
+        enabled: false,
+    },
+    name: "OpenColor.com.oplus.aicall",
+    apk: "apks/com.oplus.aicall.apk",
+    certificate: "platform",
+    privileged: true,
+    optional_uses_libs: ["androidx.window.extensions", "androidx.window.sidecar"],
+    system_ext_specific: true,
+}
+
+android_app_import {
+    enforce_uses_libs: false,
+    dex_preopt: {
+        enabled: false,
+    },
+    name: "OpenColor.com.heytap.mydevices",
+    apk: "apks/com.heytap.mydevices.apk",
+    certificate: "platform",
+    privileged: true,
+    optional_uses_libs: ["androidx.window.extensions", "androidx.window.sidecar"],
+    system_ext_specific: true,
+}
+
+android_app_import {
+    enforce_uses_libs: false,
+    dex_preopt: {
+        enabled: false,
+    },
+    name: "OpenColor.com.coloros.findmyphone",
+    apk: "apks/com.coloros.findmyphone.apk",
+    certificate: "platform",
+    privileged: true,
+    optional_uses_libs: ["vendor-oplus-hardware-cryptoeng-V1.0", "androidx.window.extensions", "androidx.window.sidecar"],
+    system_ext_specific: true,
+}
+
+android_app_import {
+    enforce_uses_libs: false,
+    dex_preopt: {
+        enabled: false,
+    },
+    name: "OpenColor.com.nearme.gamecenter",
+    apk: "apks/com.nearme.gamecenter.apk",
+    certificate: "platform",
+    privileged: false,
+    optional_uses_libs: ["org.apache.http.legacy", "androidx.window.extensions", "androidx.window.sidecar"],
+    system_ext_specific: true,
+}
+
+android_app_import {
+    enforce_uses_libs: false,
+    dex_preopt: {
+        enabled: false,
+    },
+    name: "OpenColor.com.coloros.backuprestore",
+    apk: "apks/com.coloros.backuprestore.apk",
+    certificate: "platform",
+    privileged: false,
+    optional_uses_libs: ["vendor.oplus.hardware.charger-V1", "androidx.window.extensions", "androidx.window.sidecar"],
+    system_ext_specific: true,
+}
+
+android_app_import {
+    enforce_uses_libs: false,
+    dex_preopt: {
+        enabled: false,
+    },
+    name: "OpenColor.com.oplus.metis",
+    apk: "apks/com.oplus.metis.apk",
+    certificate: "platform",
+    privileged: true,
+    optional_uses_libs: ["vendor-oplus-hardware-cryptoeng-V1.0", "androidx.window.extensions", "androidx.window.sidecar", "org.apache.http.legacy"],
+    system_ext_specific: true,
+}
+
+android_app_import {
+    enforce_uses_libs: false,
+    dex_preopt: {
+        enabled: false,
+    },
+    name: "OpenColor.com.oplus.acc.gac",
+    apk: "apks/com.oplus.acc.gac.apk",
+    certificate: "platform",
+    privileged: false,
+    optional_uses_libs: ["androidx.window.extensions", "androidx.window.sidecar"],
+    system_ext_specific: true,
+}
+
+android_app_import {
+    enforce_uses_libs: false,
+    dex_preopt: {
+        enabled: false,
+    },
+    name: "OpenColor.com.oplus.ohome",
+    apk: "apks/com.oplus.ohome.apk",
+    certificate: "platform",
+    privileged: false,
+    optional_uses_libs: ["androidx.window.extensions", "androidx.window.sidecar"],
+    system_ext_specific: true,
+}
+
+android_app_import {
+    enforce_uses_libs: false,
+    dex_preopt: {
+        enabled: false,
+    },
+    name: "OpenColor.com.oplus.ovoicemanager.wakeup",
+    apk: "apks/com.oplus.ovoicemanager.wakeup.apk",
+    certificate: "platform",
+    privileged: true,
+    optional_uses_libs: ["vendor-oplus-hardware-cryptoeng-V1.0"],
+    system_ext_specific: true,
+}
+
+android_app_import {
+    enforce_uses_libs: false,
+    dex_preopt: {
+        enabled: false,
+    },
+    name: "OpenColor.com.android.email",
+    apk: "apks/com.android.email.apk",
+    certificate: "platform",
+    privileged: false,
+    overrides: ["Gmail2"],
+    optional_uses_libs: ["androidx.window.extensions", "androidx.window.sidecar"],
+    system_ext_specific: true,
+}
+
+android_app_import {
+    enforce_uses_libs: false,
+    dex_preopt: {
+        enabled: false,
+    },
+    name: "OpenColor.com.heytap.cloud",
+    apk: "apks/com.heytap.cloud.apk",
+    certificate: "platform",
+    privileged: false,
+    optional_uses_libs: ["androidx.window.extensions", "androidx.window.sidecar"],
+    system_ext_specific: true,
+}
+
+android_app_import {
+    enforce_uses_libs: false,
+    dex_preopt: {
+        enabled: false,
+    },
+    name: "OpenColor.com.oneplus.bbs",
+    apk: "apks/com.oneplus.bbs.apk",
+    certificate: "platform",
+    privileged: false,
+    optional_uses_libs: ["org.apache.http.legacy", "androidx.window.extensions", "androidx.window.sidecar"],
+    system_ext_specific: true,
+}
+
+android_app_import {
+    enforce_uses_libs: false,
+    dex_preopt: {
+        enabled: false,
+    },
+    name: "OpenColor.com.oplus.play",
+    apk: "apks/com.oplus.play.apk",
+    certificate: "platform",
+    privileged: false,
+    optional_uses_libs: ["androidx.window.extensions", "androidx.window.sidecar"],
+    system_ext_specific: true,
+}
+
+android_app_import {
+    enforce_uses_libs: false,
+    dex_preopt: {
+        enabled: false,
+    },
+    name: "OpenColor.com.oplus.deepthinker",
+    apk: "apks/com.oplus.deepthinker.apk",
+    certificate: "platform",
+    privileged: true,
+    optional_uses_libs: ["androidx.window.extensions", "androidx.window.sidecar", "vendor-oplus-hardware-cryptoeng-V1.0"],
+    system_ext_specific: true,
+}
+
+android_app_import {
+    enforce_uses_libs: false,
+    dex_preopt: {
+        enabled: false,
+    },
+    name: "OpenColor.com.oplus.aiwriter",
+    apk: "apks/com.oplus.aiwriter.apk",
+    certificate: "platform",
+    privileged: false,
+    optional_uses_libs: ["androidx.window.extensions", "androidx.window.sidecar"],
+    system_ext_specific: true,
+}
+
+android_app_import {
+    enforce_uses_libs: false,
+    dex_preopt: {
+        enabled: false,
+    },
+    name: "OpenColor.com.heytap.mcs",
+    apk: "apks/com.heytap.mcs.apk",
+    certificate: "platform",
+    privileged: false,
+    optional_uses_libs: ["org.apache.http.legacy", "androidx.window.extensions", "androidx.window.sidecar"],
+    system_ext_specific: true,
+}
+
+android_app_import {
+    enforce_uses_libs: false,
+    dex_preopt: {
+        enabled: false,
+    },
+    name: "OpenColor.com.oplus.smartengine",
+    apk: "apks/com.oplus.smartengine.apk",
+    certificate: "platform",
+    privileged: false,
+    system_ext_specific: true,
+}
+
+android_app_import {
+    enforce_uses_libs: false,
+    dex_preopt: {
+        enabled: false,
+    },
+    name: "OpenColor.com.oplus.ttsaccessibilityengine",
+    apk: "apks/com.oplus.ttsaccessibilityengine.apk",
+    certificate: "platform",
+    privileged: false,
+    system_ext_specific: true,
+}
+
+android_app_import {
+    enforce_uses_libs: false,
+    dex_preopt: {
+        enabled: false,
+    },
+    name: "OpenColor.com.nearme.instant.card",
+    apk: "apks/com.nearme.instant.card.apk",
+    certificate: "platform",
+    privileged: false,
+    system_ext_specific: true,
+}
+
+android_app_import {
+    enforce_uses_libs: false,
+    dex_preopt: {
+        enabled: false,
+    },
+    name: "OpenColor.com.aiunit.aon",
+    apk: "apks/com.aiunit.aon.apk",
+    certificate: "platform",
+    privileged: false,
+    optional_uses_libs: ["androidx.window.extensions", "androidx.window.sidecar"],
+    system_ext_specific: true,
+}
+
+android_app_import {
+    enforce_uses_libs: false,
+    dex_preopt: {
+        enabled: false,
+    },
+    name: "OpenColor.com.oplus.appdetail",
+    apk: "apks/com.oplus.appdetail.apk",
+    certificate: "platform",
+    privileged: true,
+    optional_uses_libs: ["androidx.window.extensions", "androidx.window.sidecar"],
+    system_ext_specific: true,
+}
+
+prebuilt_etc {
+    name: "OpenColor.com.oplus.aiunit.plugin.pcr",
+    src: "apks/com.oplus.aiunit.plugin.pcr.apk",
+    filename: "plugin-pcr_code-187699292-1060-pall.apk",
+    relative_install_path: "aisubsystem/Plugin",
+    system_ext_specific: true,
+}
+
+android_app_import {
+    enforce_uses_libs: false,
+    dex_preopt: {
+        enabled: false,
+    },
+    name: "OpenColor.com.oplus.statistics.rom",
+    apk: "apks/com.oplus.statistics.rom.apk",
+    certificate: "platform",
+    privileged: true,
+    optional_uses_libs: ["vendor-oplus-hardware-cryptoeng-V1.0"],
+    system_ext_specific: true,
+}
+
+android_app_import {
+    enforce_uses_libs: false,
+    dex_preopt: {
+        enabled: false,
+    },
+    name: "OpenColor.com.oplus.owork",
+    apk: "apks/com.oplus.owork.apk",
+    certificate: "platform",
+    privileged: false,
+    optional_uses_libs: ["vendor-oplus-hardware-cryptoeng-V1.0", "androidx.window.extensions", "androidx.window.sidecar"],
+    system_ext_specific: true,
+}
+
+android_app_import {
+    enforce_uses_libs: false,
+    dex_preopt: {
+        enabled: false,
+    },
+    name: "OpenColor.com.oplus.travelengine",
+    apk: "apks/com.oplus.travelengine.apk",
+    certificate: "platform",
+    privileged: true,
+    optional_uses_libs: ["androidx.window.extensions", "androidx.window.sidecar"],
+    system_ext_specific: true,
+}
+
+android_app_import {
+    enforce_uses_libs: false,
+    dex_preopt: {
+        enabled: false,
+    },
+    name: "OpenColor.com.coloros.activation",
+    apk: "apks/com.coloros.activation.apk",
+    certificate: "platform",
+    privileged: false,
+    optional_uses_libs: ["vendor-oplus-hardware-cryptoeng-V1.0", "androidx.window.extensions", "androidx.window.sidecar"],
+    system_ext_specific: true,
+}
+
+android_app_import {
+    enforce_uses_libs: false,
+    dex_preopt: {
+        enabled: false,
+    },
+    name: "OpenColor.com.coloros.baseocrscanner",
+    apk: "apks/com.coloros.baseocrscanner.apk",
+    certificate: "platform",
+    privileged: false,
+    optional_uses_libs: ["androidx.window.extensions", "androidx.window.sidecar"],
+    system_ext_specific: true,
+}
+
+android_app_import {
+    enforce_uses_libs: false,
+    dex_preopt: {
+        enabled: false,
+    },
+    name: "OpenColor.com.oplus.obrain",
+    apk: "apks/com.oplus.obrain.apk",
+    certificate: "platform",
+    privileged: false,
+    system_ext_specific: true,
+}
+
+android_app_import {
+    enforce_uses_libs: false,
+    dex_preopt: {
+        enabled: false,
+    },
+    name: "OpenColor.com.opos.ads",
+    apk: "apks/com.opos.ads.apk",
+    certificate: "platform",
+    privileged: false,
+    system_ext_specific: true,
+}
+
+android_app_import {
+    enforce_uses_libs: false,
+    dex_preopt: {
+        enabled: false,
+    },
+    name: "OpenColor.com.oplus.ovoicemanager",
+    apk: "apks/com.oplus.ovoicemanager.apk",
+    certificate: "platform",
+    privileged: false,
+    system_ext_specific: true,
+}
+
+android_app_import {
+    enforce_uses_libs: false,
+    dex_preopt: {
+        enabled: false,
+    },
+    name: "OpenColor.com.heytap.openid",
+    apk: "apks/com.heytap.openid.apk",
+    certificate: "platform",
+    privileged: true,
+    optional_uses_libs: ["androidx.window.extensions", "androidx.window.sidecar"],
+    system_ext_specific: true,
+}
+
+android_app_import {
+    enforce_uses_libs: false,
+    dex_preopt: {
+        enabled: false,
+    },
+    name: "OpenColor.com.oplus.aiwidgets",
+    apk: "apks/com.oplus.aiwidgets.apk",
+    certificate: "platform",
+    privileged: false,
+    optional_uses_libs: ["androidx.window.extensions", "androidx.window.sidecar"],
+    system_ext_specific: true,
+}
+
+android_app_import {
+    enforce_uses_libs: false,
+    dex_preopt: {
+        enabled: false,
+    },
+    name: "OpenColor.com.oplus.aiseal",
+    apk: "apks/com.oplus.aiseal.apk",
+    certificate: "platform",
+    privileged: true,
+    system_ext_specific: true,
+}
+
+android_app_import {
+    enforce_uses_libs: false,
+    dex_preopt: {
+        enabled: false,
+    },
+    name: "OpenColor.com.coloros.remoteguardservice",
+    apk: "apks/com.coloros.remoteguardservice.apk",
+    certificate: "platform",
+    privileged: true,
+    system_ext_specific: true,
+}
+
+android_app_import {
+    enforce_uses_libs: false,
+    dex_preopt: {
+        enabled: false,
+    },
+    name: "OpenColor.com.oppo.instant.local.service",
+    apk: "apks/com.oppo.instant.local.service.apk",
+    certificate: "platform",
+    privileged: false,
+    system_ext_specific: true,
+}
+
+android_app_import {
+    enforce_uses_libs: false,
+    dex_preopt: {
+        enabled: false,
+    },
+    name: "OpenColor.com.heytap.vip",
+    apk: "apks/com.heytap.vip.apk",
+    certificate: "platform",
+    privileged: true,
+    system_ext_specific: true,
+}
+
+android_app_import {
+    enforce_uses_libs: false,
+    dex_preopt: {
+        enabled: false,
+    },
+    name: "OpenColor.com.android.appsearch.aiseal.config",
+    apk: "apks/com.android.appsearch.aiseal.config.apk",
+    certificate: "platform",
+    privileged: false,
+    overrides: ["AppSearchAiSealConfig"],
+    system_ext_specific: true,
+}
+
+prebuilt_etc {
+    name: "OpenColor.privapp_permissions",
+    src: "privapp-permissions-opencolor.xml",
+    filename_from_src: true,
+    relative_install_path: "permissions",
+    system_ext_specific: true,
+}
+
+prebuilt_etc {
+    name: "OpenColor.stub_libraries_xml",
+    src: "opencolor-stub-libraries.xml",
+    filename_from_src: true,
+    relative_install_path: "permissions",
+    system_ext_specific: true,
+}
+
+prebuilt_etc {
+    name: "OpenColor.stub_libraries_jar",
+    src: "opencolor-stub-libraries.jar",
+    filename_from_src: true,
+    system_ext_specific: true,
+}

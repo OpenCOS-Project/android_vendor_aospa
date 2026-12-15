@@ -1,0 +1,56 @@
+com.oplus.contentportal: no matching donor privapp rules, review before enabling
+com.heytap.colorfulengine: no matching donor privapp rules, review before enabling
+com.oplus.postmanservice: sharedUserId=android.uid.system, verify signing and UID peers
+com.oplus.battery: sharedUserId=android.uid.system, verify signing and UID peers
+com.oplus.engineernetwork: sharedUserId=android.uid.system, verify signing and UID peers
+com.oplus.exsystemservice: sharedUserId=android.uid.system, verify signing and UID peers
+com.oplus.wirelesssettings: sharedUserId=android.uid.system, verify signing and UID peers
+com.oplus.securitypermission: sharedUserId=android.uid.system, verify signing and UID peers
+com.oplus.trafficmonitor: sharedUserId=android.uid.system, verify signing and UID peers
+com.oplus.engineermode: sharedUserId=android.uid.system, verify signing and UID peers
+com.oplus.notificationmanager: sharedUserId=android.uid.system, verify signing and UID peers
+com.oplus.wifibackuprestore: sharedUserId=android.uid.system, verify signing and UID peers
+com.oplus.sau: sharedUserId=android.uid.system, verify signing and UID peers
+com.oplus.ndsf: no matching donor privapp rules, review before enabling
+com.oplus.mediaturbo: sharedUserId=android.uid.system, verify signing and UID peers
+com.coloros.securityguard: no matching donor privapp rules, review before enabling
+com.oplus.olc: sharedUserId=android.uid.system, verify signing and UID peers
+com.oplus.onetrace: sharedUserId=android.uid.system, verify signing and UID peers
+com.oplus.apprecover: no matching donor privapp rules, review before enabling
+com.oplus.appbooster: sharedUserId=android.uid.system, verify signing and UID peers
+com.oplus.appbooster: no matching donor privapp rules, review before enabling
+com.oplus.plugin: no matching donor privapp rules, review before enabling
+com.oplus.athena: sharedUserId=android.uid.system, verify signing and UID peers
+com.oplus.powermonitor: sharedUserId=android.uid.system, verify signing and UID peers
+com.globaldrag.dragplugin: no matching donor privapp rules, review before enabling
+com.oplus.qualityprotect: sharedUserId=android.uid.system, verify signing and UID peers
+com.oplus.blur: no matching donor privapp rules, review before enabling
+com.oplus.nearcomm: sharedUserId=android.uid.system, verify signing and UID peers
+com.oplus.subsys: sharedUserId=android.uid.system, verify signing and UID peers
+com.oplus.audio.effectcenter: sharedUserId=android.uid.system, verify signing and UID peers
+com.oplus.sandbox.runtime: no matching donor privapp rules, review before enabling
+com.oplus.atlas: sharedUserId=android.uid.system, verify signing and UID peers
+com.oplus.healthservice: sharedUserId=android.uid.system, verify signing and UID peers
+com.oplus.lfeh: sharedUserId=android.uid.system, verify signing and UID peers
+com.oplus.appplatform: sharedUserId=android.uid.system, verify signing and UID peers
+com.oplus.bttestmode: sharedUserId=android.uid.system, verify signing and UID peers
+com.oplus.owkservice: sharedUserId=android.uid.system, verify signing and UID peers
+com.oplus.sauhelper: sharedUserId=android.uid.system, verify signing and UID peers
+com.android.phone: sharedUserId=android.uid.phone, verify signing and UID peers
+com.android.incallui: sharedUserId=android.uid.phone, verify signing and UID peers
+com.android.server.telecom: sharedUserId=android.uid.system, verify signing and UID peers
+com.android.providers.contacts: sharedUserId=android.uid.shared, verify signing and UID peers
+com.android.mms.service: sharedUserId=android.uid.phone, verify signing and UID peers
+com.android.providers.telephony: sharedUserId=android.uid.phone, verify signing and UID peers
+com.oplus.nrMode: no matching donor privapp rules, review before enabling
+com.nearme.instant.platform: sharedUserId=oppo.uid.instant, verify signing and UID peers
+com.heytap.htms: sharedUserId=android.uid.htmsenv, verify signing and UID peers
+com.oplus.aiunit: no matching donor privapp rules, review before enabling
+com.nearme.gamecenter: sharedUserId=oppo.uid.gc, verify signing and UID peers
+com.heytap.mcs: sharedUserId=android.uid.system, verify signing and UID peers
+com.nearme.instant.card: sharedUserId=oppo.uid.instant, verify signing and UID peers
+com.oplus.aiunit.plugin.pcr: plug-in data, verify loader path and original signature
+com.oplus.obrain: sharedUserId=android.uid.system, verify signing and UID peers
+com.heytap.openid: sharedUserId=com.heytap.osec.kms, verify signing and UID peers
+com.oplus.aiseal: no matching donor privapp rules, review before enabling
+com.heytap.vip: no matching donor privapp rules, review before enabling

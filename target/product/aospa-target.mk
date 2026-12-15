@@ -334,6 +334,10 @@ ifeq ($(TARGET_OPLUS_SAFECENTER),true)
 PRODUCT_PACKAGES += OplusSafeCenter
 endif
 
+ifeq ($(TARGET_OPLUS_APPS_ALL),true)
+$(call inherit-product, vendor/aospa/oplus/apps-all/apps-all.mk)
+endif
+
 # TextClassifier
 PRODUCT_PACKAGES += \
     libtextclassifier_annotator_en_model \
