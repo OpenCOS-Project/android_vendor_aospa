@@ -1,3 +1,5 @@
 oplus/apps/Settings.apk filter=lfs diff=lfs merge=lfs -text
 oplus/camera/OplusCamera.apk filter=lfs diff=lfs merge=lfs -text
 oplus/apps-all/apks/*.apk filter=lfs diff=lfs merge=lfs -text
+oplus/assets/** filter=lfs diff=lfs merge=lfs -text
+oplus/systemui/overlay/*.apk filter=lfs diff=lfs merge=lfs -text

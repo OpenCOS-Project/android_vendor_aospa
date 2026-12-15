@@ -14,6 +14,8 @@ TARGET_OPLUS_SAFECENTER := true
 TARGET_OPLUS_CAMERA := true
 TARGET_OPLUS_APPS_ALL := true
 
+include vendor/aospa/oplus/assets/assets.mk
+
 $(call inherit-product, $(SRC_TARGET_DIR)/product/core_64_bit_only.mk)
 $(call inherit-product, $(SRC_TARGET_DIR)/product/aosp_base_telephony.mk)
 $(call inherit-product, device/motorola/hiphi/device.mk)

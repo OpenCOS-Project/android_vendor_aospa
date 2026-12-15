@@ -62,7 +62,6 @@ PRODUCT_PACKAGES += \
     OpenColor.com.android.wallpaper.livepicker \
     OpenColor.com.oplus.location \
     OpenColor.com.oplus.beaconlink \
-    OpenColor.com.oplus.gesture \
     OpenColor.com.oplus.dfs \
     OpenColor.com.oplus.battery \
     OpenColor.com.oplus.colorx \

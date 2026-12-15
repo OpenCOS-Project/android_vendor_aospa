@@ -276,7 +276,28 @@ PRODUCT_PACKAGES += \
     SystemUIResCommon_Sys-overlay \
     OplusSystemuiResOverlay-overlay \
     SystemUIFingerprintRes_17_0_New_QY_Icon-overlay \
-    SystemUIFingerprintRes_17_0_New_QY_Press-overlay
+    SystemUIFingerprintRes_17_0_New_QY_Press-overlay \
+    SystemUIFingerprintRes_17_0_New_FY_Icon-overlay \
+    SystemUIFingerprintRes_17_0_New_FY_Press-overlay \
+    SystemUIFingerprintRes_17_0_New_HY_Icon-overlay \
+    SystemUIFingerprintRes_17_0_New_HY_Press-overlay \
+    SystemUIFingerprintRes_17_0_New_Halo_Icon-overlay \
+    SystemUIFingerprintRes_17_0_New_Halo_Press-overlay \
+    SystemUIFingerprintRes_17_0_New_JD_Icon-overlay \
+    SystemUIFingerprintRes_17_0_New_JD_Press-overlay \
+    SystemUIFingerprintRes_17_0_New_JJ_Icon-overlay \
+    SystemUIFingerprintRes_17_0_New_LY_Icon-overlay \
+    SystemUIFingerprintRes_17_0_New_LY_Press-overlay \
+    SystemUIFingerprintRes_17_0_New_MelodicStream_Icon-overlay \
+    SystemUIFingerprintRes_17_0_New_MelodicStream_Press-overlay \
+    SystemUIFingerprintRes_17_0_New_NONE_Press-overlay \
+    SystemUIFingerprintRes_17_0_New_SW_Icon-overlay \
+    SystemUIFingerprintRes_17_0_New_SW_Press-overlay \
+    SystemUIFingerprintRes_17_0_New_XW_Icon-overlay \
+    SystemUIFingerprintRes_17_0_New_XW_Press-overlay \
+    SystemUIFingerprintRes_17_0_New_ZF_Icon-overlay \
+    SystemUIFingerprintRes_17_0_New_ZF_Press-overlay \
+    com_android_wallpaper_livepicker_overlay_24831-overlay
 endif
 
 ifeq ($(TARGET_OPLUS_SETUPWIZARD),true)

@@ -128,3 +128,381 @@ prebuilt_overlay {
     filename_from_src: true,
     system_ext_specific: true,
 }
+
+android_app_import {
+    name: "SystemUIFingerprintRes_17_0_New_FY_Icon",
+    apk: "overlay/SystemUIFingerprintRes_17_0_New_FY_Icon.apk",
+    certificate: "platform",
+    system_ext_specific: true,
+    dex_preopt: {
+        enabled: false,
+    },
+}
+
+prebuilt_overlay {
+    name: "SystemUIFingerprintRes_17_0_New_FY_Icon-overlay",
+    src: ":SystemUIFingerprintRes_17_0_New_FY_Icon",
+    compile_multilib: "common",
+    filename_from_src: true,
+    system_ext_specific: true,
+}
+
+android_app_import {
+    name: "SystemUIFingerprintRes_17_0_New_FY_Press",
+    apk: "overlay/SystemUIFingerprintRes_17_0_New_FY_Press.apk",
+    certificate: "platform",
+    system_ext_specific: true,
+    dex_preopt: {
+        enabled: false,
+    },
+}
+
+prebuilt_overlay {
+    name: "SystemUIFingerprintRes_17_0_New_FY_Press-overlay",
+    src: ":SystemUIFingerprintRes_17_0_New_FY_Press",
+    compile_multilib: "common",
+    filename_from_src: true,
+    system_ext_specific: true,
+}
+
+android_app_import {
+    name: "SystemUIFingerprintRes_17_0_New_HY_Icon",
+    apk: "overlay/SystemUIFingerprintRes_17_0_New_HY_Icon.apk",
+    certificate: "platform",
+    system_ext_specific: true,
+    dex_preopt: {
+        enabled: false,
+    },
+}
+
+prebuilt_overlay {
+    name: "SystemUIFingerprintRes_17_0_New_HY_Icon-overlay",
+    src: ":SystemUIFingerprintRes_17_0_New_HY_Icon",
+    compile_multilib: "common",
+    filename_from_src: true,
+    system_ext_specific: true,
+}
+
+android_app_import {
+    name: "SystemUIFingerprintRes_17_0_New_HY_Press",
+    apk: "overlay/SystemUIFingerprintRes_17_0_New_HY_Press.apk",
+    certificate: "platform",
+    system_ext_specific: true,
+    dex_preopt: {
+        enabled: false,
+    },
+}
+
+prebuilt_overlay {
+    name: "SystemUIFingerprintRes_17_0_New_HY_Press-overlay",
+    src: ":SystemUIFingerprintRes_17_0_New_HY_Press",
+    compile_multilib: "common",
+    filename_from_src: true,
+    system_ext_specific: true,
+}
+
+android_app_import {
+    name: "SystemUIFingerprintRes_17_0_New_Halo_Icon",
+    apk: "overlay/SystemUIFingerprintRes_17_0_New_Halo_Icon.apk",
+    certificate: "platform",
+    system_ext_specific: true,
+    dex_preopt: {
+        enabled: false,
+    },
+}
+
+prebuilt_overlay {
+    name: "SystemUIFingerprintRes_17_0_New_Halo_Icon-overlay",
+    src: ":SystemUIFingerprintRes_17_0_New_Halo_Icon",
+    compile_multilib: "common",
+    filename_from_src: true,
+    system_ext_specific: true,
+}
+
+android_app_import {
+    name: "SystemUIFingerprintRes_17_0_New_Halo_Press",
+    apk: "overlay/SystemUIFingerprintRes_17_0_New_Halo_Press.apk",
+    certificate: "platform",
+    system_ext_specific: true,
+    dex_preopt: {
+        enabled: false,
+    },
+}
+
+prebuilt_overlay {
+    name: "SystemUIFingerprintRes_17_0_New_Halo_Press-overlay",
+    src: ":SystemUIFingerprintRes_17_0_New_Halo_Press",
+    compile_multilib: "common",
+    filename_from_src: true,
+    system_ext_specific: true,
+}
+
+android_app_import {
+    name: "SystemUIFingerprintRes_17_0_New_JD_Icon",
+    apk: "overlay/SystemUIFingerprintRes_17_0_New_JD_Icon.apk",
+    certificate: "platform",
+    system_ext_specific: true,
+    dex_preopt: {
+        enabled: false,
+    },
+}
+
+prebuilt_overlay {
+    name: "SystemUIFingerprintRes_17_0_New_JD_Icon-overlay",
+    src: ":SystemUIFingerprintRes_17_0_New_JD_Icon",
+    compile_multilib: "common",
+    filename_from_src: true,
+    system_ext_specific: true,
+}
+
+android_app_import {
+    name: "SystemUIFingerprintRes_17_0_New_JD_Press",
+    apk: "overlay/SystemUIFingerprintRes_17_0_New_JD_Press.apk",
+    certificate: "platform",
+    system_ext_specific: true,
+    dex_preopt: {
+        enabled: false,
+    },
+}
+
+prebuilt_overlay {
+    name: "SystemUIFingerprintRes_17_0_New_JD_Press-overlay",
+    src: ":SystemUIFingerprintRes_17_0_New_JD_Press",
+    compile_multilib: "common",
+    filename_from_src: true,
+    system_ext_specific: true,
+}
+
+android_app_import {
+    name: "SystemUIFingerprintRes_17_0_New_JJ_Icon",
+    apk: "overlay/SystemUIFingerprintRes_17_0_New_JJ_Icon.apk",
+    certificate: "platform",
+    system_ext_specific: true,
+    dex_preopt: {
+        enabled: false,
+    },
+}
+
+prebuilt_overlay {
+    name: "SystemUIFingerprintRes_17_0_New_JJ_Icon-overlay",
+    src: ":SystemUIFingerprintRes_17_0_New_JJ_Icon",
+    compile_multilib: "common",
+    filename_from_src: true,
+    system_ext_specific: true,
+}
+
+android_app_import {
+    name: "SystemUIFingerprintRes_17_0_New_LY_Icon",
+    apk: "overlay/SystemUIFingerprintRes_17_0_New_LY_Icon.apk",
+    certificate: "platform",
+    system_ext_specific: true,
+    dex_preopt: {
+        enabled: false,
+    },
+}
+
+prebuilt_overlay {
+    name: "SystemUIFingerprintRes_17_0_New_LY_Icon-overlay",
+    src: ":SystemUIFingerprintRes_17_0_New_LY_Icon",
+    compile_multilib: "common",
+    filename_from_src: true,
+    system_ext_specific: true,
+}
+
+android_app_import {
+    name: "SystemUIFingerprintRes_17_0_New_LY_Press",
+    apk: "overlay/SystemUIFingerprintRes_17_0_New_LY_Press.apk",
+    certificate: "platform",
+    system_ext_specific: true,
+    dex_preopt: {
+        enabled: false,
+    },
+}
+
+prebuilt_overlay {
+    name: "SystemUIFingerprintRes_17_0_New_LY_Press-overlay",
+    src: ":SystemUIFingerprintRes_17_0_New_LY_Press",
+    compile_multilib: "common",
+    filename_from_src: true,
+    system_ext_specific: true,
+}
+
+android_app_import {
+    name: "SystemUIFingerprintRes_17_0_New_MelodicStream_Icon",
+    apk: "overlay/SystemUIFingerprintRes_17_0_New_MelodicStream_Icon.apk",
+    certificate: "platform",
+    system_ext_specific: true,
+    dex_preopt: {
+        enabled: false,
+    },
+}
+
+prebuilt_overlay {
+    name: "SystemUIFingerprintRes_17_0_New_MelodicStream_Icon-overlay",
+    src: ":SystemUIFingerprintRes_17_0_New_MelodicStream_Icon",
+    compile_multilib: "common",
+    filename_from_src: true,
+    system_ext_specific: true,
+}
+
+android_app_import {
+    name: "SystemUIFingerprintRes_17_0_New_MelodicStream_Press",
+    apk: "overlay/SystemUIFingerprintRes_17_0_New_MelodicStream_Press.apk",
+    certificate: "platform",
+    system_ext_specific: true,
+    dex_preopt: {
+        enabled: false,
+    },
+}
+
+prebuilt_overlay {
+    name: "SystemUIFingerprintRes_17_0_New_MelodicStream_Press-overlay",
+    src: ":SystemUIFingerprintRes_17_0_New_MelodicStream_Press",
+    compile_multilib: "common",
+    filename_from_src: true,
+    system_ext_specific: true,
+}
+
+android_app_import {
+    name: "SystemUIFingerprintRes_17_0_New_NONE_Press",
+    apk: "overlay/SystemUIFingerprintRes_17_0_New_NONE_Press.apk",
+    certificate: "platform",
+    system_ext_specific: true,
+    dex_preopt: {
+        enabled: false,
+    },
+}
+
+prebuilt_overlay {
+    name: "SystemUIFingerprintRes_17_0_New_NONE_Press-overlay",
+    src: ":SystemUIFingerprintRes_17_0_New_NONE_Press",
+    compile_multilib: "common",
+    filename_from_src: true,
+    system_ext_specific: true,
+}
+
+android_app_import {
+    name: "SystemUIFingerprintRes_17_0_New_SW_Icon",
+    apk: "overlay/SystemUIFingerprintRes_17_0_New_SW_Icon.apk",
+    certificate: "platform",
+    system_ext_specific: true,
+    dex_preopt: {
+        enabled: false,
+    },
+}
+
+prebuilt_overlay {
+    name: "SystemUIFingerprintRes_17_0_New_SW_Icon-overlay",
+    src: ":SystemUIFingerprintRes_17_0_New_SW_Icon",
+    compile_multilib: "common",
+    filename_from_src: true,
+    system_ext_specific: true,
+}
+
+android_app_import {
+    name: "SystemUIFingerprintRes_17_0_New_SW_Press",
+    apk: "overlay/SystemUIFingerprintRes_17_0_New_SW_Press.apk",
+    certificate: "platform",
+    system_ext_specific: true,
+    dex_preopt: {
+        enabled: false,
+    },
+}
+
+prebuilt_overlay {
+    name: "SystemUIFingerprintRes_17_0_New_SW_Press-overlay",
+    src: ":SystemUIFingerprintRes_17_0_New_SW_Press",
+    compile_multilib: "common",
+    filename_from_src: true,
+    system_ext_specific: true,
+}
+
+android_app_import {
+    name: "SystemUIFingerprintRes_17_0_New_XW_Icon",
+    apk: "overlay/SystemUIFingerprintRes_17_0_New_XW_Icon.apk",
+    certificate: "platform",
+    system_ext_specific: true,
+    dex_preopt: {
+        enabled: false,
+    },
+}
+
+prebuilt_overlay {
+    name: "SystemUIFingerprintRes_17_0_New_XW_Icon-overlay",
+    src: ":SystemUIFingerprintRes_17_0_New_XW_Icon",
+    compile_multilib: "common",
+    filename_from_src: true,
+    system_ext_specific: true,
+}
+
+android_app_import {
+    name: "SystemUIFingerprintRes_17_0_New_XW_Press",
+    apk: "overlay/SystemUIFingerprintRes_17_0_New_XW_Press.apk",
+    certificate: "platform",
+    system_ext_specific: true,
+    dex_preopt: {
+        enabled: false,
+    },
+}
+
+prebuilt_overlay {
+    name: "SystemUIFingerprintRes_17_0_New_XW_Press-overlay",
+    src: ":SystemUIFingerprintRes_17_0_New_XW_Press",
+    compile_multilib: "common",
+    filename_from_src: true,
+    system_ext_specific: true,
+}
+
+android_app_import {
+    name: "SystemUIFingerprintRes_17_0_New_ZF_Icon",
+    apk: "overlay/SystemUIFingerprintRes_17_0_New_ZF_Icon.apk",
+    certificate: "platform",
+    system_ext_specific: true,
+    dex_preopt: {
+        enabled: false,
+    },
+}
+
+prebuilt_overlay {
+    name: "SystemUIFingerprintRes_17_0_New_ZF_Icon-overlay",
+    src: ":SystemUIFingerprintRes_17_0_New_ZF_Icon",
+    compile_multilib: "common",
+    filename_from_src: true,
+    system_ext_specific: true,
+}
+
+android_app_import {
+    name: "SystemUIFingerprintRes_17_0_New_ZF_Press",
+    apk: "overlay/SystemUIFingerprintRes_17_0_New_ZF_Press.apk",
+    certificate: "platform",
+    system_ext_specific: true,
+    dex_preopt: {
+        enabled: false,
+    },
+}
+
+prebuilt_overlay {
+    name: "SystemUIFingerprintRes_17_0_New_ZF_Press-overlay",
+    src: ":SystemUIFingerprintRes_17_0_New_ZF_Press",
+    compile_multilib: "common",
+    filename_from_src: true,
+    system_ext_specific: true,
+}
+
+android_app_import {
+    name: "com_android_wallpaper_livepicker_overlay_24831",
+    apk: "overlay/com.android.wallpaper.livepicker.overlay.24831.apk",
+    certificate: "platform",
+    system_ext_specific: true,
+    dex_preopt: {
+        enabled: false,
+    },
+}
+
+prebuilt_overlay {
+    name: "com_android_wallpaper_livepicker_overlay_24831-overlay",
+    src: ":com_android_wallpaper_livepicker_overlay_24831",
+    compile_multilib: "common",
+    filename_from_src: true,
+    system_ext_specific: true,
+}
