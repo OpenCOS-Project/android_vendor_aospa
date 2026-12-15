@@ -4,7 +4,13 @@ package com.oplus.nearx.track;
 public class TrackApi {
     public static final Companion Companion = new Companion();
 
+    public static class c {
+    }
+
     public static class Companion {
+        public static void a(android.app.Application application, c config) {
+        }
+
         public TrackApi getInstance(long id) {
             return new TrackApi();
         }
@@ -59,6 +65,9 @@ public class TrackApi {
 
     public static void staticInitIfUninitialized(android.app.Application application,
             StaticConfig config) {
+    }
+
+    public static void a(android.app.Application application, c config) {
     }
 
     public static void m(boolean arg0) {
