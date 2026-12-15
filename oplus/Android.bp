@@ -4,6 +4,11 @@ dex_import {
 }
 
 dex_import {
+    name: "oplus-services",
+    jars: ["oplus-services.jar"],
+}
+
+dex_import {
     name: "oplus-framework2",
     jars: ["oplus-framework2.jar"],
 }
