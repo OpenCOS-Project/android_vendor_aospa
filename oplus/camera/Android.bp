@@ -1,0 +1,26 @@
+android_app_import {
+    name: "OplusCamera",
+    apk: "OplusCamera.apk",
+    certificate: "platform",
+    privileged: true,
+    system_ext_specific: true,
+    overrides: ["Aperture"],
+    dex_preopt: {
+        enabled: false,
+    },
+    required: ["privapp-permissions-oplus-camera"],
+    optional_uses_libs: [
+        "org.apache.http.legacy",
+        "com.oplus.camera.unit.sdk",
+        "androidx.window.extensions",
+        "androidx.window.sidecar",
+    ],
+}
+
+prebuilt_etc {
+    name: "privapp-permissions-oplus-camera",
+    src: "privapp-permissions-oplus-camera.xml",
+    filename_from_src: true,
+    sub_dir: "permissions",
+    system_ext_specific: true,
+}

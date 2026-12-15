@@ -47,8 +47,16 @@ PRODUCT_SYSTEM_PROPERTIES += \
 $(call inherit-product, vendor/aospa/bootanimation/bootanimation.mk)
 
 # Camera
+ifneq ($(TARGET_EXCLUDES_APERTURE),true)
+ifneq ($(TARGET_OPLUS_CAMERA),true)
 PRODUCT_PACKAGES += \
     Aperture
+endif
+endif
+
+ifeq ($(TARGET_OPLUS_CAMERA),true)
+PRODUCT_PACKAGES += OplusCamera
+endif
 
 # curl
 PRODUCT_PACKAGES += \

@@ -11,6 +11,7 @@ TARGET_OPLUS_SETTINGS := true
 TARGET_OPLUS_PACKAGE_INSTALLER := true
 TARGET_OPLUS_FILEMANAGER := true
 TARGET_OPLUS_SAFECENTER := true
+TARGET_OPLUS_CAMERA := true
 
 $(call inherit-product, $(SRC_TARGET_DIR)/product/core_64_bit_only.mk)
 $(call inherit-product, $(SRC_TARGET_DIR)/product/aosp_base_telephony.mk)
