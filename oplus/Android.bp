@@ -6,6 +6,9 @@ dex_import {
 dex_import {
     name: "oplus-services",
     jars: ["oplus-services.jar"],
+    dex_preopt: {
+        enabled: false,
+    },
 }
 
 dex_import {
