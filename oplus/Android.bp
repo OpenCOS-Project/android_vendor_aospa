@@ -4,15 +4,8 @@ dex_import {
 }
 
 dex_import {
-    name: "oplus-services-prebuilt",
-    jars: ["oplus-services.jar"],
-}
-
-java_library {
     name: "oplus-services",
-    static_libs: ["oplus-services-prebuilt"],
-    installable: true,
-    sdk_version: "core_platform",
+    jars: ["oplus-services.jar"],
 }
 
 dex_import {
