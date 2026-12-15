@@ -8,7 +8,11 @@ android_app_import {
     dex_preopt: {
         enabled: false,
     },
-    required: ["privapp-permissions-oplus-camera"],
+    required: [
+        "privapp-permissions-oplus-camera",
+        "com.oplus.camera.unit.sdk",
+        "com.oplus.camera.unit.sdk.adapter",
+    ],
     optional_uses_libs: [
         "org.apache.http.legacy",
         "com.oplus.camera.unit.sdk",
@@ -20,6 +24,49 @@ android_app_import {
 prebuilt_etc {
     name: "privapp-permissions-oplus-camera",
     src: "privapp-permissions-oplus-camera.xml",
+    filename_from_src: true,
+    sub_dir: "permissions",
+    system_ext_specific: true,
+}
+
+dex_import {
+    name: "com.oplus.camera.unit.sdk-prebuilt",
+    jars: ["com.oplus.camera.unit.sdk.jar"],
+}
+
+java_library {
+    name: "com.oplus.camera.unit.sdk",
+    dex_preopt: {
+        enabled: false,
+    },
+    static_libs: ["com.oplus.camera.unit.sdk-prebuilt"],
+    provides_uses_lib: "com.oplus.camera.unit.sdk",
+    installable: true,
+    system_ext_specific: true,
+    required: ["com.oplus.camera.unit.sdk.xml"],
+    sdk_version: "core_platform",
+}
+
+dex_import {
+    name: "com.oplus.camera.unit.sdk.adapter-prebuilt",
+    jars: ["com.oplus.camera.unit.sdk.adapter.jar"],
+}
+
+java_library {
+    name: "com.oplus.camera.unit.sdk.adapter",
+    dex_preopt: {
+        enabled: false,
+    },
+    static_libs: ["com.oplus.camera.unit.sdk.adapter-prebuilt"],
+    provides_uses_lib: "com.oplus.camera.unit.sdk.adapter",
+    installable: true,
+    system_ext_specific: true,
+    sdk_version: "core_platform",
+}
+
+prebuilt_etc {
+    name: "com.oplus.camera.unit.sdk.xml",
+    src: "com.oplus.camera.unit.sdk.xml",
     filename_from_src: true,
     sub_dir: "permissions",
     system_ext_specific: true,

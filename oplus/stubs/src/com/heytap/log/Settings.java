@@ -13,6 +13,10 @@ public final class Settings {
         String getOuid();
     }
 
+    public String getPath() {
+        return "";
+    }
+
     public static final class Builder {
         public Builder(Context context, String app, String key, String name,
                 ICustomIDProvider id, IOpenIdProvider openId) {}

@@ -11,7 +11,19 @@ public final class Nogger {
         return new File[0];
     }
 
+    public void d(String tag, String message) {}
+
     public void d(String tag, String message, boolean persist) {}
+
+    public void e(String tag, String message) {}
+
+    public void i(String tag, String message) {}
+
+    public void v(String tag, String message) {}
+
+    public void v(String tag, String message, boolean persist) {}
+
+    public void w(String tag, String message) {}
 
     public void e(String tag, String message, boolean persist) {}
 
