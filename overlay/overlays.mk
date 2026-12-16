@@ -25,6 +25,9 @@ PRODUCT_PACKAGES += \
     OpenCOSSystemUIOverlay \
     OpenCOSWifiOverlay \
     OpenCOSBluetoothOverlay \
+    OpenCOSSettingsOverlay \
+    OpenCOSOtaOverlay \
+    OpenCOSRomUpdateOverlay \
     ParanoidLauncherOverlay \
     PixelThemesStub
 

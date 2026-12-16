@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="card_title_coloros">OpenColor པར་གཞི་གསར་བ་སྒྲིག་འཇུག་བྱས་ནས་རྒྱུད་ཁོངས་ཀྱི་རྩོལ་ནུས་གསར་ཤོས་ཉམས་ལེན་བྱེད།</string>
+    <string name="card_title_coloros_latest">རིམ་སྤོ་བྱས་ནས་ OpenColor པར་གཞི་གསར་བའི་བྱེད་ནུས་ཉམས་ལེན་བྱེད།</string>
+    <string name="card_title_coloros_new">OpenColor པར་གཞི་གསར་བ་སྒྲིག་འཇུག་བྱས་ནས་རྩོལ་ནུས་གསར་ཤོས་ཉམས་ལེན་བྱེད།</string>
+</resources>

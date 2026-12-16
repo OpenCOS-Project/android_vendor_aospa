@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="card_title_coloros">Update your system to enjoy new OpenColor features.</string>
+    <string name="card_title_coloros_latest">Update to enjoy the latest OpenColor features.</string>
+    <string name="card_title_coloros_new">Update your system to enjoy new OpenColor features.</string>
+    <string name="questionnaire_os">OpenColor %S</string>
+</resources>

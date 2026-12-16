@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="card_title_coloros">OpenColor-ийн шинэ хувилбарыг суулгаж, системийн хамгийн сүүлийн функцүүдийг туршиж үзнэ үү</string>
+    <string name="card_title_coloros_latest">OpenColor-ийн шинэ хувилбарын үйлдлүүдийг ашиглахын тулд шинэчилнэ үү</string>
+    <string name="card_title_coloros_new">OpenColor-ийн шинэ хувилбарыг суулгаж, хамгийн сүүлийн функцүүдийг туршиж үзнэ үү</string>
+</resources>
