@@ -57,4 +57,8 @@ public final class ScalarData {
     public int hashCode() {
         return Objects.hash(group, name, value, description, scene, minimum, maximum, increment);
     }
+
+    public void setValue(java.lang.Number arg0) {  }
+
+    public int intValue() { return 0; }
 }

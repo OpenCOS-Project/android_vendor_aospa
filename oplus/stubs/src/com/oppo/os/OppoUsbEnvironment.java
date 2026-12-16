@@ -46,4 +46,20 @@ public final class OppoUsbEnvironment {
     public static List<String> getOtgPath(Context context) {
         return removablePaths(context, true);
     }
+
+    public static java.io.File getExternalSdDirectory(android.content.Context arg0) { return null; }
+
+    public static java.lang.String getExternalSdState(android.content.Context arg0) { return ""; }
+
+    public static java.lang.String getInternalSdState(android.content.Context arg0) { return ""; }
+
+    public static java.io.File getExternalStorageDirectory() { return null; }
+
+    public static boolean isVolumeMounted(android.content.Context arg0, java.lang.String arg1) { return false; }
+
+    public static boolean isNestMounted() { return false; }
+
+    public static int getPathType(android.content.Context arg0, java.lang.String arg1) { return 0; }
+
+    public static boolean isExternalSDRemoved(android.content.Context arg0) { return false; }
 }

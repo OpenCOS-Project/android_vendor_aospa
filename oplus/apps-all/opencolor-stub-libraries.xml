@@ -7,7 +7,6 @@
     <library name="com.oplus.drs.statistics" file="/system_ext/etc/opencolor-stub-libraries.jar" />
     <library name="com.oplus.statistics" file="/system_ext/etc/opencolor-stub-libraries.jar" />
     <library name="com.oplus.statistics:statistics2" file="/system_ext/etc/opencolor-stub-libraries.jar" />
-    <library name="com.qti.location.sdk" file="/system_ext/etc/opencolor-stub-libraries.jar" />
     <library name="com.tms.nfc" file="/system_ext/etc/opencolor-stub-libraries.jar" />
     <library name="libcdsprpc.so" file="/system_ext/etc/opencolor-stub-libraries.jar" />
     <library name="libneuron_runtime.10.so" file="/system_ext/etc/opencolor-stub-libraries.jar" />
@@ -16,37 +15,16 @@
     <library name="libneuron_runtime.7.so" file="/system_ext/etc/opencolor-stub-libraries.jar" />
     <library name="libneuron_runtime.8.so" file="/system_ext/etc/opencolor-stub-libraries.jar" />
     <library name="libneuron_runtime.9.so" file="/system_ext/etc/opencolor-stub-libraries.jar" />
-    <library name="nfcvendorlib" file="/system_ext/etc/opencolor-stub-libraries.jar" />
     <library name="opex.odmf" file="/system_ext/etc/opencolor-stub-libraries.jar" />
-    <library name="org.ifaa.android.manager.permissions" file="/system_ext/etc/opencolor-stub-libraries.jar" />
     <library name="org.simalliance.openmobileapi" file="/system_ext/etc/opencolor-stub-libraries.jar" />
     <library name="richtap-api" file="/system_ext/etc/opencolor-stub-libraries.jar" />
-    <library name="rsmcService" file="/system_ext/etc/opencolor-stub-libraries.jar" />
-    <library name="subsystem-framework" file="/system_ext/etc/opencolor-stub-libraries.jar" />
     <library name="vendor-oplus-hardware-cryptoeng" file="/system_ext/etc/opencolor-stub-libraries.jar" />
-    <library name="vendor-oplus-hardware.biometrics.fingerprintpay-V1.0" file="/system_ext/etc/opencolor-stub-libraries.jar" />
-    <library name="vendor-oplus-hardware.fido.fido2ca-V1.0" file="/system_ext/etc/opencolor-stub-libraries.jar" />
-    <library name="vendor-oplus-hardware.fido.fidoca-V1.0" file="/system_ext/etc/opencolor-stub-libraries.jar" />
-    <library name="vendor.oplus.hardware.charger" file="/system_ext/etc/opencolor-stub-libraries.jar" />
-    <library name="vendor.oplus.hardware.charger-V1.0" file="/system_ext/etc/opencolor-stub-libraries.jar" />
     <library name="vendor.oplus.hardware.charger-V9" file="/system_ext/etc/opencolor-stub-libraries.jar" />
-    <library name="vendor.oplus.hardware.engineer-V1-java" file="/system_ext/etc/opencolor-stub-libraries.jar" />
-    <library name="vendor.oplus.hardware.engineer-V1.0" file="/system_ext/etc/opencolor-stub-libraries.jar" />
-    <library name="vendor.oplus.hardware.keymint" file="/system_ext/etc/opencolor-stub-libraries.jar" />
-    <library name="vendor.oplus.hardware.misc-V1" file="/system_ext/etc/opencolor-stub-libraries.jar" />
     <library name="vendor.oplus.hardware.nvram-V1.0" file="/system_ext/etc/opencolor-stub-libraries.jar" />
-    <library name="vendor.oplus.hardware.oplusSensor-V1-java" file="/system_ext/etc/opencolor-stub-libraries.jar" />
-    <library name="vendor.oplus.hardware.oplusSensor-V1.0" file="/system_ext/etc/opencolor-stub-libraries.jar" />
-    <library name="vendor.oplus.hardware.pogo_keyboard" file="/system_ext/etc/opencolor-stub-libraries.jar" />
     <library name="vendor.oplus.hardware.power.powermonitor-V1.0" file="/system_ext/etc/opencolor-stub-libraries.jar" />
-    <library name="vendor.oplus.hardware.rpmh-V1" file="/system_ext/etc/opencolor-stub-libraries.jar" />
     <library name="vendor.oplus.hardware.rpmh-V1.0" file="/system_ext/etc/opencolor-stub-libraries.jar" />
     <library name="vendor.oplus.hardware.rpmh-V2.0" file="/system_ext/etc/opencolor-stub-libraries.jar" />
-    <library name="vendor.oplus.hardware.stability.oplus_project-V1" file="/system_ext/etc/opencolor-stub-libraries.jar" />
     <library name="vendor.oplus.hardware.stability.oplus_project-V1.0" file="/system_ext/etc/opencolor-stub-libraries.jar" />
-    <library name="vendor.oplus.hardware.touch-V1" file="/system_ext/etc/opencolor-stub-libraries.jar" />
-    <library name="vendor.oplus.hardware.transmessage" file="/system_ext/etc/opencolor-stub-libraries.jar" />
-    <library name="vendor.oplus.hardware.transmessage-V1.0" file="/system_ext/etc/opencolor-stub-libraries.jar" />
     <library name="vendor.oplus.hardware.wifi-V1.1" file="/system_ext/etc/opencolor-stub-libraries.jar" />
     <library name="vendor.qti.hardware.sensorscalibrate-V1" file="/system_ext/etc/opencolor-stub-libraries.jar" />
     <library name="vendor.qti.hardware.sensorscalibrate-V1.0" file="/system_ext/etc/opencolor-stub-libraries.jar" />

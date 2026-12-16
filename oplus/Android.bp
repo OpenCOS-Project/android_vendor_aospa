@@ -146,3 +146,204 @@ cc_prebuilt_library_shared {
     },
     compile_multilib: "64",
 }
+
+dex_import {
+    name: "subsystem-framework",
+    jars: ["subsystem-framework.jar"],
+}
+
+dex_import {
+    name: "ifaamanager",
+    jars: ["ifaamanager.jar"],
+}
+
+dex_import {
+    name: "vendor.oplus.hardware.pogo_keyboard-V1-java",
+    jars: ["vendor.oplus.hardware.pogo_keyboard-V1-java.jar"],
+}
+
+dex_import {
+    name: "vendor.oplus.hardware.rpmh-V1-java",
+    jars: ["vendor.oplus.hardware.rpmh-V1-java.jar"],
+}
+
+dex_import {
+    name: "oplus-subsystem-service",
+    jars: ["oplus-subsystem-service.jar"],
+    system_ext_specific: true,
+}
+
+dex_import {
+    name: "oplus-subsys-tool",
+    jars: ["oplus-subsys-tool.jar"],
+    system_ext_specific: true,
+}
+
+dex_import {
+    name: "oplus-subsystem-service-ext",
+    jars: ["oplus-subsystem-service-ext.jar"],
+    system_ext_specific: true,
+}
+
+dex_import {
+    name: "oplus-evolution-ext",
+    jars: ["oplus-evolution-ext.jar"],
+    system_ext_specific: true,
+}
+
+dex_import {
+    name: "oplus-evolution-networkless",
+    jars: ["oplus-evolution-networkless.jar"],
+    system_ext_specific: true,
+}
+
+dex_import {
+    name: "oplus-lbs-services",
+    jars: ["oplus-lbs-services.jar"],
+    system_ext_specific: true,
+}
+
+dex_import {
+    name: "subsys-gps-plugin",
+    jars: ["subsys-gps-plugin.jar"],
+    system_ext_specific: true,
+}
+
+dex_import {
+    name: "subsys-wifi-plugin",
+    jars: ["subsys-wifi-plugin.jar"],
+    system_ext_specific: true,
+}
+
+dex_import {
+    name: "com.qti.location.sdk",
+    jars: ["com.qti.location.sdk.jar"],
+    system_ext_specific: true,
+}
+
+dex_import {
+    name: "rsmcService",
+    jars: ["rsmcService.jar"],
+    system_ext_specific: true,
+}
+
+dex_import {
+    name: "nfcvendorlib",
+    jars: ["nfcvendorlib.jar"],
+    system_ext_specific: true,
+}
+
+dex_import {
+    name: "vendor.oplus.hardware.biometrics.fingerprintpay-V1-java",
+    jars: ["vendor.oplus.hardware.biometrics.fingerprintpay-V1-java.jar"],
+    system_ext_specific: true,
+}
+
+dex_import {
+    name: "vendor.oplus.hardware.fido.fido2ca-V1-java",
+    jars: ["vendor.oplus.hardware.fido.fido2ca-V1-java.jar"],
+    system_ext_specific: true,
+}
+
+dex_import {
+    name: "vendor.oplus.hardware.fido.fidoca-V1-java",
+    jars: ["vendor.oplus.hardware.fido.fidoca-V1-java.jar"],
+    system_ext_specific: true,
+}
+
+dex_import {
+    name: "vendor.oplus.hardware.engineer-V1-java",
+    jars: ["vendor.oplus.hardware.engineer-V1-java.jar"],
+    system_ext_specific: true,
+}
+
+dex_import {
+    name: "vendor.oplus.hardware.engineer-V1.0-java",
+    jars: ["vendor.oplus.hardware.engineer-V1.0-java.jar"],
+    system_ext_specific: true,
+}
+
+dex_import {
+    name: "vendor.oplus.hardware.keymint-V1-java",
+    jars: ["vendor.oplus.hardware.keymint-V1-java.jar"],
+    system_ext_specific: true,
+}
+
+dex_import {
+    name: "vendor.oplus.hardware.misc-V1-java",
+    jars: ["vendor.oplus.hardware.misc-V1-java.jar"],
+    system_ext_specific: true,
+}
+
+dex_import {
+    name: "vendor.oplus.hardware.oplusSensor-V1-java",
+    jars: ["vendor.oplus.hardware.oplusSensor-V1-java.jar"],
+    system_ext_specific: true,
+}
+
+dex_import {
+    name: "vendor.oplus.hardware.oplusSensor-V1.0-java",
+    jars: ["vendor.oplus.hardware.oplusSensor-V1.0-java.jar"],
+    system_ext_specific: true,
+}
+
+dex_import {
+    name: "vendor.oplus.hardware.stability.oplus_project-V1-java",
+    jars: ["vendor.oplus.hardware.stability.oplus_project-V1-java.jar"],
+    system_ext_specific: true,
+}
+
+dex_import {
+    name: "vendor.oplus.hardware.touch-V1-java",
+    jars: ["vendor.oplus.hardware.touch-V1-java.jar"],
+    system_ext_specific: true,
+}
+
+dex_import {
+    name: "vendor.oplus.hardware.transmessage-V1-java",
+    jars: ["vendor.oplus.hardware.transmessage-V1-java.jar"],
+    system_ext_specific: true,
+}
+
+dex_import {
+    name: "vendor.oplus.hardware.transmessage-V1.0-java",
+    jars: ["vendor.oplus.hardware.transmessage-V1.0-java.jar"],
+    system_ext_specific: true,
+}
+
+dex_import {
+    name: "vendor.oplus.hardware.charger-V1.0-java",
+    jars: ["vendor.oplus.hardware.charger-V1.0-java.jar"],
+    system_ext_specific: true,
+}
+
+dex_import {
+    name: "vendor.oplus.hardware.charger-V12-java",
+    jars: ["vendor.oplus.hardware.charger-V12-java.jar"],
+    system_ext_specific: true,
+}
+
+dex_import {
+    name: "vendor.oplus.hardware.weaver-V1-java",
+    jars: ["vendor.oplus.hardware.weaver-V1-java.jar"],
+    system_ext_specific: true,
+}
+
+dex_import {
+    name: "vendor.oplus.hardware.riskdetect-V1-java",
+    jars: ["vendor.oplus.hardware.riskdetect-V1-java.jar"],
+    system_ext_specific: true,
+}
+
+prebuilt_etc {
+    name: "opencolor-plk110-libraries.xml",
+    src: "opencolor-plk110-libraries.xml",
+    filename_from_src: true,
+    sub_dir: "permissions",
+    system_ext_specific: true,
+}
+
+dex_import {
+    name: "opencolor-screenshot-builders",
+    jars: ["opencolor-screenshot-builders.jar"],
+}

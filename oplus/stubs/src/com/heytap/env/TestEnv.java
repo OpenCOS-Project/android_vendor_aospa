@@ -32,4 +32,6 @@ public final class TestEnv {
     public static String taphttpPublicKeyTest() {
         return "";
     }
+
+    public static java.lang.String tapHttpSnakeHost() { return ""; }
 }

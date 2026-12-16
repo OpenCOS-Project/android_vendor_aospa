@@ -153,4 +153,30 @@ public final class MediaFile {
     public static boolean isDocFileType(int type) {
         return (type >= 100 && type <= 106 && type != 103) || (type >= 10021 && type <= 10027);
     }
+
+    public static android.net.Uri getDefaultAlarmUri(android.content.Context arg0) { return null; }
+
+    public static boolean isDrmFileType(int arg0) { return false; }
+
+    public static boolean isImageMimeType(java.lang.String arg0) { return false; }
+
+    public static boolean isApkFileType(int arg0) { return false; }
+
+    public static android.net.Uri getDefaultSmsNotificationUri(android.content.Context arg0) { return null; }
+
+    public static boolean isDocMimeType(java.lang.String arg0) { return false; }
+
+    public static android.net.Uri getDefaultNotificationUri(android.content.Context arg0) { return null; }
+
+    public static boolean isCompressFileType(int arg0) { return false; }
+
+    public static int getFileTypeForMimeType(java.lang.String arg0) { return 0; }
+
+    public static boolean isVideoMimeType(java.lang.String arg0) { return false; }
+
+    public static boolean isRawImageMimeType(java.lang.String arg0) { return false; }
+
+    public static java.lang.String getMimeType(java.lang.String arg0, int arg1) { return ""; }
+
+    public static boolean isAudioMimeType(java.lang.String arg0) { return false; }
 }

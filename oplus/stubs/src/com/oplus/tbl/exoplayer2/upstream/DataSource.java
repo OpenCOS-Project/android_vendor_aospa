@@ -15,4 +15,6 @@ public interface DataSource extends DataReader {
     Uri getUri();
     Map<String, List<String>> getResponseHeaders();
     void addTransferListener(TransferListener listener);
+
+
 }

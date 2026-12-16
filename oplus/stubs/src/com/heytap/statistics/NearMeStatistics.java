@@ -9,4 +9,60 @@ public final class NearMeStatistics {
     }
 
     public static void onBaseEvent(Context context, int code, BaseEvent event) {}
+
+    public static void setOpenId(android.content.Context arg0, java.lang.String arg1, java.lang.String arg2, java.lang.String arg3) {  }
+
+    public static void onCommon(android.content.Context arg0, int arg1, java.lang.String arg2, java.lang.String arg3, java.util.Map arg4) {  }
+
+    public static void initStatistics(android.content.Context arg0) {  }
+
+    public static void onEventEnd(android.content.Context arg0, java.lang.String arg1, java.lang.String arg2) {  }
+
+    public static void onBaseEventEnd(android.content.Context arg0, java.lang.String arg1, java.lang.String arg2) {  }
+
+    public static void onBaseEventStart(android.content.Context arg0, java.lang.String arg1, java.util.Map arg2, java.lang.String arg3) {  }
+
+    public static void setChannel(android.content.Context arg0, java.lang.String arg1) {  }
+
+    public static void startUploadCommonNow(android.content.Context arg0) {  }
+
+    public static void ensureChannel(android.content.Context arg0) {  }
+
+    public static boolean formatCheck(java.lang.String arg0, java.lang.String arg1, int arg2) { return false; }
+
+    public static void onUserAction(android.content.Context arg0, int arg1, int arg2) {  }
+
+    public static void onBaseEvent(android.content.Context arg0, com.heytap.statistics.event.BaseEvent arg1) {  }
+
+    public static void onBaseEventStart(android.content.Context arg0, java.lang.String arg1, java.lang.String arg2) {  }
+
+    public static void onEvent(android.content.Context arg0, java.lang.String arg1, java.lang.String arg2, int arg3, long arg4) {  }
+
+    public static void startUpload(android.content.Context arg0) {  }
+
+    public static void setSsoID(android.content.Context arg0, java.lang.String arg1) {  }
+
+    public static void onKVEventStart(android.content.Context arg0, java.lang.String arg1, java.util.Map arg2, java.lang.String arg3) {  }
+
+    public static java.lang.String getChannel(android.content.Context arg0, int arg1) { return ""; }
+
+    public static void onKVEvent(android.content.Context arg0, java.lang.String arg1, java.util.Map arg2, long arg3) {  }
+
+    public static void onError(android.content.Context arg0) {  }
+
+    public static boolean access$000(java.lang.String arg0, java.lang.String arg1, int arg2) { return false; }
+
+    public static void onResume(android.content.Context arg0) {  }
+
+    public static void onKVEventEnd(android.content.Context arg0, java.lang.String arg1, java.lang.String arg2) {  }
+
+    public static void onPause(android.content.Context arg0) {  }
+
+    public static void onEventStart(android.content.Context arg0, java.lang.String arg1, java.lang.String arg2) {  }
+
+    public static com.heytap.statistics.ClientPageVisit sPageVisitAgent = null;
+
+    public static java.util.regex.Pattern EVENTID_PATTERN = null;
+
+    public static com.heytap.statistics.helper.JsonObject sChannel = null;
 }

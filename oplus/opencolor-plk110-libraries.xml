@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<permissions>
+    <library name="oplus-subsystem-service" file="/system_ext/framework/oplus-subsystem-service.jar" dependency="subsystem-framework:oplus-subsys-tool" />
+    <library name="oplus-subsys-tool" file="/system_ext/framework/oplus-subsys-tool.jar" />
+    <library name="com.qti.location.sdk" file="/system_ext/framework/com.qti.location.sdk.jar" />
+    <library name="rsmcService" file="/system_ext/framework/rsmcService.jar" />
+    <library name="nfcvendorlib" file="/system_ext/framework/nfcvendorlib.jar" />
+    <library name="org.ifaa.android.manager.permissions" file="/system/framework/ifaamanager.jar" />
+    <library name="vendor-oplus-hardware.biometrics.fingerprintpay-V1.0" file="/system_ext/framework/vendor.oplus.hardware.biometrics.fingerprintpay-V1-java.jar" />
+    <library name="vendor-oplus-hardware.fido.fido2ca-V1.0" file="/system_ext/framework/vendor.oplus.hardware.fido.fido2ca-V1-java.jar" />
+    <library name="vendor-oplus-hardware.fido.fidoca-V1.0" file="/system_ext/framework/vendor.oplus.hardware.fido.fidoca-V1-java.jar" />
+    <library name="vendor.oplus.hardware.engineer-V1-java" file="/system_ext/framework/vendor.oplus.hardware.engineer-V1-java.jar" />
+    <library name="vendor.oplus.hardware.engineer-V1.0" file="/system_ext/framework/vendor.oplus.hardware.engineer-V1.0-java.jar" />
+    <library name="vendor.oplus.hardware.keymint" file="/system_ext/framework/vendor.oplus.hardware.keymint-V1-java.jar" />
+    <library name="vendor.oplus.hardware.misc-V1" file="/system_ext/framework/vendor.oplus.hardware.misc-V1-java.jar" />
+    <library name="vendor.oplus.hardware.oplusSensor-V1-java" file="/system_ext/framework/vendor.oplus.hardware.oplusSensor-V1-java.jar" />
+    <library name="vendor.oplus.hardware.oplusSensor-V1.0" file="/system_ext/framework/vendor.oplus.hardware.oplusSensor-V1.0-java.jar" />
+    <library name="vendor.oplus.hardware.pogo_keyboard" file="/system/framework/vendor.oplus.hardware.pogo_keyboard-V1-java.jar" />
+    <library name="vendor.oplus.hardware.rpmh-V1" file="/system/framework/vendor.oplus.hardware.rpmh-V1-java.jar" />
+    <library name="vendor.oplus.hardware.stability.oplus_project-V1" file="/system_ext/framework/vendor.oplus.hardware.stability.oplus_project-V1-java.jar" />
+    <library name="vendor.oplus.hardware.touch-V1" file="/system_ext/framework/vendor.oplus.hardware.touch-V1-java.jar" />
+    <library name="vendor.oplus.hardware.transmessage" file="/system_ext/framework/vendor.oplus.hardware.transmessage-V1-java.jar" />
+    <library name="vendor.oplus.hardware.transmessage-V1.0" file="/system_ext/framework/vendor.oplus.hardware.transmessage-V1.0-java.jar" />
+    <library name="vendor.oplus.hardware.charger" file="/system_ext/framework/vendor.oplus.hardware.charger-V12-java.jar" />
+    <library name="vendor.oplus.hardware.charger-V1.0" file="/system_ext/framework/vendor.oplus.hardware.charger-V1.0-java.jar" />
+    <library name="vendor.oplus.hardware.weaver" file="/system_ext/framework/vendor.oplus.hardware.weaver-V1-java.jar" />
+    <library name="vendor-oplus-hardware-riskdetect-V1" file="/system_ext/framework/vendor.oplus.hardware.riskdetect-V1-java.jar" />
+</permissions>

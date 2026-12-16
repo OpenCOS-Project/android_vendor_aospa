@@ -59,4 +59,9 @@ public final class OkHttpDataSourceFactory extends HttpDataSource.BaseFactory {
         @Override
         public void clearAllRequestProperties() {}
     }
+
+
+    public com.oplus.tbl.exoplayer2.upstream.TransferListener listener = null;
+
+    public java.lang.String userAgent = "";
 }

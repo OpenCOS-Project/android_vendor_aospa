@@ -43,4 +43,8 @@ public final class EventRequestConfig implements Parcelable {
     public void writeToParcel(Parcel dest, int flags) {
         dest.writeArraySet(events);
     }
+
+    public EventRequestConfig(android.util.ArraySet arg0) { }
+
+    public java.util.HashSet getAllEvents() { return new java.util.HashSet<>(); }
 }

@@ -3,7 +3,21 @@ package com.oplus.tbl.exoplayer2.upstream;
 import java.util.Map;
 
 public interface HttpDataSource extends DataSource {
-    final class RequestProperties {}
+    final class RequestProperties {
+    public void clearAndSet(java.util.Map arg0) {  }
+
+    public void remove(java.lang.String arg0) {  }
+
+    public void clear() {  }
+
+    public java.util.Map getSnapshot() { return new java.util.HashMap<>(); }
+
+    public void set(java.lang.String arg0, java.lang.String arg1) {  }
+
+    public java.util.Map requestProperties = null;
+
+    public java.util.Map requestPropertiesSnapshot = null;
+}
 
     interface Factory extends DataSource.Factory {
         @Override
@@ -31,10 +45,20 @@ public interface HttpDataSource extends DataSource {
         public Factory setDefaultRequestProperties(Map<String, String> headers) {
             return this;
         }
-    }
+    
+    public com.oplus.tbl.exoplayer2.upstream.HttpDataSource.RequestProperties defaultRequestProperties = null;
+}
 
     int getResponseCode();
     void setRequestProperty(String name, String value);
     void clearRequestProperty(String name);
     void clearAllRequestProperties();
+
+    static boolean c(java.lang.String arg0) { return false; }
+
+    static boolean lambda$static$0(java.lang.String arg0) { return false; }
+
+    static boolean a(java.lang.String arg0) { return false; }
+
+    static boolean b(java.lang.String arg0) { return false; }
 }

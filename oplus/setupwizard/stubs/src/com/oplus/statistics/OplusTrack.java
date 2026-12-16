@@ -407,4 +407,331 @@ public final class OplusTrack {
     public static java.lang.String z(int arg0, int arg1) {
         return "";
     }
+
+    public static java.lang.String $r8$lambda$BSlSVA7878W8aDwwxJBT9D_QCpw(com.oplus.statistics.data.CommonBean arg0, int arg1) { return ""; }
+
+    public static void $r8$lambda$i9kWh8mX1kUXvNxNjt_UpFGAxs4(com.oplus.statistics.data.CommonBean arg0) {  }
+
+
+    public static java.lang.String $r8$lambda$o5U4J0CoXwsKQwBPyjnMUPniv3s() { return ""; }
+
+    public static boolean h(com.oplus.statistics.data.CommonBean arg0, int arg1) { return false; }
+
+    public static void e(com.oplus.statistics.data.CommonBean arg0) {  }
+
+    public static boolean g(android.content.Context arg0, java.lang.String arg1, java.lang.String arg2, java.lang.String arg3, java.util.Map arg4) { return false; }
+
+    public static void a(com.oplus.statistics.data.CommonBean arg0) {  }
+
+    public static void f(com.oplus.statistics.data.CommonBean arg0) {  }
+
+    public static java.lang.String b(com.oplus.statistics.data.CommonBean arg0, int arg1) { return ""; }
+
+    public static void c(com.oplus.statistics.data.CommonBean arg0) {  }
+
+    public static java.lang.String O(android.content.Context arg0, boolean arg1) { return ""; }
+
+    public static boolean F(java.lang.String arg0, java.lang.String arg1, int arg2) { return false; }
+
+    public static java.lang.String d0(int arg0) { return ""; }
+
+    public static java.lang.String Z() { return ""; }
+
+    public static void f0(android.content.Context arg0, com.oplus.statistics.data.PeriodDataBean arg1) {  }
+
+    public static java.lang.String S(java.lang.String arg0) { return ""; }
+
+    public static java.lang.String W(java.lang.String arg0) { return ""; }
+
+    public static java.lang.String H() { return ""; }
+
+    public static java.lang.String K() { return ""; }
+
+    public static java.lang.String X(java.lang.String arg0, java.lang.String arg1, java.util.Map arg2) { return ""; }
+
+    public static java.lang.String j0(int arg0) { return ""; }
+
+    public static java.lang.String g0(int arg0, int arg1, java.lang.String arg2, java.lang.String arg3, java.lang.String arg4) { return ""; }
+
+    public static java.lang.String e0(com.oplus.statistics.data.PeriodDataBean arg0) { return ""; }
+
+    public static java.lang.String L(com.oplus.statistics.data.CommonBean arg0, int arg1) { return ""; }
+
+    public static java.lang.String V(java.lang.String arg0, java.lang.String arg1) { return ""; }
+
+    public static java.lang.String P(int arg0, int arg1) { return ""; }
+
+    public static java.lang.String b0(com.oplus.statistics.data.SettingKeyDataBean arg0) { return ""; }
+
+    public static void M(com.oplus.statistics.data.CommonBean arg0) {  }
+
+    public static java.lang.String a0() { return ""; }
+
+    public static java.lang.String G() { return ""; }
+
+    public static java.lang.String k0(java.lang.String arg0) { return ""; }
+
+    public static void N(com.oplus.statistics.data.CommonBean arg0) {  }
+
+    public static java.lang.String J() { return ""; }
+
+    public static java.lang.String Q() { return ""; }
+
+    public static java.lang.String Y(java.lang.String arg0) { return ""; }
+
+    public static java.lang.String U(java.lang.String arg0, java.lang.String arg1) { return ""; }
+
+    public static java.lang.String c0() { return ""; }
+
+    public static java.lang.String I() { return ""; }
+
+    public static java.lang.String i0(boolean arg0) { return ""; }
+
+    public static java.lang.String R(java.lang.String arg0, java.lang.String arg1) { return ""; }
+
+    public static java.lang.String T(java.lang.String arg0) { return ""; }
+
+    public static java.lang.String h0() { return ""; }
+
+    public static java.lang.String $r8$lambda$zw9E5x_khF3Eloy2Zn5K12DPVNI(java.lang.Exception arg0) { return ""; }
+
+    public static void ensureInit(android.content.Context arg0, java.lang.String arg1) {  }
+
+    public static boolean c(android.content.Context arg0, java.lang.String arg1, java.lang.String arg2, java.lang.String arg3, java.util.List arg4, int arg5, com.oplus.drs.statistics.OplusTrack arg6) { return false; }
+
+    public static boolean lambda$onCommon$1(android.content.Context arg0, java.lang.String arg1, java.lang.String arg2, java.util.Map arg3, com.oplus.drs.statistics.OplusTrack arg4) { return false; }
+
+    public static void forwardVoid(android.content.Context arg0, java.lang.String arg1, java.lang.String arg2, com.oplus.statistics.OplusTrack.TrackVoidForward arg3) {  }
+
+    public static void logSkipWarn(java.lang.String arg0, java.lang.String arg1) {  }
+
+    public static void lambda$onEventStart$16(android.content.Context arg0, java.lang.String arg1, java.lang.String arg2, com.oplus.drs.statistics.OplusTrack arg3) {  }
+
+    public static void i(android.content.Context arg0, com.oplus.drs.statistics.OplusTrack arg1) {  }
+
+    public static void lambda$onKVEventStart$9(android.content.Context arg0, java.lang.String arg1, java.util.Map arg2, com.oplus.drs.statistics.OplusTrack arg3) {  }
+
+    public static boolean d(android.content.Context arg0, java.lang.String arg1, java.lang.String arg2, java.lang.String arg3, java.util.Map arg4, com.oplus.drs.statistics.OplusTrack arg5) { return false; }
+
+    public static void n(android.content.Context arg0, int arg1, int arg2, java.util.Map arg3, java.util.Map arg4, com.oplus.drs.statistics.OplusTrack arg5) {  }
+
+    public static void f(android.content.Context arg0, java.lang.String arg1, com.oplus.drs.statistics.OplusTrack arg2) {  }
+
+    public static void r(android.content.Context arg0, int arg1, int arg2, java.lang.String arg3, java.lang.String arg4, java.lang.String arg5, java.util.Map arg6, com.oplus.drs.statistics.OplusTrack arg7) {  }
+
+    public static void e(android.content.Context arg0, java.lang.String arg1, com.oplus.drs.statistics.OplusTrack arg2) {  }
+
+    public static boolean b(android.content.Context arg0, java.lang.String arg1, java.lang.String arg2, java.util.List arg3, int arg4, com.oplus.drs.statistics.OplusTrack arg5) { return false; }
+
+    public static void lambda$onDynamicEvent$19(android.content.Context arg0, int arg1, int arg2, java.util.Map arg3, java.util.Map arg4, com.oplus.drs.statistics.OplusTrack arg5) {  }
+
+    public static void h(android.content.Context arg0, java.lang.String arg1, java.lang.String arg2, com.oplus.drs.statistics.OplusTrack arg3) {  }
+
+    public static void m(android.content.Context arg0, com.oplus.drs.statistics.OplusTrack arg1) {  }
+
+    public static boolean lambda$onCommonBatch$4(android.content.Context arg0, java.lang.String arg1, java.lang.String arg2, java.util.List arg3, int arg4, com.oplus.drs.statistics.OplusTrack arg5) { return false; }
+
+    public static void p(android.content.Context arg0, java.lang.String arg1, java.lang.String arg2, java.util.Map arg3, com.oplus.drs.statistics.OplusTrack arg4) {  }
+
+    public static void t(android.content.Context arg0, java.lang.String arg1, java.lang.String arg2, java.util.Map arg3, com.oplus.drs.statistics.OplusTrack arg4) {  }
+
+    public static void j(android.content.Context arg0, com.oplus.drs.statistics.OplusTrack arg1) {  }
+
+    public static boolean lambda$onCommonBatch$5(android.content.Context arg0, java.lang.String arg1, java.lang.String arg2, java.lang.String arg3, java.util.List arg4, int arg5, com.oplus.drs.statistics.OplusTrack arg6) { return false; }
+
+    public static void logSkipDebug(java.lang.String arg0, java.lang.String arg1) {  }
+
+    public static void k(android.content.Context arg0, java.lang.String arg1, java.lang.String arg2, com.oplus.drs.statistics.OplusTrack arg3) {  }
+
+    public static boolean lambda$onCommon$0(android.content.Context arg0, java.lang.String arg1, java.lang.String arg2, java.lang.String arg3, java.util.Map arg4, com.oplus.drs.statistics.OplusTrack arg5) { return false; }
+
+    public static void u(android.content.Context arg0, java.lang.String arg1, com.oplus.drs.statistics.OplusTrack arg2) {  }
+
+    public static void lambda$onKVEventEnd$10(android.content.Context arg0, java.lang.String arg1, java.lang.String arg2, com.oplus.drs.statistics.OplusTrack arg3) {  }
+
+    public static java.lang.String readAppIdFromMetaData(android.content.Context arg0) { return ""; }
+
+    public static boolean lambda$onCommon$3(android.content.Context arg0, java.lang.String arg1, java.lang.String arg2, java.util.Map arg3, int arg4, int arg5, com.oplus.drs.statistics.OplusTrack arg6) { return false; }
+
+    public static void lambda$onEventEnd$18(android.content.Context arg0, java.lang.String arg1, java.lang.String arg2, com.oplus.drs.statistics.OplusTrack arg3) {  }
+
+    public static void lambda$onSettingKeyUpdate$7(android.content.Context arg0, java.lang.String arg1, java.lang.String arg2, java.util.List arg3, com.oplus.drs.statistics.OplusTrack arg4) {  }
+
+    public static void g(android.content.Context arg0, java.lang.String arg1, java.util.Map arg2, com.oplus.drs.statistics.OplusTrack arg3) {  }
+
+    public static boolean checkCommonBeanPreconditions(com.oplus.statistics.data.CommonBean arg0, java.lang.String arg1) { return false; }
+
+    public static boolean checkForwardPreconditions(android.content.Context arg0, java.lang.String arg1, java.lang.String arg2) { return false; }
+
+    public static java.lang.String resolveAppIdOrNull(android.content.Context arg0) { return ""; }
+
+    public static void lambda$onStaticEvent$20(android.content.Context arg0, int arg1, int arg2, java.lang.String arg3, java.lang.String arg4, java.lang.String arg5, java.util.Map arg6, com.oplus.drs.statistics.OplusTrack arg7) {  }
+
+    public static void o(android.content.Context arg0, java.lang.String arg1, java.lang.String arg2, java.util.List arg3, com.oplus.drs.statistics.OplusTrack arg4) {  }
+
+    public static void lambda$onKVEventEnd$11(android.content.Context arg0, java.lang.String arg1, com.oplus.drs.statistics.OplusTrack arg2) {  }
+
+    public static boolean l(android.content.Context arg0, java.lang.String arg1, java.lang.String arg2, java.util.Map arg3, int arg4, int arg5, com.oplus.drs.statistics.OplusTrack arg6) { return false; }
+
+    public static void lambda$onSpecialAppStart$14(android.content.Context arg0, com.oplus.drs.statistics.OplusTrack arg1) {  }
+
+    public static boolean lambda$onCommon$2(android.content.Context arg0, java.lang.String arg1, java.lang.String arg2, java.util.Map arg3, int arg4, com.oplus.drs.statistics.OplusTrack arg5) { return false; }
+
+    public static void ensureInitWithConfig(android.content.Context arg0, java.lang.String arg1, com.oplus.statistics.OTrackConfig arg2) {  }
+
+    public static boolean forwardBooleanResult(android.content.Context arg0, java.lang.String arg1, java.lang.String arg2, com.oplus.statistics.OplusTrack.TrackBooleanForward arg3) { return false; }
+
+    public static void s(android.content.Context arg0, java.lang.String arg1, java.lang.String arg2, com.oplus.drs.statistics.OplusTrack arg3) {  }
+
+    public static java.util.List toDrsSettingKeys(java.util.List arg0) { return new java.util.ArrayList<>(); }
+
+    public static void lambda$onStaticDataUpdate$6(android.content.Context arg0, java.lang.String arg1, java.lang.String arg2, java.util.Map arg3, com.oplus.drs.statistics.OplusTrack arg4) {  }
+
+    public static void lambda$onEventEnd$17(android.content.Context arg0, java.lang.String arg1, com.oplus.drs.statistics.OplusTrack arg2) {  }
+
+    public static void lambda$onResume$13(android.content.Context arg0, com.oplus.drs.statistics.OplusTrack arg1) {  }
+
+    public static void lambda$onKVEventStart$8(android.content.Context arg0, java.lang.String arg1, java.util.Map arg2, java.lang.String arg3, com.oplus.drs.statistics.OplusTrack arg4) {  }
+
+    public static java.lang.String resolveAppId(android.content.Context arg0) { return ""; }
+
+    public static void lambda$onEventStart$15(android.content.Context arg0, java.lang.String arg1, com.oplus.drs.statistics.OplusTrack arg2) {  }
+
+    public static void lambda$onPause$12(android.content.Context arg0, com.oplus.drs.statistics.OplusTrack arg1) {  }
+
+    public static boolean q(android.content.Context arg0, java.lang.String arg1, java.lang.String arg2, java.util.Map arg3, com.oplus.drs.statistics.OplusTrack arg4) { return false; }
+
+    public static boolean a(android.content.Context arg0, java.lang.String arg1, java.lang.String arg2, java.util.Map arg3, int arg4, com.oplus.drs.statistics.OplusTrack arg5) { return false; }
+
+    public static java.lang.String l(int arg0, int arg1) { return ""; }
+
+    public static void A(android.content.Context arg0, com.oplus.statistics.data.PeriodDataBean arg1) {  }
+
+    public static java.lang.String E() { return ""; }
+
+    public static java.lang.String c() { return ""; }
+
+    public static java.lang.String lambda$onStaticEvent$22(int arg0, int arg1, java.lang.String arg2, java.lang.String arg3, java.lang.String arg4) { return ""; }
+
+    public static void lambda$onCommon$11(com.oplus.statistics.data.CommonBean arg0) {  }
+
+    public static java.lang.String lambda$onEventEnd$20(java.lang.String arg0) { return ""; }
+
+    public static java.lang.String lambda$formatCheck$38() { return ""; }
+
+    public static java.lang.String x(java.lang.String arg0, java.lang.String arg1) { return ""; }
+
+    public static java.lang.String g(java.lang.String arg0, java.lang.String arg1, java.util.Map arg2) { return ""; }
+
+    public static java.lang.String i(java.lang.String arg0) { return ""; }
+
+    public static java.lang.String B(java.lang.String arg0) { return ""; }
+
+    public static java.lang.String lambda$setSsoID$33(java.lang.String arg0) { return ""; }
+
+    public static java.lang.String lambda$onKVEventStart$25(java.lang.String arg0) { return ""; }
+
+    public static java.lang.String D(int arg0) { return ""; }
+
+    public static java.lang.String lambda$onDynamicEvent$21(int arg0, int arg1) { return ""; }
+
+    public static void z(com.oplus.statistics.data.CommonBean arg0) {  }
+
+    public static java.lang.String s() { return ""; }
+
+    public static java.lang.String lambda$onKVEventEnd$24(java.lang.String arg0, java.lang.String arg1) { return ""; }
+
+    public static java.lang.String lambda$formatCheck$36() { return ""; }
+
+    public static java.lang.String lambda$onSettingKeyUpdate$15() { return ""; }
+
+    public static java.lang.String a() { return ""; }
+
+    public static java.lang.String m() { return ""; }
+
+    public static java.lang.String w(android.content.Context arg0, boolean arg1) { return ""; }
+
+    public static java.lang.String d(com.oplus.statistics.data.SettingKeyDataBean arg0) { return ""; }
+
+    public static void lambda$onStaticDataUpdate$13(android.content.Context arg0, com.oplus.statistics.data.PeriodDataBean arg1) {  }
+
+    public static void u(com.oplus.statistics.data.CommonBean arg0) {  }
+
+    public static java.lang.String lambda$onStaticDataUpdate$12(com.oplus.statistics.data.PeriodDataBean arg0) { return ""; }
+
+    public static java.lang.String C() { return ""; }
+
+    public static java.lang.String t() { return ""; }
+
+    public static java.lang.String lambda$onResume$28() { return ""; }
+
+    public static java.lang.String h(boolean arg0) { return ""; }
+
+    public static java.lang.String lambda$setSessionTimeOut$32(int arg0) { return ""; }
+
+    public static java.lang.String lambda$formatCheck$35() { return ""; }
+
+    public static java.lang.String lambda$onSettingKeyUpdate$14(com.oplus.statistics.data.SettingKeyDataBean arg0) { return ""; }
+
+    public static java.lang.String f(int arg0) { return ""; }
+
+    public static java.lang.String lambda$removeSsoID$34() { return ""; }
+
+    public static java.lang.String j(java.lang.String arg0) { return ""; }
+
+    public static java.lang.String lambda$onPause$27() { return ""; }
+
+    public static java.lang.String y(int arg0, int arg1, java.lang.String arg2, java.lang.String arg3, java.lang.String arg4) { return ""; }
+
+    public static java.lang.String lambda$onKVEventStart$23(java.lang.String arg0, java.lang.String arg1, java.util.Map arg2) { return ""; }
+
+    public static java.lang.String lambda$onCommon$9(com.oplus.statistics.data.CommonBean arg0, int arg1) { return ""; }
+
+    public static java.lang.String n(java.lang.String arg0) { return ""; }
+
+    public static java.lang.String lambda$onEventStart$18(java.lang.String arg0) { return ""; }
+
+    public static java.lang.String lambda$formatCheck$37() { return ""; }
+
+    public static java.lang.String k(java.lang.String arg0, java.lang.String arg1) { return ""; }
+
+    public static java.lang.String r(java.lang.String arg0, java.lang.String arg1) { return ""; }
+
+    public static void lambda$onCommon$10(com.oplus.statistics.data.CommonBean arg0) {  }
+
+    public static java.lang.String p() { return ""; }
+
+    public static java.lang.String lambda$onEventStart$17(java.lang.String arg0, java.lang.String arg1) { return ""; }
+
+    public static java.lang.String lambda$setDebug$31(boolean arg0) { return ""; }
+
+    public static java.lang.String lambda$init$8() { return ""; }
+
+    public static java.lang.String lambda$onDebug$30(android.content.Context arg0, boolean arg1) { return ""; }
+
+    public static java.lang.String q(java.lang.String arg0) { return ""; }
+
+    public static java.lang.String o(com.oplus.statistics.data.PeriodDataBean arg0) { return ""; }
+
+    public static java.lang.String v(com.oplus.statistics.data.CommonBean arg0, int arg1) { return ""; }
+
+    public static java.lang.String lambda$onKVEventEnd$26(java.lang.String arg0) { return ""; }
+
+    public static java.lang.String lambda$onError$29() { return ""; }
+
+    public static java.lang.String lambda$onSpecialAppStart$16(int arg0) { return ""; }
+
+    public static java.lang.String lambda$onEventEnd$19(java.lang.String arg0, java.lang.String arg1) { return ""; }
+
+    public static java.lang.String cachedHostAppId = "";
+
+    public static java.util.concurrent.ConcurrentHashMap INIT_MODES = null;
+
+    public static class TrackBooleanForward {
+        public TrackBooleanForward() { }
+    }
+
+    public static class TrackVoidForward {
+        public TrackVoidForward() { }
+    }
 }
