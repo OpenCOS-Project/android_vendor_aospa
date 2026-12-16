@@ -1,0 +1,4 @@
+runtime_resource_overlay {
+    name: "OpenCOSWidgetCalculatorOverlay",
+    product_specific: true,
+}

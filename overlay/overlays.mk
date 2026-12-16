@@ -28,6 +28,14 @@ PRODUCT_PACKAGES += \
     OpenCOSSettingsOverlay \
     OpenCOSOtaOverlay \
     OpenCOSRomUpdateOverlay \
+    OpenCOSWidgetNoteOverlay \
+    OpenCOSWidgetBatteryOverlay \
+    OpenCOSWidgetCalculatorOverlay \
+    OpenCOSWidgetRecorderOverlay \
+    OpenCOSWidgetCalendarOverlay \
+    OpenCOSWidgetMyDevicesOverlay \
+    OpenCOSWidgetClockOverlay \
+    OpenCOSWidgetWeatherOverlay \
     ParanoidLauncherOverlay \
     PixelThemesStub
 

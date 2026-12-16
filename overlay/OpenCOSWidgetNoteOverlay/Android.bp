@@ -1,0 +1,4 @@
+runtime_resource_overlay {
+    name: "OpenCOSWidgetNoteOverlay",
+    product_specific: true,
+}

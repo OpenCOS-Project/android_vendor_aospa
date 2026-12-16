@@ -1,0 +1,4 @@
+runtime_resource_overlay {
+    name: "OpenCOSWidgetWeatherOverlay",
+    product_specific: true,
+}

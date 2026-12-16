@@ -1,0 +1,4 @@
+runtime_resource_overlay {
+    name: "OpenCOSWidgetBatteryOverlay",
+    product_specific: true,
+}
