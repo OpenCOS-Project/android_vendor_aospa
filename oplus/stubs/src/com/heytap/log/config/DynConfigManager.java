@@ -93,4 +93,7 @@ public class DynConfigManager {
     public static boolean isThisDay(long arg0) { return false; }
 
     public com.heytap.log.config.IDynConfig iDynConfig = null;
+
+    public com.heytap.log.config.IDynConfig getiDynConfig() { return null; }
+    public void setiDynConfig(com.heytap.log.config.IDynConfig arg0) {  }
 }

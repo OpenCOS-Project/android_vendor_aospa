@@ -374,4 +374,6 @@ public final class Settings {
 
 
 
+
+    public static java.lang.String a(android.content.Context arg0) { return ""; }
 }

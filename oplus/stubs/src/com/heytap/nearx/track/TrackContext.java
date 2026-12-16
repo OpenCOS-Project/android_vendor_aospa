@@ -26,4 +26,6 @@ public final class TrackContext {
     public static class ContextConfig {
         public ContextConfig() { }
     }
+
+    public static com.heytap.nearx.track.TrackContext get(long arg0) { return null; }
 }

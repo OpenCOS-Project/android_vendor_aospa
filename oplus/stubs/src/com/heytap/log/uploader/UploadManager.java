@@ -187,21 +187,54 @@ public final class UploadManager {
 
     public static class ReportBody {
         public ReportBody() { }
-    }
+    
+    public java.lang.String specificId = "";
+    public java.lang.String business = "";
+    public long endTime = 0;
+    public long startTime = 0;
+    public java.lang.String MDPName = "";
+    public java.lang.String MDPValue = "";
+    public java.lang.String reportReason = "";
+    public java.lang.String subType = "";
+    public boolean useWifi = false;
+    public ReportBody(java.lang.String arg0, long arg1, long arg2, boolean arg3, java.lang.String arg4, java.lang.String arg5, java.lang.String arg6, java.lang.String arg7, java.lang.String arg8) { }
+}
 
     public static class StatusReportBody {
         public StatusReportBody() { }
-    }
+    
+    public StatusReportBody(java.lang.String arg0, int arg1, java.lang.String arg2, java.lang.String arg3) { }
+    public int levelStatusCode = 0;
+    public java.lang.String levelStatusMsg = "";
+    public java.lang.String traceId = "";
+    public java.lang.String subBusiness = "";
+    public java.lang.String imei = "";
+    public java.lang.String openId = "";
+}
 
     public static class UploadBody {
         public UploadBody() { }
-    }
+    
+    public java.lang.String tracePkg = "";
+    public UploadBody(java.lang.String arg0, long arg1, long arg2, boolean arg3, java.lang.String arg4, java.lang.String arg5) { }
+}
 
     public static class UploadHandler {
         public UploadHandler() { }
-    }
+    
+    public UploadHandler(com.heytap.log.uploader.UploadManager arg0, android.os.Looper arg1, com.heytap.log.Settings arg2) { }
+    public void handleMessage(android.os.Message arg0) {  }
+    public com.heytap.log.Settings settings;
+    public com.heytap.log.uploader.UploadManager this$0;
+    public UploadHandler(com.heytap.log.uploader.UploadManager arg0, android.os.Looper arg1) { }
+}
 
     public static class UploadMultiBody {
         public UploadMultiBody() { }
-    }
+    
+    public UploadMultiBody(java.lang.String arg0, long arg1, long arg2, boolean arg3, java.lang.String arg4, java.lang.String arg5) { }
+    public java.lang.String toString() { return ""; }
+}
+
+    public boolean checkHistoryTraceId(long arg0) { return false; }
 }

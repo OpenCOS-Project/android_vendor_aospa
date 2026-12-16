@@ -17,6 +17,8 @@ public interface HttpDataSource extends DataSource {
     public java.util.Map requestProperties = null;
 
     public java.util.Map requestPropertiesSnapshot = null;
+
+    public void set(java.util.Map arg0) {  }
 }
 
     interface Factory extends DataSource.Factory {
@@ -61,4 +63,9 @@ public interface HttpDataSource extends DataSource {
     static boolean a(java.lang.String arg0) { return false; }
 
     static boolean b(java.lang.String arg0) { return false; }
+
+    default void close() throws java.io.IOException {  }
+    default java.util.Map getResponseHeaders() { return new java.util.HashMap<>(); }
+    default long open(com.oplus.tbl.exoplayer2.upstream.DataSpec arg0) throws java.io.IOException { return 0; }
+    default int read(byte[] arg0, int arg1, int arg2) throws java.io.IOException { return 0; }
 }

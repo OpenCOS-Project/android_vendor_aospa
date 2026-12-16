@@ -36,4 +36,17 @@ public abstract class BaseEvent {
     public int count = 0;
 
     public BaseEvent() { }
+
+    public void end() {  }
+    public void fire(android.content.Context arg0) {  }
+    public void setCategory(java.lang.String arg0) {  }
+    public void setCount(int arg0) {  }
+    public void setDuration(long arg0) {  }
+    public void setName(java.lang.String arg0) {  }
+    public void start() {  }
+    public static java.lang.String DEFAULT_CATEGORY = "";
+    public static int DEFAULT_COUNT = 0;
+    public static int DEFAULT_DURATION = 0;
+    public static java.lang.String KEY_DCS_MSG_ID = "";
+    public static long TIME_SECONDS_PER_DAY = 0;
 }

@@ -74,6 +74,23 @@ public final class Logger {
     public java.lang.String createPathWithProcessName(android.content.Context arg0, java.lang.String arg1) { return ""; }
 
     public com.heytap.log.Settings mSettings = null;
+
+    public com.heytap.log.Logger.Builder consoleLogLevel(int arg0) { return this; }
+    public com.heytap.log.Logger create(android.content.Context arg0) { return null; }
+    public com.heytap.log.Logger.Builder fileExpireDays(int arg0) { return this; }
+    public com.heytap.log.Logger.Builder fileLogLevel(int arg0) { return this; }
+    public com.heytap.log.Logger.Builder logFilePath(java.lang.String arg0) { return this; }
+    public com.heytap.log.Logger.Builder logNamePrefix(java.lang.String arg0) { return this; }
+    public com.heytap.log.Logger.Builder mmapCacheDir(java.lang.String arg0) { return this; }
+    public com.heytap.log.Logger.Builder setFirstCacheSize(int arg0) { return this; }
+    public com.heytap.log.Logger.Builder setIFlushCallback(com.heytap.log.Settings.IFlushCallback arg0) { return this; }
+    public com.heytap.log.Logger.Builder setImeiProvider(com.heytap.log.Settings.IImeiProvider arg0) { return this; }
+    public com.heytap.log.Logger.Builder setNxClient(com.heytap.log.nx.http.INxHttpClient arg0) { return this; }
+    public com.heytap.log.Logger.Builder setOpenIdProvider(com.heytap.log.Settings.IOpenIdProvider arg0) { return this; }
+    public com.heytap.log.Logger.Builder setProcessName(java.lang.String arg0) { return this; }
+    public com.heytap.log.Logger.Builder setRegion(java.lang.String arg0) { return this; }
+    public com.heytap.log.Logger.Builder setTimerCheckParam(com.heytap.log.core.bean.TimerCheckParam arg0) { return this; }
+    public com.heytap.log.Logger.Builder setTracePkg(java.lang.String arg0) { return this; }
 }
 
     public void a(java.lang.String arg0) {  }
@@ -235,6 +252,7 @@ public final class Logger {
     public com.heytap.log.appender.b b = null;
 
     public com.heytap.log.core.c i = null;
+
 
 
 

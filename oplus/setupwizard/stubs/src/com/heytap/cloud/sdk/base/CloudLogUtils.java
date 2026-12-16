@@ -38,4 +38,19 @@ public final class CloudLogUtils {
     public static boolean DEBUG_DATA_COLLECTION = false;
 
     public static boolean sDebug = false;
+
+    public static void d(java.lang.String arg0, java.lang.String arg1, java.lang.Object[] arg2) {  }
+    public static void detailE(java.lang.String arg0, java.lang.String arg1) {  }
+    public static void detailI(java.lang.String arg0, java.lang.String arg1) {  }
+    public static void dump(java.io.PrintWriter arg0, java.lang.String[] arg1) {  }
+    public static void e(java.lang.String arg0, java.lang.String arg1, java.lang.Throwable arg2) {  }
+    public static void updatePrintLogFlag(boolean arg0) {  }
+    public static void v(java.lang.String arg0, java.lang.String arg1) {  }
+    public static java.lang.String HEAD_ROOT = "";
+    public static byte LOG_LEVEL_DEBUG = 0;
+    public static byte LOG_LEVEL_ERROR = 0;
+    public static byte LOG_LEVEL_INFO = 0;
+    public static byte LOG_LEVEL_VERBOSE = 0;
+    public static byte LOG_LEVEL_WARN = 0;
+    public static boolean sLogOn = false;
 }

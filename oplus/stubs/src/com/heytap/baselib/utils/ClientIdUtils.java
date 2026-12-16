@@ -51,4 +51,8 @@ public final class ClientIdUtils {
     public java.lang.String MCS_CONTROL_PULL_MSG_INFO_FILE_PATH = "";
 
     public java.lang.String CLIENT_INFO_FILE_PATH = "";
+
+    public java.lang.String refreshClientId(android.content.Context arg0) { return ""; }
+    public java.lang.String tryNewClientId(android.content.Context arg0) { return ""; }
+    public static java.lang.String EXTRAS_KEY_GEN = "";
 }

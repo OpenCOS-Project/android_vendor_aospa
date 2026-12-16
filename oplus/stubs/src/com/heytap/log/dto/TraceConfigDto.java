@@ -263,4 +263,5 @@ public class TraceConfigDto {
     public long traceId;
 
     public java.lang.String tracePkg;
+
 }

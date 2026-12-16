@@ -57,4 +57,6 @@ public class StatisticsManager {
     public StatisticsManager(android.content.Context arg0) { }
 
     public com.heytap.log.nx.obus.StatConfigInfo configInfo = null;
+
+    public java.util.Map getReportMap(com.heytap.log.nx.obus.TaskStatisicsBean arg0) { return new java.util.HashMap<>(); }
 }

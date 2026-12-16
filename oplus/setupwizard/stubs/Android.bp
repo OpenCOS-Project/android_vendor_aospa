@@ -2,7 +2,7 @@ java_library {
     name: "oplus-setupwizard-api",
     srcs: ["api/**/*.java"],
     installable: false,
-    sdk_version: "core_platform",
+    platform_apis: true,
 }
 
 java_library {

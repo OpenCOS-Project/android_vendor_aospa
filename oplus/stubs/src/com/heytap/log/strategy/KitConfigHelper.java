@@ -145,4 +145,5 @@ public class KitConfigHelper {
     public com.heytap.log.strategy.CctrlStrategyEntity strategyEntity = null;
 
     public com.heytap.log.brd.KitBrdcast kitBrdcast = null;
+
 }

@@ -114,6 +114,7 @@ public final class OTrackConfig {
     public boolean pcbaHeaderEnabled = false;
 
     public boolean guidHeaderEnabled = false;
+
 }
 
     public static final com.oplus.statistics.OTrackConfig DUMMY = null;
@@ -201,5 +202,34 @@ public final class OTrackConfig {
     public static com.oplus.statistics.OTrackConfig f = null;
 
     public static class a { public a() { } }
-    public static class b { public b() { } }
+    public static class b { public b() { } 
+    public com.oplus.statistics.OTrackConfig f() { return null; }
+    public com.oplus.statistics.OTrackConfig.b j(java.lang.String arg0) { return this; }
+    public com.oplus.statistics.OTrackConfig.b g(java.lang.String arg0) { return this; }
+    public com.oplus.statistics.OTrackConfig.b h(int arg0) { return this; }
+    public com.oplus.statistics.OTrackConfig.b i(java.lang.String arg0) { return this; }
+    public static int a(com.oplus.statistics.OTrackConfig.b arg0) { return 0; }
+    public static java.lang.String b(com.oplus.statistics.OTrackConfig.b arg0) { return ""; }
+    public static java.lang.String c(com.oplus.statistics.OTrackConfig.b arg0) { return ""; }
+    public static java.lang.String d(com.oplus.statistics.OTrackConfig.b arg0) { return ""; }
+    public static int e(com.oplus.statistics.OTrackConfig.b arg0) { return 0; }
+    public com.oplus.statistics.OTrackConfig.b l(java.lang.String arg0) { return this; }
+    public com.oplus.statistics.OTrackConfig.b m(java.lang.String arg0) { return this; }
+    public com.oplus.statistics.OTrackConfig.b g() { return this; }
+    public com.oplus.statistics.OTrackConfig.b h() { return this; }
+    public com.oplus.statistics.OTrackConfig.b i() { return this; }
+    public com.oplus.statistics.OTrackConfig.b k(int arg0) { return this; }
+}
+
+    public void setAppName(java.lang.String arg0) {  }
+    public void setPackageName(java.lang.String arg0) {  }
+    public void setVersionName(java.lang.String arg0) {  }
+    public void g(java.lang.String arg0) {  }
+    public void h(java.lang.String arg0) {  }
+    public int g = 0;
+    public int h = 0;
+    public int i = 0;
+    public int j = 0;
+    public int k = 0;
+    public java.lang.String TAG = "";
 }

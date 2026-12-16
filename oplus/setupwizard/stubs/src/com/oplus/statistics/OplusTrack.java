@@ -729,9 +729,16 @@ public final class OplusTrack {
 
     public static class TrackBooleanForward {
         public TrackBooleanForward() { }
-    }
+    
+    public boolean invoke(com.oplus.drs.statistics.OplusTrack arg0) { return false; }
+}
 
     public static class TrackVoidForward {
         public TrackVoidForward() { }
-    }
+    
+    public void invoke(com.oplus.drs.statistics.OplusTrack arg0) {  }
+}
+
+    public java.lang.String DEFAULT_APP_ID = "";
+    public java.lang.String META_APP_CODE = "";
 }

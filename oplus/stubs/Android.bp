@@ -1,43 +1,18 @@
 filegroup {
     name: "opencolor-app-api-sources",
-    srcs: [
-        "api/com/oplus/cust/OplusCfgFilePolicy.java",
-        "src/com/heytap/service/accountsdk/IStatistics.java",
-        "src/com/nearme/aidl/UserEntity.java",
-        "src/com/platform/usercenter/tools/env/IEnvConstant.java",
-        "src/okhttp3/Call.java",
-    ],
+    srcs: ["api/**/*.java"],
 }
 
 java_library {
     name: "opencolor-app-api",
     srcs: [":opencolor-app-api-sources"],
     installable: false,
-    sdk_version: "core_platform",
+    platform_apis: true,
 }
 
 java_library {
     name: "opencolor-stubs",
     srcs: ["src/**/*.java"],
-    exclude_srcs: [
-        "src/com/heytap/service/accountsdk/IStatistics.java",
-        "src/com/heytap/usercenter/accountsdk/AccountResult.java",
-        "src/com/heytap/usercenter/accountsdk/model/AccountEntity.java",
-        "src/com/nearme/aidl/UserEntity.java",
-        "src/com/platform/usercenter/tools/env/IEnvConstant.java",
-        "src/okhttp3/Call.java",
-        "src/com/heytap/OPAccountAgentWrapper.java",
-        "src/com/heytap/opsdk/OPOwnAccountAgentWrapper.java",
-        "src/com/heytap/usercenter/accountsdk/AccountAgentWrapper.java",
-        "src/com/heytap/usercenter/accountsdk/AccountAgentInterface.java",
-        "src/com/heytap/usercenter/accountsdk/http/AccountNameTask.java",
-        "src/com/heytap/usercenter/accountsdk/model/BasicUserInfo.java",
-        "src/com/heytap/usercenter/accountsdk/model/SignInAccount.java",
-        "src/com/heytap/usercenter/wrapper/SellModeAccountAgentWrapper.java",
-        "src/com/oplus/drs/track/TrackApi.java",
-        "src/com/oplus/nearx/track/TrackApi.java",
-        "src/com/heytap/conscrypt/Strategy.java",
-    ],
     libs: ["opencolor-app-api"],
     installable: true,
     platform_apis: true,

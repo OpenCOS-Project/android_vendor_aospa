@@ -64,4 +64,8 @@ public final class OkHttpDataSourceFactory extends HttpDataSource.BaseFactory {
     public com.oplus.tbl.exoplayer2.upstream.TransferListener listener = null;
 
     public java.lang.String userAgent = "";
+
+    public OkHttpDataSourceFactory(okhttp3.Call.Factory arg0) { }
+    public OkHttpDataSourceFactory(okhttp3.Call.Factory arg0, java.lang.String arg1, com.oplus.tbl.exoplayer2.upstream.TransferListener arg2) { }
+    public okhttp3.Call.Factory callFactory;
 }

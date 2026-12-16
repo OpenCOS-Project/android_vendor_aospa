@@ -116,4 +116,5 @@ public class LoganConfig {
 
     public void setEnableDog4(boolean arg0) {  }
 
+
 }

@@ -40,4 +40,6 @@ public abstract class TypeReference<T> {
     public static Type handlerParameterizedType(ParameterizedType type, Type[] args, int index) {
         return type;
     }
+
+    public TypeReference(java.lang.reflect.Type[] arg0) { }
 }
