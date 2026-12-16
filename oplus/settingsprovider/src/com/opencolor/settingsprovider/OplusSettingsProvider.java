@@ -20,13 +20,13 @@ public final class OplusSettingsProvider extends ContentProvider {
                     "oplus_screen_pinning_gesture", 0);
             int seedVersion = Settings.Secure.getInt(getContext().getContentResolver(),
                     "opencolor_seed_version", 0);
-            if (seedVersion < 32) {
+            if (seedVersion < 34) {
                 Settings.Secure.putInt(getContext().getContentResolver(),
                         "hide_navigationbar_enable", 1);
                 Settings.Secure.putInt(getContext().getContentResolver(),
                         "navigation_mode", 2);
                 Settings.Secure.putInt(getContext().getContentResolver(),
-                        "opencolor_seed_version", 32);
+                        "opencolor_seed_version", 34);
             }
             seedSecureIfNull("live_alert_notification_settings", 1);
             seedSecureIfNull("fluid_seeding_enable", 1);
