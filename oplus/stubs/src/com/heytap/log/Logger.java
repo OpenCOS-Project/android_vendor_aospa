@@ -61,14 +61,197 @@ public final class Logger {
     public void innerMultiUpload(TraceConfigDto dto, boolean force) {}
     public void reportStatistic(Context context, String name, TaskStatisicsBean bean) {}
     public Builder newBuilder() { return new Builder(); }
-    public LoganConfig getConfig() { return null; }
-    public DynConfigManager getDynConfigManager() { return null; }
-    public KitConfigHelper getKitStrategyHelper() { return null; }
-    public MultiConfigManager getMultiConfMgr() { return null; }
-    public StatisticsManager getStatisticsManager() { return null; }
-    public UploadManager getUploadManager() { return null; }
+    public LoganConfig getConfig() { return new LoganConfig(); }
+    public DynConfigManager getDynConfigManager() { return new DynConfigManager(); }
+    public KitConfigHelper getKitStrategyHelper() { return new KitConfigHelper(); }
+    public MultiConfigManager getMultiConfMgr() { return new MultiConfigManager(); }
+    public StatisticsManager getStatisticsManager() { return new StatisticsManager(); }
+    public UploadManager getUploadManager() { return new UploadManager(); }
 
     public static final class Builder {
         public Logger build() { return new Logger(); }
-    }
+    
+    public java.lang.String createPathWithProcessName(android.content.Context arg0, java.lang.String arg1) { return ""; }
+
+    public com.heytap.log.Settings mSettings = null;
+}
+
+    public void a(java.lang.String arg0) {  }
+
+    public void a(java.lang.String arg0, java.lang.String arg1) {  }
+
+    public void a(java.lang.String arg0, java.lang.String arg1, java.util.HashMap arg2) {  }
+
+    public static android.content.Context access$000(com.heytap.log.Logger arg0) { return null; }
+
+    public static com.heytap.log.Settings access$100(com.heytap.log.Logger arg0) { return null; }
+
+    public static com.heytap.log.uploader.UploadManager access$200(com.heytap.log.Logger arg0) { return null; }
+
+    public static com.heytap.log.config.MultiConfigManager access$400(com.heytap.log.Logger arg0) { return null; }
+
+    public void b(java.lang.String arg0, java.lang.String arg1) {  }
+
+    public void c(java.lang.String arg0, java.lang.String arg1) {  }
+
+
+    public void d(java.lang.String arg0, java.lang.String arg1) {  }
+
+    public void e() {  }
+
+    public void e(java.lang.String arg0, java.lang.String arg1) {  }
+
+    public void f(boolean arg0) {  }
+
+    public android.content.Context g() { return null; }
+
+    public com.heytap.log.Settings h() { return null; }
+
+    public void h(java.lang.String arg0, java.lang.String arg1) {  }
+
+    public void i(com.heytap.log.Settings arg0) {  }
+
+    public void i(java.lang.String arg0, java.lang.String arg1) {  }
+
+    public void j(com.heytap.log.dto.TraceConfigDto arg0) {  }
+
+    public void j(java.lang.String arg0) {  }
+
+    public boolean k() { return false; }
+
+    public void k(com.heytap.log.Settings arg0) {  }
+
+    public void k(com.heytap.log.dto.TraceConfigDto arg0) {  }
+
+    public void l() {  }
+
+    public void m() {  }
+
+    public void m(android.content.Context arg0, java.lang.String arg1, com.heytap.log.nx.obus.TaskStatisicsBean arg2) {  }
+
+    public void n(android.content.Context arg0, java.lang.String arg1, com.heytap.log.nx.obus.TaskStatisicsBean arg2) {  }
+
+    public void o(java.lang.String arg0, java.lang.String arg1) {  }
+
+    public void p(java.lang.String arg0, java.lang.String arg1) {  }
+
+
+
+
+
+
+    public void v(java.lang.String arg0, java.lang.String arg1) {  }
+
+    public void w(java.lang.String arg0, java.lang.String arg1) {  }
+
+    public static java.lang.String SUFFIX_PN = null;
+
+    public static java.lang.String TAG = null;
+
+    public boolean discreteEnable;
+
+    public static int[] encryptIV = null;
+
+    public com.heytap.log.Settings.IFlushCallback flushCallback;
+
+    public android.content.Context g;
+
+    public boolean h;
+
+    public com.heytap.log.Settings k;
+
+    public java.lang.String mBaseInfo;
+
+    public com.heytap.log.core.LoganConfig mConfig;
+
+    public android.content.Context mContext;
+
+    public com.heytap.log.config.DynConfigManager mDynConfigManager;
+
+    public static boolean mLogPrint = false;
+
+    public com.heytap.log.config.MultiConfigManager mMultiConfigManager;
+
+    public com.heytap.log.nx.obus.StatisticsManager mStatisticsManager;
+
+    public com.heytap.log.uploader.UploadManager mUploadManager;
+
+    public java.util.concurrent.atomic.AtomicInteger p;
+
+    public static int[] q = null;
+
+    public boolean sIsDebug;
+
+    public java.util.concurrent.atomic.AtomicInteger secQueueSize;
+
+    public static com.heytap.log.appender.LogAppender access$300(com.heytap.log.Logger arg0) { return null; }
+
+    public com.heytap.log.uploader.g j() { return null; }
+
+    public com.heytap.log.log.f i() { return null; }
+
+    public void o(java.lang.String arg0, java.lang.String arg1, long arg2, long arg3, boolean arg4, java.lang.String arg5, com.heytap.log.config.b arg6) {  }
+
+    public void n(java.lang.String arg0, java.lang.String arg1, long arg2, long arg3, boolean arg4, com.heytap.log.uploader.d arg5) {  }
+
+    public com.heytap.log.collect.ActivityLifeMonitor mActivityMonitor = null;
+
+    public com.heytap.log.collect.auto.NetworkChangeCollect mNetworkChangeMonitor = null;
+
+    public com.heytap.log.collect.auto.CrashCollect mCrashHandler = null;
+
+    public com.heytap.log.log.LogProcessor mLogProcessor = null;
+
+    public com.heytap.log.appender.LogAppender mLogAppender = null;
+
+    public com.heytap.log.log.SimpleLog mSimpleLog = null;
+
+    public static com.heytap.log.collect.auto.ActionCollect actionCollect = null;
+
+    public com.heytap.log.log.ICollectLog mCollectLog = null;
+
+    public com.heytap.log.util.LogUtils logUtils = null;
+
+    public com.heytap.log.nx.obus.b l = null;
+
+    public com.heytap.log.uploader.g a = null;
+
+    public com.heytap.log.collect.auto.b e = null;
+
+    public com.heytap.log.collect.a d = null;
+
+    public com.heytap.log.config.c m = null;
+
+    public com.heytap.log.strategy.d n = null;
+
+    public com.heytap.log.log.a f = null;
+
+    public com.heytap.log.log.f c = null;
+
+    public com.heytap.log.config.a j = null;
+
+    public com.heytap.log.util.j o = null;
+
+    public com.heytap.log.appender.b b = null;
+
+    public com.heytap.log.core.c i = null;
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 }

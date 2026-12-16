@@ -1,6 +1,5 @@
 PRODUCT_PACKAGES += \
     OpenColor.com.coloros.note \
-    OpenColor.com.heytap.health \
     OpenColor.andes.oplus.documentsreader \
     OpenColor.com.oplus.keyboard \
     OpenColor.com.heytap.yoli \
@@ -15,7 +14,6 @@ PRODUCT_PACKAGES += \
     OpenColor.com.coloros.sharescreen \
     OpenColor.com.coloros.childrenspace \
     OpenColor.com.oplus.melody \
-    OpenColor.com.coloros.operationManual \
     OpenColor.com.coloros.shortcuts \
     OpenColor.com.coloros.smartsidebar \
     OpenColor.com.coloros.calculator \

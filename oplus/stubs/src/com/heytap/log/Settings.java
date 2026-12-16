@@ -6,14 +6,20 @@ import com.heytap.log.core.bean.TimerCheckParam;
 import com.heytap.log.nx.http.INxHttpClient;
 
 public final class Settings {
-    public interface ICustomIDProvider {}
-    public interface IImeiProvider {}
+    public interface ICustomIDProvider {
+    default java.lang.String getCustomID() { return ""; }
+}
+    public interface IImeiProvider {
+    default java.lang.String getImei() { return ""; }
+}
     public interface IOpenIdProvider {
         String getDuid();
         String getGuid();
         String getOuid();
     }
-    public interface IFlushCallback {}
+    public interface IFlushCallback {
+    default void flushAllProcess() {  }
+}
 
     private Context mContext;
     private boolean mDebug;
@@ -123,7 +129,7 @@ public final class Settings {
     public boolean isEnableDog4() { return mEnableDog4; }
     public void setEnableDog4(boolean enabled) { mEnableDog4 = enabled; }
     public String getCopyDirection(Context context) { return ""; }
-    public String getSdcardDirection(Context context) { return ""; }
+    public static String getSdcardDirection(Context context) { return ""; }
 
     public static final class Builder {
         private final Settings mSettings = new Settings();
@@ -195,5 +201,177 @@ public final class Settings {
         public String g(Settings settings) { return ""; }
         public Settings build() { return mSettings; }
         public Settings build(Context context) { mSettings.mContext = context; return mSettings; }
-    }
+    
+    public com.heytap.log.Settings a(android.content.Context arg0) { return null; }
+
+    public com.heytap.log.Settings a() { return null; }
+
+
+    public void c(java.lang.String arg0) {  }
+
+    public void d(java.lang.String arg0) {  }
+
+    public void b(int arg0) {  }
+
+    public void b(java.lang.String arg0) {  }
+
+
+    public com.heytap.log.Settings a = null;
+}
+
+
+    public static java.lang.String access$000(android.content.Context arg0) { return null; }
+
+    public static void access$000(com.heytap.log.Settings arg0, java.lang.String arg1) {  }
+
+    public static void access$100(com.heytap.log.Settings arg0, java.lang.String arg1) {  }
+
+    public static void access$200(com.heytap.log.Settings arg0, java.lang.String arg1) {  }
+
+    public static void access$300(com.heytap.log.Settings arg0, com.heytap.log.INetAvailable arg1) {  }
+
+    public static java.lang.String access$400(android.content.Context arg0) { return null; }
+
+    public static void access$500(com.heytap.log.Settings arg0, java.lang.String arg1) {  }
+
+    public static void access$600(com.heytap.log.Settings arg0, com.heytap.log.nx.http.INxHttpClient arg1) {  }
+
+    public static void access$700(com.heytap.log.Settings arg0, com.heytap.log.core.bean.TimerCheckParam arg1) {  }
+
+    public static void access$800(com.heytap.log.Settings arg0, long arg1) {  }
+
+    public com.heytap.log.INetAvailable b() { return null; }
+
+    public com.heytap.log.INetAvailable c() { return null; }
+
+    public void setiNxHttpClient(com.heytap.log.nx.http.INxHttpClient arg0) {  }
+
+    public int A;
+
+    public static java.lang.String TAG = null;
+
+    public android.content.Context a;
+
+    public long allLogsFileSize;
+
+    public java.lang.String b;
+
+    public java.lang.String business;
+
+    public java.lang.String c;
+
+    public java.lang.String cacheDir;
+
+    public int consoleLogLevel;
+
+    public android.content.Context context;
+
+    public java.lang.String d;
+
+    public java.lang.String e;
+
+    public boolean enableDog4;
+
+    public boolean enableNet;
+
+    public boolean enableOBus;
+
+    public boolean enableRegNet;
+
+    public boolean enableStreamUpload;
+
+    public int env;
+
+    public com.heytap.log.Settings.IOpenIdProvider f;
+
+    public int fileExpireDays;
+
+    public int fileLogLevel;
+
+    public int fisrtCacheSize;
+
+    public com.heytap.log.Settings.IFlushCallback flushCallback;
+
+    public com.heytap.log.Settings.IImeiProvider g;
+
+    public java.lang.String h;
+
+    public int i;
+
+    public com.heytap.log.Settings.ICustomIDProvider iCustomIDProvider;
+
+    public com.heytap.log.Settings.IImeiProvider iImeiProvider;
+
+    public com.heytap.log.INetAvailable iNetAvailable;
+
+    public com.heytap.log.nx.http.INxHttpClient iNxHttpClient;
+
+    public boolean isDebug;
+
+    public int j;
+
+    public int k;
+
+    public java.lang.String l;
+
+    public java.lang.String mProcessName;
+
+    public long maxQueue;
+
+    public java.lang.String mdpName;
+
+    public java.lang.String mdpSecret;
+
+    public java.lang.String namePrefix;
+
+    public java.lang.String nxLogKey;
+
+    public com.heytap.log.Settings.IOpenIdProvider openIdProvider;
+
+    public long p;
+
+    public java.lang.String path;
+
+    public java.lang.String q;
+
+    public long r;
+
+    public java.lang.String region;
+
+    public boolean s;
+
+    public java.lang.String subType;
+
+    public long t;
+
+    public com.heytap.log.core.bean.TimerCheckParam timerCheckParam;
+
+    public java.lang.String tracePkg;
+
+    public long u;
+
+    public java.lang.String uploadPath;
+
+    public long v;
+
+    public int w;
+
+    public long x;
+
+    public long y;
+
+    public int z;
+
+    public java.lang.String o = "";
+
+    public com.heytap.log.core.bean.c n = null;
+
+    public com.heytap.log.nx.http.c m = null;
+
+
+
+
+
+
+
 }
