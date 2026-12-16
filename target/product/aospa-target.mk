@@ -264,7 +264,10 @@ PRODUCT_PRODUCT_PROPERTIES += \
     ro.build.version.oplusrom.display=17.0 \
     ro.build.version.oplusrom=V17.0.0 \
     ro.build.version.oplusrom.confidential=V17.0.0 \
-    ro.build.version.oplus.api=40
+    ro.build.version.oplus.api=40 \
+    ro.oplus.pipeline.region=CN \
+    ro.oppo.regionmark=CN \
+    ro.vendor.oplus.regionmark=CN
 PRODUCT_PACKAGE_OVERLAYS += vendor/aospa/oplus/overlay
 endif
 

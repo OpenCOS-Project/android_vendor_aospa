@@ -13,6 +13,10 @@ public final class Settings {
         String getOuid();
     }
 
+    public void setConsoleLogLevel(int level) {}
+
+    public void setFileLogLevel(int level) {}
+
     public String getPath() {
         return "";
     }

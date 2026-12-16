@@ -2025,7 +2025,7 @@ android_app_import {
     name: "OpenColor.com.heytap.pictorial",
     apk: "apks/com.heytap.pictorial.apk",
     certificate: "platform",
-    privileged: false,
+    privileged: true,
     optional_uses_libs: ["org.apache.http.legacy", "androidx.window.extensions", "androidx.window.sidecar"],
     system_ext_specific: true,
 }
