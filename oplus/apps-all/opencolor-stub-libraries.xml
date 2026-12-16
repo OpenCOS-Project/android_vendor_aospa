@@ -4,7 +4,6 @@
     <library name="com.coloros.statistics" file="/system_ext/etc/opencolor-stub-libraries.jar" />
     <library name="com.felicanetworks.felica" file="/system_ext/etc/opencolor-stub-libraries.jar" />
     <library name="com.felicanetworks.felicaextra" file="/system_ext/etc/opencolor-stub-libraries.jar" />
-    <library name="com.oplus.camera.unit.sdk" file="/system_ext/etc/opencolor-stub-libraries.jar" />
     <library name="com.oplus.drs.statistics" file="/system_ext/etc/opencolor-stub-libraries.jar" />
     <library name="com.oplus.statistics" file="/system_ext/etc/opencolor-stub-libraries.jar" />
     <library name="com.oplus.statistics:statistics2" file="/system_ext/etc/opencolor-stub-libraries.jar" />

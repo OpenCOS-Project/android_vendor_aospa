@@ -101,6 +101,7 @@ genrule {
 android_app_import {
     name: "OplusLauncher",
     apk: "OplusLauncher.apk",
+    overrides: ["Launcher3QuickStep"],
     certificate: "platform",
     privileged: true,
     system_ext_specific: true,

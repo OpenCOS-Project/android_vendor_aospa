@@ -2,7 +2,6 @@ android-hardware-secure_element-V1.0
 com.coloros.statistics
 com.felicanetworks.felica
 com.felicanetworks.felicaextra
-com.oplus.camera.unit.sdk
 com.oplus.drs.statistics
 com.oplus.statistics
 com.oplus.statistics:statistics2

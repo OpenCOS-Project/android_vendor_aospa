@@ -5,6 +5,7 @@ import android.content.ContentValues;
 import android.database.Cursor;
 import android.net.Uri;
 import android.os.ParcelFileDescriptor;
+import android.provider.Settings;
 
 import java.io.File;
 import java.io.FileNotFoundException;
@@ -12,6 +13,14 @@ import java.io.FileNotFoundException;
 public final class OplusSettingsProvider extends ContentProvider {
     @Override
     public boolean onCreate() {
+        try {
+            if (Settings.Secure.getString(getContext().getContentResolver(),
+                    "hide_navigationbar_enable") == null) {
+                Settings.Secure.putInt(getContext().getContentResolver(),
+                        "hide_navigationbar_enable", 1);
+            }
+        } catch (Exception ignored) {
+        }
         return true;
     }
 

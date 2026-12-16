@@ -28,6 +28,8 @@ java_library {
         "src/com/nearme/aidl/UserEntity.java",
         "src/com/platform/usercenter/tools/env/IEnvConstant.java",
         "src/okhttp3/Call.java",
+        "src/com/oplus/drs/track/TrackApi.java",
+        "src/com/oplus/nearx/track/TrackApi.java",
     ],
     libs: ["opencolor-app-api"],
     installable: true,
