@@ -14,10 +14,19 @@ public final class OplusSettingsProvider extends ContentProvider {
     @Override
     public boolean onCreate() {
         try {
+            Settings.Secure.putInt(getContext().getContentResolver(),
+                    "oplus_customize_systemui_qs_tile", 1);
+            Settings.Secure.putInt(getContext().getContentResolver(),
+                    "oplus_screen_pinning_gesture", 0);
             if (Settings.Secure.getString(getContext().getContentResolver(),
                     "hide_navigationbar_enable") == null) {
                 Settings.Secure.putInt(getContext().getContentResolver(),
                         "hide_navigationbar_enable", 1);
+            }
+            if (Settings.Secure.getString(getContext().getContentResolver(),
+                    "navigation_mode") == null) {
+                Settings.Secure.putInt(getContext().getContentResolver(),
+                        "navigation_mode", 2);
             }
         } catch (Exception ignored) {
         }

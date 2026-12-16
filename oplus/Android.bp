@@ -39,39 +39,17 @@ cc_library_shared {
 }
 
 dex_import {
-    name: "vendor.oplus.hardware.charger-V1-java-prebuilt",
-    jars: ["vendor.oplus.hardware.charger-V1-java.jar"],
-}
-
-java_library {
     name: "vendor.oplus.hardware.charger-V1",
-    dex_preopt: {
-        enabled: false,
-    },
-    static_libs: ["vendor.oplus.hardware.charger-V1-java-prebuilt"],
-    provides_uses_lib: "vendor.oplus.hardware.charger-V1",
-    installable: true,
+    jars: ["vendor.oplus.hardware.charger-V1-java.jar"],
+    stem: "vendor.oplus.hardware.charger-V1-java",
     system_ext_specific: true,
-    required: ["vendor-oplus-hardware-charger.xml"],
-    sdk_version: "core_platform",
 }
 
 dex_import {
-    name: "vendor.oplus.hardware.cryptoeng-V1.0-java-prebuilt",
-    jars: ["vendor.oplus.hardware.cryptoeng-V1.0-java.jar"],
-}
-
-java_library {
     name: "vendor-oplus-hardware-cryptoeng-V1.0",
-    dex_preopt: {
-        enabled: false,
-    },
-    static_libs: ["vendor.oplus.hardware.cryptoeng-V1.0-java-prebuilt"],
-    provides_uses_lib: "vendor-oplus-hardware-cryptoeng-V1.0",
-    installable: true,
+    jars: ["vendor.oplus.hardware.cryptoeng-V1.0-java.jar"],
+    stem: "vendor.oplus.hardware.cryptoeng-V1.0-java",
     system_ext_specific: true,
-    required: ["vendor-oplus-hardware-cryptoeng.xml"],
-    sdk_version: "core_platform",
 }
 
 prebuilt_etc {

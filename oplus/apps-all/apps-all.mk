@@ -1,5 +1,4 @@
 PRODUCT_PACKAGES += \
-    OpenColor.com.heytap.browser \
     OpenColor.com.coloros.note \
     OpenColor.com.heytap.health \
     OpenColor.andes.oplus.documentsreader \
@@ -9,11 +8,9 @@ PRODUCT_PACKAGES += \
     OpenColor.com.heytap.music \
     OpenColor.com.coloros.weather2 \
     OpenColor.com.coloros.soundrecorder \
-    OpenColor.com.heytap.reader \
     OpenColor.com.oneplus.brickmode \
     OpenColor.com.coloros.accessibilityassistant \
     OpenColor.com.coloros.alarmclock \
-    OpenColor.com.oplus.consumerIRApp \
     OpenColor.com.coloros.floatassistant \
     OpenColor.com.coloros.sharescreen \
     OpenColor.com.coloros.childrenspace \
@@ -23,18 +20,15 @@ PRODUCT_PACKAGES += \
     OpenColor.com.coloros.smartsidebar \
     OpenColor.com.coloros.calculator \
     OpenColor.com.coloros.digitalwellbeing \
-    OpenColor.com.oplus.tips \
     OpenColor.com.coloros.karaoke \
     OpenColor.com.coloros.scenemode \
     OpenColor.com.oplus.riderMode \
     OpenColor.com.coloros.compass2 \
     OpenColor.com.oplus.smartmediacontroller \
     OpenColor.com.coloros.gallery3d \
-    OpenColor.com.oplus.games \
     OpenColor.com.oplus.wallpapers \
     OpenColor.com.oplus.linker \
     OpenColor.com.coloros.phonemanager \
-    OpenColor.com.oplus.remotecontrol \
     OpenColor.com.oplus.screenshot \
     OpenColor.com.oplus.ocar \
     OpenColor.com.coloros.codebook \
@@ -42,7 +36,6 @@ PRODUCT_PACKAGES += \
     OpenColor.com.oplus.devicehub \
     OpenColor.com.coloros.gamesettings \
     OpenColor.com.coloros.oshare \
-    OpenColor.com.coloros.video \
     OpenColor.com.oplus.sos \
     OpenColor.com.oplus.contentportal \
     OpenColor.com.oplus.cast \
@@ -153,19 +146,11 @@ PRODUCT_PACKAGES += \
     OpenColor.com.android.providers.telephony \
     OpenColor.com.oplus.nas.voice \
     OpenColor.com.oplus.nrMode \
-    OpenColor.com.heytap.speechassist \
-    OpenColor.com.oppo.store \
     OpenColor.com.heytap.pictorial \
-    OpenColor.com.nearme.instant.platform \
     OpenColor.com.oplus.pantanal.ums \
-    OpenColor.com.heytap.htms \
     OpenColor.com.oplus.aiunit \
     OpenColor.com.coloros.ocrscanner \
     OpenColor.com.coloros.translate \
-    OpenColor.com.coloros.assistantscreen \
-    OpenColor.com.oplus.aipaper \
-    OpenColor.com.heytap.market \
-    OpenColor.com.oplus.aimemory \
     OpenColor.com.oplus.dmp \
     OpenColor.com.heytap.quicksearchbox \
     OpenColor.com.coloros.familyguard \
@@ -173,11 +158,9 @@ PRODUCT_PACKAGES += \
     OpenColor.com.coloros.sceneservice \
     OpenColor.com.coloros.colordirectservice \
     OpenColor.com.oplus.account \
-    OpenColor.com.oneplus.member \
     OpenColor.com.oplus.aicall \
     OpenColor.com.heytap.mydevices \
     OpenColor.com.coloros.findmyphone \
-    OpenColor.com.nearme.gamecenter \
     OpenColor.com.coloros.backuprestore \
     OpenColor.com.oplus.metis \
     OpenColor.com.oplus.acc.gac \
@@ -185,32 +168,27 @@ PRODUCT_PACKAGES += \
     OpenColor.com.oplus.ovoicemanager.wakeup \
     OpenColor.com.android.email \
     OpenColor.com.heytap.cloud \
-    OpenColor.com.oneplus.bbs \
-    OpenColor.com.oplus.play \
-    OpenColor.com.oplus.deepthinker \
-    OpenColor.com.oplus.aiwriter \
     OpenColor.com.heytap.mcs \
     OpenColor.com.oplus.smartengine \
     OpenColor.com.oplus.ttsaccessibilityengine \
     OpenColor.com.nearme.instant.card \
     OpenColor.com.aiunit.aon \
-    OpenColor.com.oplus.appdetail \
     OpenColor.com.oplus.aiunit.plugin.pcr \
-    OpenColor.com.oplus.statistics.rom \
-    OpenColor.com.oplus.owork \
-    OpenColor.com.oplus.travelengine \
     OpenColor.com.coloros.activation \
     OpenColor.com.coloros.baseocrscanner \
     OpenColor.com.oplus.obrain \
-    OpenColor.com.opos.ads \
     OpenColor.com.oplus.ovoicemanager \
-    OpenColor.com.heytap.openid \
     OpenColor.com.oplus.aiwidgets \
     OpenColor.com.oplus.aiseal \
     OpenColor.com.coloros.remoteguardservice \
     OpenColor.com.oppo.instant.local.service \
-    OpenColor.com.heytap.vip \
     OpenColor.com.android.appsearch.aiseal.config \
     OpenColor.privapp_permissions \
     OpenColor.stub_libraries_xml \
     OpenColor.stub_libraries_jar
+
+PRODUCT_PACKAGES += \
+    com.oplus.camera.unit.sdk \
+    com.oplus.camera.unit.sdk.adapter \
+    vendor.oplus.hardware.charger-V1 \
+    vendor-oplus-hardware-cryptoeng-V1.0

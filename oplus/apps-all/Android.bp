@@ -34,7 +34,7 @@ android_app_import {
     apk: "apks/com.heytap.health.apk",
     certificate: "platform",
     privileged: false,
-    optional_uses_libs: ["org.apache.http.legacy", "vendor-oplus-hardware-cryptoeng-V1.0", "androidx.window.extensions", "androidx.window.sidecar"],
+    optional_uses_libs: ["org.apache.http.legacy", "androidx.window.extensions", "androidx.window.sidecar"],
     system_ext_specific: true,
 }
 
@@ -88,7 +88,7 @@ android_app_import {
     certificate: "platform",
     privileged: false,
     overrides: ["CalendarGoogle"],
-    optional_uses_libs: ["vendor-oplus-hardware-cryptoeng-V1.0", "androidx.window.extensions", "androidx.window.sidecar"],
+    optional_uses_libs: ["androidx.window.extensions", "androidx.window.sidecar"],
     system_ext_specific: true,
 }
 
@@ -114,7 +114,7 @@ android_app_import {
     apk: "apks/com.coloros.weather2.apk",
     certificate: "platform",
     privileged: false,
-    optional_uses_libs: ["vendor-oplus-hardware-cryptoeng-V1.0", "androidx.window.extensions", "androidx.window.sidecar"],
+    optional_uses_libs: ["androidx.window.extensions", "androidx.window.sidecar"],
     system_ext_specific: true,
 }
 
@@ -153,7 +153,7 @@ android_app_import {
     apk: "apks/com.oneplus.brickmode.apk",
     certificate: "platform",
     privileged: false,
-    optional_uses_libs: ["androidx.window.extensions", "androidx.window.sidecar", "vendor-oplus-hardware-cryptoeng-V1.0"],
+    optional_uses_libs: ["androidx.window.extensions", "androidx.window.sidecar"],
     system_ext_specific: true,
 }
 
@@ -313,7 +313,7 @@ android_app_import {
     certificate: "platform",
     privileged: false,
     overrides: ["Wellbeing"],
-    optional_uses_libs: ["vendor-oplus-hardware-cryptoeng-V1.0", "androidx.window.extensions", "androidx.window.sidecar"],
+    optional_uses_libs: ["androidx.window.extensions", "androidx.window.sidecar"],
     system_ext_specific: true,
 }
 
@@ -405,7 +405,7 @@ android_app_import {
     certificate: "platform",
     privileged: true,
     overrides: ["Photos"],
-    optional_uses_libs: ["androidx.window.extensions", "androidx.window.sidecar", "com.android.extensions.appfunctions", "vendor-oplus-hardware-cryptoeng-V1.0", "org.apache.http.legacy"],
+    optional_uses_libs: ["androidx.window.extensions", "androidx.window.sidecar", "com.android.extensions.appfunctions", "org.apache.http.legacy"],
     system_ext_specific: true,
 }
 
@@ -432,7 +432,7 @@ android_app_import {
     certificate: "platform",
     privileged: true,
     overrides: ["ThemePicker", "ParanoidPapers", "Abstruct"],
-    optional_uses_libs: ["androidx.window.extensions", "androidx.window.sidecar", "vendor-oplus-hardware-cryptoeng-V1.0", "org.apache.http.legacy"],
+    optional_uses_libs: ["androidx.window.extensions", "androidx.window.sidecar", "org.apache.http.legacy"],
     system_ext_specific: true,
 }
 
@@ -511,7 +511,7 @@ android_app_import {
     apk: "apks/com.coloros.codebook.apk",
     certificate: "platform",
     privileged: true,
-    optional_uses_libs: ["vendor-oplus-hardware-cryptoeng-V1.0", "androidx.window.extensions", "androidx.window.sidecar"],
+    optional_uses_libs: ["androidx.window.extensions", "androidx.window.sidecar"],
     system_ext_specific: true,
 }
 
@@ -563,7 +563,7 @@ android_app_import {
     apk: "apks/com.coloros.oshare.apk",
     certificate: "platform",
     privileged: true,
-    optional_uses_libs: ["vendor-oplus-hardware-cryptoeng-V1.0", "androidx.window.extensions", "androidx.window.sidecar"],
+    optional_uses_libs: ["androidx.window.extensions", "androidx.window.sidecar"],
     system_ext_specific: true,
 }
 
@@ -681,7 +681,7 @@ android_app_import {
     apk: "apks/com.heytap.accessory.apk",
     certificate: "platform",
     privileged: true,
-    optional_uses_libs: ["vendor-oplus-hardware-cryptoeng-V1.0", "androidx.window.extensions", "androidx.window.sidecar"],
+    optional_uses_libs: ["androidx.window.extensions", "androidx.window.sidecar"],
     system_ext_specific: true,
 }
 
@@ -694,7 +694,7 @@ android_app_import {
     apk: "apks/com.oplus.matrix.apk",
     certificate: "platform",
     privileged: false,
-    optional_uses_libs: ["vendor-oplus-hardware-cryptoeng-V1.0", "androidx.window.extensions", "androidx.window.sidecar"],
+    optional_uses_libs: ["androidx.window.extensions", "androidx.window.sidecar"],
     system_ext_specific: true,
 }
 
@@ -784,7 +784,7 @@ android_app_import {
     apk: "apks/com.oplus.postmanservice.apk",
     certificate: "platform",
     privileged: false,
-    optional_uses_libs: ["vendor-oplus-hardware-cryptoeng-V1.0", "vendor.oplus.hardware.charger-V1", "org.apache.http.legacy", "androidx.window.extensions", "androidx.window.sidecar"],
+    optional_uses_libs: ["org.apache.http.legacy", "androidx.window.extensions", "androidx.window.sidecar"],
     system_ext_specific: true,
 }
 
@@ -825,7 +825,7 @@ android_app_import {
     apk: "apks/com.oplus.beaconlink.apk",
     certificate: "platform",
     privileged: false,
-    optional_uses_libs: ["androidx.window.extensions", "androidx.window.sidecar", "vendor-oplus-hardware-cryptoeng-V1.0"],
+    optional_uses_libs: ["androidx.window.extensions", "androidx.window.sidecar"],
     system_ext_specific: true,
 }
 
@@ -864,7 +864,7 @@ android_app_import {
     apk: "apks/com.oplus.battery.apk",
     certificate: "platform",
     privileged: false,
-    optional_uses_libs: ["androidx.window.extensions", "androidx.window.sidecar", "vendor-oplus-hardware-cryptoeng-V1.0"],
+    optional_uses_libs: ["androidx.window.extensions", "androidx.window.sidecar"],
     system_ext_specific: true,
 }
 
@@ -889,7 +889,7 @@ android_app_import {
     apk: "apks/com.oplus.ota.apk",
     certificate: "platform",
     privileged: false,
-    optional_uses_libs: ["org.apache.http.legacy", "vendor-oplus-hardware-cryptoeng-V1.0", "androidx.window.extensions", "androidx.window.sidecar"],
+    optional_uses_libs: ["org.apache.http.legacy", "androidx.window.extensions", "androidx.window.sidecar"],
     system_ext_specific: true,
 }
 
@@ -928,7 +928,7 @@ android_app_import {
     apk: "apks/com.oplus.exsystemservice.apk",
     certificate: "platform",
     privileged: true,
-    optional_uses_libs: ["vendor-oplus-hardware-cryptoeng-V1.0", "androidx.window.extensions", "androidx.window.sidecar"],
+    optional_uses_libs: ["androidx.window.extensions", "androidx.window.sidecar"],
     system_ext_specific: true,
 }
 
@@ -967,7 +967,7 @@ android_app_import {
     apk: "apks/com.oplus.securitypermission.apk",
     certificate: "platform",
     privileged: false,
-    optional_uses_libs: ["androidx.window.extensions", "androidx.window.sidecar", "vendor-oplus-hardware-cryptoeng-V1.0"],
+    optional_uses_libs: ["androidx.window.extensions", "androidx.window.sidecar"],
     system_ext_specific: true,
 }
 
@@ -1007,7 +1007,7 @@ android_app_import {
     apk: "apks/com.oplus.engineermode.apk",
     certificate: "platform",
     privileged: false,
-    optional_uses_libs: ["vendor-oplus-hardware-cryptoeng-V1.0", "qti-telephony-utils", "androidx.window.extensions", "androidx.window.sidecar"],
+    optional_uses_libs: ["qti-telephony-utils", "androidx.window.extensions", "androidx.window.sidecar"],
     system_ext_specific: true,
 }
 
@@ -1020,7 +1020,7 @@ android_app_import {
     apk: "apks/com.oplus.viewtalk.apk",
     certificate: "platform",
     privileged: false,
-    optional_uses_libs: ["vendor-oplus-hardware-cryptoeng-V1.0", "androidx.window.extensions", "androidx.window.sidecar", "org.apache.http.legacy"],
+    optional_uses_libs: ["androidx.window.extensions", "androidx.window.sidecar", "org.apache.http.legacy"],
     system_ext_specific: true,
 }
 
@@ -1058,7 +1058,7 @@ android_app_import {
     apk: "apks/com.coloros.weather.service.apk",
     certificate: "platform",
     privileged: false,
-    optional_uses_libs: ["vendor-oplus-hardware-cryptoeng-V1.0", "androidx.window.extensions", "androidx.window.sidecar"],
+    optional_uses_libs: ["androidx.window.extensions", "androidx.window.sidecar"],
     system_ext_specific: true,
 }
 
@@ -1097,7 +1097,7 @@ android_app_import {
     apk: "apks/com.oplus.framework.network.drs.apk",
     certificate: "platform",
     privileged: true,
-    optional_uses_libs: ["vendor-oplus-hardware-cryptoeng-V1.0", "org.apache.http.legacy"],
+    optional_uses_libs: ["org.apache.http.legacy"],
     system_ext_specific: true,
 }
 
@@ -1149,7 +1149,7 @@ android_app_import {
     apk: "apks/com.oplus.cardigitalkey.apk",
     certificate: "platform",
     privileged: false,
-    optional_uses_libs: ["vendor-oplus-hardware-cryptoeng-V1.0", "androidx.window.extensions", "androidx.window.sidecar"],
+    optional_uses_libs: ["androidx.window.extensions", "androidx.window.sidecar"],
     system_ext_specific: true,
 }
 
@@ -1213,7 +1213,7 @@ android_app_import {
     apk: "apks/com.oplus.ndsf.apk",
     certificate: "platform",
     privileged: true,
-    optional_uses_libs: ["vendor-oplus-hardware-cryptoeng-V1.0", "androidx.window.extensions", "androidx.window.sidecar"],
+    optional_uses_libs: ["androidx.window.extensions", "androidx.window.sidecar"],
     system_ext_specific: true,
 }
 
@@ -1265,7 +1265,7 @@ android_app_import {
     apk: "apks/com.coloros.securityguard.apk",
     certificate: "platform",
     privileged: true,
-    optional_uses_libs: ["vendor-oplus-hardware-cryptoeng-V1.0"],
+    optional_uses_libs: [],
     system_ext_specific: true,
 }
 
@@ -1378,7 +1378,7 @@ android_app_import {
     apk: "apks/com.oplus.nhs.apk",
     certificate: "platform",
     privileged: false,
-    optional_uses_libs: ["vendor.oplus.hardware.charger-V1"],
+    optional_uses_libs: [],
     system_ext_specific: true,
 }
 
@@ -1428,7 +1428,7 @@ android_app_import {
     apk: "apks/com.oplus.nas.recovery.apk",
     certificate: "platform",
     privileged: false,
-    optional_uses_libs: ["vendor-oplus-hardware-cryptoeng-V1.0"],
+    optional_uses_libs: [],
     system_ext_specific: true,
 }
 
@@ -1549,7 +1549,7 @@ android_app_import {
     apk: "apks/com.oplus.subsys.apk",
     certificate: "platform",
     privileged: false,
-    optional_uses_libs: ["vendor.oplus.hardware.charger-V1"],
+    optional_uses_libs: [],
     system_ext_specific: true,
 }
 
@@ -2000,7 +2000,7 @@ android_app_import {
     apk: "apks/com.heytap.speechassist.apk",
     certificate: "platform",
     privileged: true,
-    optional_uses_libs: ["vendor.oplus.hardware.charger-V1", "androidx.window.extensions", "androidx.window.sidecar", "org.apache.http.legacy"],
+    optional_uses_libs: ["androidx.window.extensions", "androidx.window.sidecar", "org.apache.http.legacy"],
     system_ext_specific: true,
 }
 
@@ -2078,7 +2078,7 @@ android_app_import {
     apk: "apks/com.oplus.aiunit.apk",
     certificate: "platform",
     privileged: true,
-    optional_uses_libs: ["vendor-oplus-hardware-cryptoeng-V1.0", "androidx.window.extensions", "androidx.window.sidecar"],
+    optional_uses_libs: ["androidx.window.extensions", "androidx.window.sidecar"],
     system_ext_specific: true,
 }
 
@@ -2156,7 +2156,7 @@ android_app_import {
     apk: "apks/com.oplus.aimemory.apk",
     certificate: "platform",
     privileged: false,
-    optional_uses_libs: ["androidx.window.extensions", "androidx.window.sidecar", "org.apache.http.legacy", "vendor-oplus-hardware-cryptoeng-V1.0"],
+    optional_uses_libs: ["androidx.window.extensions", "androidx.window.sidecar", "org.apache.http.legacy"],
     system_ext_specific: true,
 }
 
@@ -2222,7 +2222,7 @@ android_app_import {
     apk: "apks/com.coloros.sceneservice.apk",
     certificate: "platform",
     privileged: true,
-    optional_uses_libs: ["org.apache.http.legacy", "vendor-oplus-hardware-cryptoeng-V1.0", "androidx.window.extensions", "androidx.window.sidecar"],
+    optional_uses_libs: ["org.apache.http.legacy", "androidx.window.extensions", "androidx.window.sidecar"],
     system_ext_specific: true,
 }
 
@@ -2300,7 +2300,7 @@ android_app_import {
     apk: "apks/com.coloros.findmyphone.apk",
     certificate: "platform",
     privileged: true,
-    optional_uses_libs: ["vendor-oplus-hardware-cryptoeng-V1.0", "androidx.window.extensions", "androidx.window.sidecar"],
+    optional_uses_libs: ["androidx.window.extensions", "androidx.window.sidecar"],
     system_ext_specific: true,
 }
 
@@ -2326,7 +2326,7 @@ android_app_import {
     apk: "apks/com.coloros.backuprestore.apk",
     certificate: "platform",
     privileged: false,
-    optional_uses_libs: ["vendor.oplus.hardware.charger-V1", "androidx.window.extensions", "androidx.window.sidecar"],
+    optional_uses_libs: ["androidx.window.extensions", "androidx.window.sidecar"],
     system_ext_specific: true,
 }
 
@@ -2339,7 +2339,7 @@ android_app_import {
     apk: "apks/com.oplus.metis.apk",
     certificate: "platform",
     privileged: true,
-    optional_uses_libs: ["vendor-oplus-hardware-cryptoeng-V1.0", "androidx.window.extensions", "androidx.window.sidecar", "org.apache.http.legacy"],
+    optional_uses_libs: ["androidx.window.extensions", "androidx.window.sidecar", "org.apache.http.legacy"],
     system_ext_specific: true,
 }
 
@@ -2378,7 +2378,7 @@ android_app_import {
     apk: "apks/com.oplus.ovoicemanager.wakeup.apk",
     certificate: "platform",
     privileged: true,
-    optional_uses_libs: ["vendor-oplus-hardware-cryptoeng-V1.0"],
+    optional_uses_libs: [],
     system_ext_specific: true,
 }
 
@@ -2444,7 +2444,7 @@ android_app_import {
     apk: "apks/com.oplus.deepthinker.apk",
     certificate: "platform",
     privileged: true,
-    optional_uses_libs: ["androidx.window.extensions", "androidx.window.sidecar", "vendor-oplus-hardware-cryptoeng-V1.0"],
+    optional_uses_libs: ["androidx.window.extensions", "androidx.window.sidecar"],
     system_ext_specific: true,
 }
 
@@ -2553,7 +2553,7 @@ android_app_import {
     apk: "apks/com.oplus.statistics.rom.apk",
     certificate: "platform",
     privileged: true,
-    optional_uses_libs: ["vendor-oplus-hardware-cryptoeng-V1.0"],
+    optional_uses_libs: [],
     system_ext_specific: true,
 }
 
@@ -2566,7 +2566,7 @@ android_app_import {
     apk: "apks/com.oplus.owork.apk",
     certificate: "platform",
     privileged: false,
-    optional_uses_libs: ["vendor-oplus-hardware-cryptoeng-V1.0", "androidx.window.extensions", "androidx.window.sidecar"],
+    optional_uses_libs: ["androidx.window.extensions", "androidx.window.sidecar"],
     system_ext_specific: true,
 }
 
@@ -2592,7 +2592,7 @@ android_app_import {
     apk: "apks/com.coloros.activation.apk",
     certificate: "platform",
     privileged: false,
-    optional_uses_libs: ["vendor-oplus-hardware-cryptoeng-V1.0", "androidx.window.extensions", "androidx.window.sidecar"],
+    optional_uses_libs: ["androidx.window.extensions", "androidx.window.sidecar"],
     system_ext_specific: true,
 }
 

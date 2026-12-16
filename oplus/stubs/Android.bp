@@ -36,6 +36,7 @@ java_library {
         "src/com/heytap/usercenter/wrapper/SellModeAccountAgentWrapper.java",
         "src/com/oplus/drs/track/TrackApi.java",
         "src/com/oplus/nearx/track/TrackApi.java",
+        "src/com/heytap/conscrypt/Strategy.java",
     ],
     libs: ["opencolor-app-api"],
     installable: true,

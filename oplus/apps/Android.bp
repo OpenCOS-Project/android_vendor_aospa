@@ -10,11 +10,9 @@ android_app_import {
     overrides: ["Settings"],
     required: [
         "privapp-permissions-oplus-settings",
-        "vendor.oplus.hardware.charger-V1",
     ],
     uses_libs: ["org.apache.http.legacy"],
     optional_uses_libs: [
-        "vendor.oplus.hardware.charger-V1",
         "com.android.extensions.appfunctions",
         "androidx.window.extensions",
         "androidx.window.sidecar",
@@ -44,10 +42,8 @@ android_app_import {
     system_ext_specific: true,
     required: [
         "privapp-permissions-oplus-filemanager",
-        "vendor-oplus-hardware-cryptoeng-V1.0",
     ],
     optional_uses_libs: [
-        "vendor-oplus-hardware-cryptoeng-V1.0",
         "androidx.window.extensions",
         "androidx.window.sidecar",
     ],
@@ -62,10 +58,8 @@ android_app_import {
     system_ext_specific: true,
     required: [
         "privapp-permissions-oplus-safecenter",
-        "vendor-oplus-hardware-cryptoeng-V1.0",
     ],
     optional_uses_libs: [
-        "vendor-oplus-hardware-cryptoeng-V1.0",
         "androidx.window.extensions",
         "androidx.window.sidecar",
     ],

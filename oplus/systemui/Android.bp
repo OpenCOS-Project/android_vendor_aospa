@@ -34,8 +34,6 @@ android_app_import {
         "org.apache.http.legacy",
         "androidx.window.extensions",
         "androidx.window.sidecar",
-        "vendor-oplus-hardware-cryptoeng-V1.0",
-        "vendor.oplus.hardware.charger-V1",
     ],
     dex_preopt: {
         enabled: false,
