@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <array name="quick_export_card_list">
+        <item>@string/export_event_1_1</item>
+        <item>@string/export_event_2_1</item>
+        <item>@string/export_countdown</item>
+    </array>
+    <string name="export_event_1_1">export_event_1_1</string>
+    <string name="export_event_2_1">export_event_2_1</string>
+    <string name="export_countdown">export_countdown</string>
+</resources>
