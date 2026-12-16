@@ -127,6 +127,13 @@ public final class AppFeatureProvider extends ContentProvider {
         FEATURES.put("oplus.software.alwaysalive.splash_opt.enable", "boolean:true");
         FEATURES.put("oplus.software.light_os_smooth_anim", "boolean:true");
         FEATURES.put("oplus.software.splice.navigation_gesture", "boolean:true");
+        FEATURES.put("oplus.software.lockscreen.enable.standard_refresh_rate", "boolean:true");
+        FEATURES.put("oplus.software.systemui.navbar_pick_color", "boolean:true");
+        FEATURES.put("oplus.software.fake_insets", "boolean:true");
+        FEATURES.put("oplus.software.display.aod_ramless_support", "boolean:true");
+        FEATURES.put("oplus.software.aon_enable", "boolean:true");
+        FEATURES.put("oplus.software.aon_aod_enable", "boolean:true");
+        FEATURES.put("oplus.hardware.aon_enable", "boolean:true");
         FEATURES.put("oplus.software.unlock.animation_exit_fast", "boolean:true");
         FEATURES.put("os.carlink.caralert", "boolean:true");
         FEATURES.put("os.carlink.carcontrol", "boolean:true");

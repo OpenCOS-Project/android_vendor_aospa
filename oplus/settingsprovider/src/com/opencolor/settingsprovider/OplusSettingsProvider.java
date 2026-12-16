@@ -29,6 +29,14 @@ public final class OplusSettingsProvider extends ContentProvider {
                         "opencolor_seed_version", 32);
             }
             seedSecureIfNull("live_alert_notification_settings", 1);
+            seedSecureIfNull("fluid_seeding_enable", 1);
+            seedSecureIfNull("fluid_seeding_entry_bar", 1);
+            seedSecureIfNull("fluid_seeding_entry_lockscreen", 1);
+            seedSecureIfNull("fluid_seeding_notification", 1);
+            seedSecureIfNull("mini_capsule_switch", 1);
+            seedSecureIfNull("mini_capsule_battery_switch", 1);
+            seedSecureIfNull("live_alert_notification", 1);
+            seedSecureIfNull("oplus_aod_show", 1);
             seedSecureIfNull("fluid_seeding_notification_default", 1);
             seedSecureIfNull("fluid_seeding_enable_wizard", 1);
             seedSecureIfNull("mini_capsule_screen_record_switch", 1);
