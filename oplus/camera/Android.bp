@@ -23,9 +23,6 @@ android_app_import {
 
 prebuilt_etc {
     name: "privapp-permissions-oplus-camera",
-        "com.oplus.camera.unit.sdk",
-        "com.oplus.camera.unit.sdk.adapter",
-        "com.oplus.camera.unit.sdk.xml",
     src: "privapp-permissions-oplus-camera.xml",
     filename_from_src: true,
     sub_dir: "permissions",
