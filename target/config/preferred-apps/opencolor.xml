@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<preferred-activities>
+    <item name="com.coloros.filemanager/com.oplus.filemanager.picker.PickerActivity">
+        <filter>
+            <action name="android.intent.action.OPEN_DOCUMENT" />
+            <cat name="android.intent.category.DEFAULT" />
+            <cat name="android.intent.category.OPENABLE" />
+            <type name="*/*" />
+        </filter>
+    </item>
+    <item name="com.coloros.filemanager/com.oplus.filemanager.picker.PickerActivity">
+        <filter>
+            <action name="android.intent.action.CREATE_DOCUMENT" />
+            <cat name="android.intent.category.DEFAULT" />
+            <cat name="android.intent.category.OPENABLE" />
+            <type name="*/*" />
+        </filter>
+    </item>
+    <item name="com.coloros.filemanager/com.oplus.filemanager.picker.PickerActivity">
+        <filter>
+            <action name="android.intent.action.OPEN_DOCUMENT_TREE" />
+            <cat name="android.intent.category.DEFAULT" />
+        </filter>
+    </item>
+</preferred-activities>

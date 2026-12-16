@@ -325,6 +325,7 @@ PRODUCT_PACKAGES += subsystem-framework opencolor-plk110-libraries.xml ifaamanag
 
 PRODUCT_SYSTEM_SERVER_JARS += oplus-ext-interfaces oplus-services
 PRODUCT_COPY_FILES += vendor/aospa/target/config/permissions/opencolor-oplus-features.xml:$(TARGET_COPY_OUT_SYSTEM)/etc/permissions/opencolor-oplus-features.xml
+PRODUCT_COPY_FILES += vendor/aospa/target/config/preferred-apps/opencolor.xml:$(TARGET_COPY_OUT_PRODUCT)/etc/preferred-apps/opencolor.xml
 PRODUCT_PACKAGES += oplus-ext-interfaces oplus-services
 DEXPREOPT_DISABLED_MODULES += oplus-ext-interfaces oplus-services
 DISABLE_DEXPREOPT_CHECK := true
