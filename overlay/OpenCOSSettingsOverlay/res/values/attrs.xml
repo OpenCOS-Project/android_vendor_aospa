@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <attr name="activity" format="string" />
+    <attr name="allowDividerAbove" format="boolean" />
+    <attr name="allowDividerBelow" format="boolean" />
+    <attr name="controller" format="string" />
+    <attr name="coui_jump_mark" format="reference" />
+    <attr name="keywords" format="string" />
+    <attr name="layoutCategory" format="string" />
+    <attr name="searchable" format="boolean" />
+    <attr name="showStatusText" format="boolean" />
+    <attr name="showSummary" format="boolean" />
+    <attr name="textAllCaps" format="boolean" />
+    <attr name="couiClickStyle">
+        <enum name="nomal" value="0" />
+        <enum name="click" value="1" />
+        <enum name="unclick" value="2" />
+    </attr>
+</resources>

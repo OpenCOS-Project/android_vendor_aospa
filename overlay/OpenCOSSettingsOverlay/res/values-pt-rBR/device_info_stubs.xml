@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="abount_phone_security_chip_title">Chips de segurança</string>
+    <string name="about_device">Sobre o dispositivo</string>
+    <string name="battery_capacity_equivalence_new">Bateria</string>
+    <string name="card_supercomputing_platform_title_new">Reforço de desempenho</string>
+    <string name="device_camera_info_title">Câmeras</string>
+    <string name="device_feedback">Enviar feedback sobre o dispositivo</string>
+    <string name="device_info_npu_title">NPU de fotografia</string>
+    <string name="device_info_phone_name">Nome do dispositivo</string>
+    <string name="device_info_show_CPU">Processador</string>
+    <string name="device_info_show_RAM">RAM</string>
+    <string name="device_info_software_version">Versão do software</string>
+    <string name="device_status">Status</string>
+    <string name="device_version_info">Versão</string>
+    <string name="e_label">Etiquetamento virtual</string>
+    <string name="game_architecture_title">Arquitetura do jogo</string>
+    <string name="hardware_revision">Versão do hardware</string>
+    <string name="keywords_about_settings">Sobre o tablet, Parâmetros</string>
+    <string name="legal_information">Informações legais</string>
+    <string name="network_access_license">Regulamentar</string>
+    <string name="oplus_authentication_title">Informações sobre certificação</string>
+    <string name="oplus_network_unlock">Desbloqueio de rede</string>
+    <string name="safety_and_regulatory_info">Manual de segurança e regulamentação</string>
+    <string name="screen_physics_size_new">Visor</string>
+    <string name="settings_label">Configurações</string>
+    <string name="storage_settings_new">Armazenamento</string>
+</resources>
