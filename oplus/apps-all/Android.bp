@@ -2208,7 +2208,7 @@ android_app_import {
     name: "OpenColor.com.heytap.themestore",
     apk: "apks/com.heytap.themestore.apk",
     certificate: "platform",
-    privileged: false,
+    privileged: true,
     optional_uses_libs: ["org.apache.http.legacy", "androidx.window.extensions", "androidx.window.sidecar"],
     system_ext_specific: true,
 }
