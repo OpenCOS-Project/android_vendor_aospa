@@ -1,4 +1,4 @@
 package com.oplus.drs.statistics.data;
 
-public class PeriodDataBean {
+public class PeriodDataBean extends TrackEvent {
 }
