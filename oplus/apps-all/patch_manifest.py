@@ -154,7 +154,7 @@ def patch_manifest(data,permissions,libraries):
         if need>entries:
             ext=b'\x00'*((need-entries)*4)
             new_rsize=rsize+len(ext)
-            middle=middle[:rel]+struct.pack('<HHI',rtyp,rhsize,new_rsize)+middle[rel+8:rsize+rel]
+            middle=middle[:rel]+struct.pack('<HHI',rtyp,rhsize,new_rsize)+middle[rel+8:]
             # insert ext at end of resmap chunk
             middle=middle[:rel+new_rsize-len(ext)]+ext+middle[rel+new_rsize-len(ext):]
             # set res ids
