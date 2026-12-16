@@ -335,6 +335,8 @@ PRODUCT_PACKAGES += \
     OpenColorAppFeatureProvider \
     OpenColorSettingsProvider \
     OpenColorPermissions \
+    opencolor-heytaplog \
+    opencolor-heytaplog.xml \
     libUahPerf_Jni \
     liboplus_compat_jni \
     vendor.oplus.hardware.charger-V1 \

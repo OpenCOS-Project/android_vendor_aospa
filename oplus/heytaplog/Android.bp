@@ -1,0 +1,15 @@
+java_library {
+    name: "opencolor-heytaplog",
+    srcs: ["src/**/*.java"],
+    installable: true,
+    platform_apis: true,
+    system_ext_specific: true,
+}
+
+prebuilt_etc {
+    name: "opencolor-heytaplog.xml",
+    src: "opencolor-heytaplog.xml",
+    filename_from_src: true,
+    relative_install_path: "permissions",
+    system_ext_specific: true,
+}
