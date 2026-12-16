@@ -1,5 +1,5 @@
 package com.heytap.log.uploader;
 
-public class g {
+public class g extends android.os.Handler {
     public g() { }
 }
