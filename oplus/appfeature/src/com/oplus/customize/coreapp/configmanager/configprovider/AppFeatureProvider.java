@@ -30,6 +30,7 @@ public final class AppFeatureProvider extends ContentProvider {
         FEATURES.put("com.android.launcher.recent_lock_limit_num", "String:8|10-16|15-24|20");
         FEATURES.put("com.android.settings.cn_version", "boolean:true");
         FEATURES.put("com.android.settings.disable_multi_user_low_mem", "boolean:true");
+        FEATURES.put("com.android.settings.otg_entry.disable", "boolean:true");
         FEATURES.put("com.android.systemui.prevent_mode_default_off", "boolean:true");
         FEATURES.put("com.coloros.sceneservice.public_transport_amap_enable", "int:1");
         FEATURES.put("com.coloros.sceneservice.public_transport_baidu_enable", "int:1");
