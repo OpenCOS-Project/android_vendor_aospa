@@ -504,3 +504,21 @@ prebuilt_overlay {
     filename_from_src: true,
     system_ext_specific: true,
 }
+
+android_app_import {
+    name: "com_android_systemui_res_overlay_24831",
+    apk: "overlay/com.android.SystemUIResOverlay.24831.apk",
+    certificate: "platform",
+    system_ext_specific: true,
+    dex_preopt: {
+        enabled: false,
+    },
+}
+
+prebuilt_overlay {
+    name: "com_android_systemui_res_overlay_24831-overlay",
+    src: ":com_android_systemui_res_overlay_24831",
+    compile_multilib: "common",
+    filename_from_src: true,
+    system_ext_specific: true,
+}

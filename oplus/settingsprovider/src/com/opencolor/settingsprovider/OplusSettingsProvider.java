@@ -18,19 +18,42 @@ public final class OplusSettingsProvider extends ContentProvider {
                     "oplus_customize_systemui_qs_tile", 1);
             Settings.Secure.putInt(getContext().getContentResolver(),
                     "oplus_screen_pinning_gesture", 0);
-            if (Settings.Secure.getString(getContext().getContentResolver(),
-                    "hide_navigationbar_enable") == null) {
+            int seedVersion = Settings.Secure.getInt(getContext().getContentResolver(),
+                    "opencolor_seed_version", 0);
+            if (seedVersion < 32) {
                 Settings.Secure.putInt(getContext().getContentResolver(),
                         "hide_navigationbar_enable", 1);
-            }
-            if (Settings.Secure.getString(getContext().getContentResolver(),
-                    "navigation_mode") == null) {
                 Settings.Secure.putInt(getContext().getContentResolver(),
                         "navigation_mode", 2);
+                Settings.Secure.putInt(getContext().getContentResolver(),
+                        "opencolor_seed_version", 32);
             }
+            seedSecureIfNull("live_alert_notification_settings", 1);
+            seedSecureIfNull("fluid_seeding_notification_default", 1);
+            seedSecureIfNull("fluid_seeding_enable_wizard", 1);
+            seedSecureIfNull("mini_capsule_screen_record_switch", 1);
+            seedSecureIfNull("lab_mini_capsule_switch", 1);
+            seedSecureIfNull("blur_switch", 1);
+            seedSecureIfNull("system_material_blur_enable", 1);
+            seedSecureIfNull("coui_blur_enable", 1);
+            seedGlobalIfNull("blur_switch", 1);
+            seedGlobalIfNull("system_material_blur_enable", 1);
+            seedGlobalIfNull("coui_blur_enable", 1);
         } catch (Exception ignored) {
         }
         return true;
+    }
+
+    private void seedSecureIfNull(String key, int value) {
+        if (Settings.Secure.getString(getContext().getContentResolver(), key) == null) {
+            Settings.Secure.putInt(getContext().getContentResolver(), key, value);
+        }
+    }
+
+    private void seedGlobalIfNull(String key, int value) {
+        if (Settings.Global.getString(getContext().getContentResolver(), key) == null) {
+            Settings.Global.putInt(getContext().getContentResolver(), key, value);
+        }
     }
 
     private static int getParameter(Uri uri, String name) {

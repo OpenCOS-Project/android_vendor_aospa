@@ -265,6 +265,13 @@ PRODUCT_PRODUCT_PROPERTIES += \
     ro.build.version.oplusrom=V17.0.0 \
     ro.build.version.oplusrom.confidential=V17.0.0 \
     ro.build.version.oplus.api=40 \
+    ro.build.version.oplus.sub_api=26 \
+    ro.oplus.product.series=flagship_series \
+    persist.sys.oplus.anim_level=1 \
+    persist.sys.oplus.classic_anim_level=1 \
+    persist.sys.oplus.upgrade_anim_level=1 \
+    persist.sys.oplus.region=CN \
+    persist.sys.oplus.systemui.dynamic_blur=1 \
     ro.oplus.pipeline.region=CN \
     ro.oplus.image.system_ext.area=domestic \
     ro.oppo.regionmark=CN \
@@ -284,7 +291,8 @@ PRODUCT_PACKAGES += \
     vendor-oplus-hardware-cryptoeng-V1.0 \
     SystemUIResCommon_Sys-overlay \
     OplusSystemuiResOverlay-overlay \
-    com_android_wallpaper_livepicker_overlay_24831-overlay
+    com_android_wallpaper_livepicker_overlay_24831-overlay \
+    com_android_systemui_res_overlay_24831-overlay
 endif
 
 ifeq ($(TARGET_OPLUS_SETUPWIZARD),true)
@@ -311,6 +319,7 @@ endif
 endif
 
 PRODUCT_SYSTEM_SERVER_JARS += oplus-ext-interfaces oplus-services
+PRODUCT_COPY_FILES += vendor/aospa/target/config/permissions/opencolor-oplus-features.xml:$(TARGET_COPY_OUT_SYSTEM)/etc/permissions/opencolor-oplus-features.xml
 PRODUCT_PACKAGES += oplus-ext-interfaces oplus-services
 DEXPREOPT_DISABLED_MODULES += oplus-ext-interfaces oplus-services
 DISABLE_DEXPREOPT_CHECK := true
