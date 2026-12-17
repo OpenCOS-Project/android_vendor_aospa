@@ -2,4 +2,5 @@
 <resources>
     <string name="device_info_show_ixd_version">Versão do OpenColor</string>
     <string name="oplusos_co_creator_planet">Mural da fama do OpenColor</string>
+    <string name="device_brand_version_name">OpenColor</string>
 </resources>
