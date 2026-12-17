@@ -36,6 +36,9 @@ public final class OplusSettingsProvider extends ContentProvider {
                         "opencolor_seed_version", 38);
                 enableGestureNavigationOverlay();
             }
+            forceSecure("circle_to_search_enable_navi", 1);
+            forceSecure("circle_to_search_corner_assist_enable", 1);
+            forceSecure("circle_to_search_corner_assist_enable_navi", 1);
             forceSecure("live_alert_notification_settings", 1);
             forceSecure("fluid_seeding_enable", 1);
             forceSecure("fluid_seeding_entry_bar", 1);

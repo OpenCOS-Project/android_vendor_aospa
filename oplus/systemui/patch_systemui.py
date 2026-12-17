@@ -50,9 +50,15 @@ def classes_patches(data):
                      0x51156A, "1210", "1200")
 
 
+def restore_shade_alpha_on_qs_open(data):
+    data = patch_dex(data, None, 0x2777D8, "3221 3700", "0000 0000")
+    data = patch_dex(data, None, 0x1E3674, "3331 0300", "2803 0000")
+    return patch_dex(data, None, 0x1E369A, "3801 0600", "2806 0000")
+
+
 def classes2_patches(data):
-    return drop_prevent_mode_disable_flags(
-        default_unset_prevent_mode_switch_to_off(data))
+    return restore_shade_alpha_on_qs_open(drop_prevent_mode_disable_flags(
+        default_unset_prevent_mode_switch_to_off(data)))
 
 
 def skip_falsing_indication_message_startable(data):
