@@ -26,3 +26,4 @@ oplus_devicecase                           u:object_r:oplus_devicecase_service:s
 oplusscreenmode                            u:object_r:oplusscreenmode_service:s0
 oplus_accesscontrol                        u:object_r:oplus_accesscontrol_service:s0
 oplusdevicepolicy                         u:object_r:oplus_devicepolicy_service:s0
+athenaservice                              u:object_r:athenaservice_service:s0

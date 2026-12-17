@@ -25,13 +25,16 @@ public final class OplusSettingsProvider extends ContentProvider {
                     "oplus_screen_pinning_gesture", 0);
             int seedVersion = Settings.Secure.getInt(getContext().getContentResolver(),
                     "opencolor_seed_version", 0);
-            if (seedVersion < 36 && enableGestureNavigationOverlay()) {
+            if (seedVersion < 38) {
                 Settings.Secure.putInt(getContext().getContentResolver(),
-                        "hide_navigationbar_enable", 1);
+                        "hide_navigationbar_enable", 3);
                 Settings.Secure.putInt(getContext().getContentResolver(),
                         "navigation_mode", 2);
                 Settings.Secure.putInt(getContext().getContentResolver(),
-                        "opencolor_seed_version", 36);
+                        "navigation_gesture", 1);
+                Settings.Secure.putInt(getContext().getContentResolver(),
+                        "opencolor_seed_version", 38);
+                enableGestureNavigationOverlay();
             }
             forceSecure("live_alert_notification_settings", 1);
             forceSecure("fluid_seeding_enable", 1);
@@ -66,6 +69,8 @@ public final class OplusSettingsProvider extends ContentProvider {
                 "com.oplus.systemui.seedlingservice.flashlight.FlashlightLiveAlertProvider");
         enableComponent("com.android.systemui",
                 "com.oplus.systemui.seedlingservice.baseservice.SeedlingProvider");
+        enableComponent("com.oplus.systemui.plugins",
+                "com.oplus.systemui.plugins.seedling.plugin.SeedlingPluginService");
         return true;
     }
 

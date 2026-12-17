@@ -15,4 +15,5 @@
     <item name="config_screenBrightnessSettingDefaultFloat" format="float" type="dimen">0.75</item>
     <integer name="config_navBarInteractionMode">2</integer>
     <string name="config_defaultDialer" translatable="false">com.android.contacts</string>
+    <string name="config_defaultContextualSearchPackageName" translatable="false">com.google.android.googlequicksearchbox</string>
 </resources>

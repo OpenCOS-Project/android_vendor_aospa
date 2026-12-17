@@ -34,3 +34,4 @@ allow system_server color_screenshot_service:service_manager { add find };
 allow system_server oplus_devicecase_service:service_manager { add find };
 allow system_server oplusscreenmode_service:service_manager { add find };
 allow system_server oplus_accesscontrol_service:service_manager { add find };
+allow system_server athenaservice_service:service_manager { add find };

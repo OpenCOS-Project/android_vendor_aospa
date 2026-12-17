@@ -10,3 +10,4 @@ allow priv_app color_screenshot_service:service_manager find;
 allow priv_app oplus_devicecase_service:service_manager find;
 allow priv_app oplusscreenmode_service:service_manager find;
 allow priv_app oplus_accesscontrol_service:service_manager find;
+allow priv_app athenaservice_service:service_manager find;
