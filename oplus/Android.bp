@@ -147,6 +147,81 @@ cc_prebuilt_library_shared {
     compile_multilib: "64",
 }
 
+cc_prebuilt_library_shared {
+    name: "libSoundExposure_jni",
+    system_ext_specific: true,
+    check_elf_files: false,
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: ["lib/arm64/libSoundExposure_jni.so"],
+        },
+    },
+    compile_multilib: "64",
+}
+
+cc_prebuilt_library_shared {
+    name: "libSoundExposure",
+    system_ext_specific: true,
+    check_elf_files: false,
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: ["lib/arm64/libSoundExposure.so"],
+        },
+    },
+    compile_multilib: "64",
+}
+
+cc_prebuilt_library_shared {
+    name: "libmmlistparser",
+    system_ext_specific: true,
+    check_elf_files: false,
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: ["lib/arm64/libmmlistparser.so"],
+        },
+    },
+    compile_multilib: "64",
+}
+
+cc_prebuilt_library_shared {
+    name: "libopluscfgpolicy",
+    system_ext_specific: true,
+    check_elf_files: false,
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: ["lib/arm64/libopluscfgpolicy.so"],
+        },
+    },
+    compile_multilib: "64",
+}
+
+cc_prebuilt_library_shared {
+    name: "libsqlcipher",
+    system_ext_specific: true,
+    check_elf_files: false,
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: ["lib/arm64/libsqlcipher.so"],
+        },
+    },
+    compile_multilib: "64",
+}
+
 dex_import {
     name: "subsystem-framework",
     jars: ["subsystem-framework.jar"],
@@ -212,6 +287,97 @@ dex_import {
 dex_import {
     name: "subsys-wifi-plugin",
     jars: ["subsys-wifi-plugin.jar"],
+    system_ext_specific: true,
+}
+
+dex_import {
+    name: "vendor-subsystem-service",
+    jars: ["vendor-subsystem-service.jar"],
+    system_ext_specific: true,
+}
+
+dex_import {
+    name: "subsys-camera-plugin",
+    jars: ["subsys-camera-plugin.jar"],
+    system_ext_specific: true,
+}
+
+dex_import {
+    name: "subsys-channel-lock-plugin",
+    jars: ["subsys-channel-lock-plugin.jar"],
+    system_ext_specific: true,
+}
+
+dex_import {
+    name: "subsys-dns-recovery-plugin",
+    jars: ["subsys-dns-recovery-plugin.jar"],
+    system_ext_specific: true,
+}
+
+dex_import {
+    name: "subsys-imsrtp-plugin",
+    jars: ["subsys-imsrtp-plugin.jar"],
+    system_ext_specific: true,
+}
+
+dex_import {
+    name: "subsys-imsvoip-plugin",
+    jars: ["subsys-imsvoip-plugin.jar"],
+    system_ext_specific: true,
+}
+
+dex_import {
+    name: "subsys-litefeature-plugin",
+    jars: ["subsys-litefeature-plugin.jar"],
+    system_ext_specific: true,
+}
+
+dex_import {
+    name: "subsys-olk-plugin",
+    jars: ["subsys-olk-plugin.jar"],
+    system_ext_specific: true,
+}
+
+dex_import {
+    name: "subsys-power-plugin",
+    jars: ["subsys-power-plugin.jar"],
+    system_ext_specific: true,
+}
+
+dex_import {
+    name: "subsys-scene-plugin",
+    jars: ["subsys-scene-plugin.jar"],
+    system_ext_specific: true,
+}
+
+dex_import {
+    name: "subsys-sido-plugin",
+    jars: ["subsys-sido-plugin.jar"],
+    system_ext_specific: true,
+}
+
+dex_import {
+    name: "subsys-swnet-llm-plugin",
+    jars: ["subsys-swnet-llm-plugin.jar"],
+    system_ext_specific: true,
+}
+
+dex_import {
+    name: "subsys-telephony-plugin",
+    jars: ["subsys-telephony-plugin.jar"],
+    system_ext_specific: true,
+}
+
+dex_import {
+    name: "subsys-tunneldetection-plugin",
+    jars: ["subsys-tunneldetection-plugin.jar"],
+    system_ext_specific: true,
+}
+
+prebuilt_etc {
+    name: "subsys-config.xml",
+    src: "subsys-config.xml",
+    filename_from_src: true,
     system_ext_specific: true,
 }
 
