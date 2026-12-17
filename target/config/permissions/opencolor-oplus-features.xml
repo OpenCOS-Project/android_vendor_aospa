@@ -108,7 +108,6 @@
     <feature name="oplus.software.display.multi_device_decrease_refresh_rate"/>
     <feature name="oplus.software.display.multibits_dimming_support"/>
     <feature name="oplus.software.display.oha_support"/>
-    <feature name="oplus.software.display.origin_roundcorner_support"/>
     <feature name="oplus.software.display.reduce_white_point"/>
     <feature name="oplus.software.display.refreshrate_default_smart"/>
     <feature name="oplus.software.display.resolution_switch_support"/>
