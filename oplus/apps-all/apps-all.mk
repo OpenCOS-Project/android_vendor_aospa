@@ -93,6 +93,7 @@ PRODUCT_PACKAGES += \
     OpenColor.com.oplus.appbooster \
     OpenColor.com.oplus.plugin \
     OpenColor.com.oplus.nas.network \
+    OpenColor.com.oplus.athena \
     OpenColor.com.oplus.nhs \
     OpenColor.com.globaldrag.dragplugin \
     OpenColor.com.oplus.romupdate \
