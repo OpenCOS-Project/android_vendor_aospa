@@ -1,4 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="app_name">Notes</string>
+    <string name="memo_app_name_v2">Notes</string>
+    <string name="ai_ask_note_name">Notes</string>
 </resources>

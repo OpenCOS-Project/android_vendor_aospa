@@ -14,4 +14,5 @@
     <item name="config_screenBrightnessSettingMaximumFloat" format="float" type="dimen">1.0</item>
     <item name="config_screenBrightnessSettingDefaultFloat" format="float" type="dimen">0.75</item>
     <integer name="config_navBarInteractionMode">2</integer>
+    <string name="config_defaultDialer" translatable="false">com.android.contacts</string>
 </resources>
