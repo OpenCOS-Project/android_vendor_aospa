@@ -58,6 +58,9 @@ ifeq ($(TARGET_OPLUS_CAMERA),true)
 PRODUCT_PACKAGES += OplusCamera
 endif
 
+PRODUCT_PACKAGES += \
+    Music
+
 # curl
 PRODUCT_PACKAGES += \
     curl
