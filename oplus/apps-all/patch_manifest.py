@@ -167,6 +167,19 @@ def patch_manifest(data,permissions,libraries):
     out=out[:4]+struct.pack('<I',len(out))+out[8:]
     return out
 
+MEDIA_EXTENSIONS = {
+    ".aac", ".amr", ".avi", ".awb", ".flac", ".imy", ".m2ts", ".m4a",
+    ".mid", ".midi", ".mkv", ".mov", ".mp3", ".mp4", ".mpeg", ".mpg",
+    ".mxmf", ".ogg", ".opus", ".rtttl", ".ts", ".wav", ".webm", ".wma",
+    ".wmv", ".xmf", ".3gp",
+}
+
+def stored_entry(name):
+    lower = name.lower()
+    return (lower == "resources.arsc" or lower.endswith(".so")
+            or re.match(r"res/raw[^/]*/", lower) is not None
+            or os.path.splitext(lower)[1] in MEDIA_EXTENSIONS)
+
 def patch_apk(path,permissions=(),libraries=()):
     elems=manifest(path)
     have_perm={at.get('name') for el,at in elems if el.startswith('uses-permission')}
@@ -180,7 +193,7 @@ def patch_apk(path,permissions=(),libraries=()):
     tmp=path+'.tmp'; zout=zipfile.ZipFile(tmp,'w',zipfile.ZIP_DEFLATED)
     for item in zin.infolist():
         content=new if item.filename=='AndroidManifest.xml' else zin.read(item.filename)
-        compress=zipfile.ZIP_STORED if item.filename=='resources.arsc' or item.filename.endswith('.so') else zipfile.ZIP_DEFLATED
+        compress=zipfile.ZIP_STORED if stored_entry(item.filename) else zipfile.ZIP_DEFLATED
         zout.writestr(zipfile.ZipInfo(item.filename,item.date_time),content,compress_type=compress)
     zin.close(); zout.close(); os.replace(tmp,path)
     print(f'manifest patched {path} +perms={perms} +libs={libs}')

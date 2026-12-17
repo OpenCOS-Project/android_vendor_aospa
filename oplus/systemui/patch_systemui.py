@@ -1,12 +1,28 @@
 import hashlib
+import os
+import re
 import struct
 import sys
 import zipfile
 import zlib
 
+MEDIA_EXTENSIONS = {
+    ".aac", ".amr", ".avi", ".awb", ".flac", ".imy", ".m2ts", ".m4a",
+    ".mid", ".midi", ".mkv", ".mov", ".mp3", ".mp4", ".mpeg", ".mpg",
+    ".mxmf", ".ogg", ".opus", ".rtttl", ".ts", ".wav", ".webm", ".wma",
+    ".wmv", ".xmf", ".3gp",
+}
+
+
+def stored_entry(name):
+    lower = name.lower()
+    return (lower == "resources.arsc" or lower.endswith(".so")
+            or re.match(r"res/raw[^/]*/", lower) is not None
+            or os.path.splitext(lower)[1] in MEDIA_EXTENSIONS)
+
 
 def patch_dex(data, digest, offset, original, replacement):
-    if hashlib.sha256(data).hexdigest() != digest:
+    if digest is not None and hashlib.sha256(data).hexdigest() != digest:
         raise ValueError("SystemUI donor changed, review the DEX instructions")
     expected = bytes.fromhex(original)
     updated = bytes.fromhex(replacement)
@@ -25,6 +41,15 @@ def default_unset_prevent_mode_switch_to_off(data):
                      0x46C93C, "1212 0f02", "1202 0f02")
 
 
+def drop_prevent_mode_disable_flags(data):
+    return patch_dex(data, None, 0x21518C, "1502 6001", "1302 0000")
+
+
+def classes2_patches(data):
+    return drop_prevent_mode_disable_flags(
+        default_unset_prevent_mode_switch_to_off(data))
+
+
 def skip_falsing_indication_message_startable(data):
     return patch_dex(data, "c97f3a5d06fb87a2e195e6cd6e56b8f1a4e78accd0e3acad1adca32fe3d751ac",
                      0x321F3C, "6300 fb00", "2900 0800")
@@ -32,7 +57,7 @@ def skip_falsing_indication_message_startable(data):
 
 def main(source, destination):
     patches = {
-        "classes2.dex": default_unset_prevent_mode_switch_to_off,
+        "classes2.dex": classes2_patches,
         "classes3.dex": skip_falsing_indication_message_startable,
     }
     with zipfile.ZipFile(source) as donor, zipfile.ZipFile(destination, "w") as output:
@@ -41,6 +66,8 @@ def main(source, destination):
             patch = patches.pop(entry.filename, None)
             if patch:
                 data = patch(data)
+            if stored_entry(entry.filename):
+                entry.compress_type = zipfile.ZIP_STORED
             output.writestr(entry, data)
     if patches:
         raise ValueError(f"Missing SystemUI dex files: {list(patches)}")
