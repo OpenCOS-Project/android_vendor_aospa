@@ -1602,6 +1602,11 @@ android_app_import {
     required: [
         "libOplusAtlas",
         "libiatlasservice",
+        "libSoundExposure_jni",
+        "libSoundExposure",
+        "libmmlistparser",
+        "libopluscfgpolicy",
+        "libsqlcipher",
     ],
 }
 
