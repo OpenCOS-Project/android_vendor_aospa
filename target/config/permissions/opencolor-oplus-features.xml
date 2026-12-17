@@ -1,19 +1,15 @@
 <?xml version="1.0" encoding="utf-8"?>
 <permissions>
-    <feature name="android.hardware.biometrics.face"/>
     <feature name="android.hardware.fingerprint"/>
     <feature name="android.hardware.sensor.light"/>
     <feature name="cn.google.services"/>
     <feature name="com.google.android.feature.services_updater"/>
     <feature name="com.oplus.blur"/>
     <feature name="com.oplus.blur.support_upgrade_anim_material_blur"/>
-    <feature name="com.oplus.faceunlock"/>
     <feature name="com.oplus.launcher.support_dynamic_blur"/>
     <feature name="com.oplus.notificationmanager.fluidseedingsettings"/>
     <feature name="com.oplus.ocar.driving.enable"/>
     <feature name="com.oplus.seedling.support_entrance_control"/>
-    <feature name="com.oplus.settings.feature.face"/>
-    <feature name="com.oplus.software.face.multi_face_support"/>
     <feature name="com.oplus.software.support.mini_capsule"/>
     <feature name="com.oplus.systemui.fluid_seeding_settings_for_ex"/>
     <feature name="com.oplus.systemui.fluid_seeding_settings_for_india"/>
@@ -27,7 +23,6 @@
     <feature name="oplus.hardware.display.allbrightness_colorappearance"/>
     <feature name="oplus.hardware.display.full_brightness_DC"/>
     <feature name="oplus.hardware.display.highfrequency_pwm"/>
-    <feature name="oplus.hardware.face.alternate_face_support"/>
     <feature name="oplus.hardware.fingerprint.unlock_without_icon.support"/>
     <feature name="oplus.hardware.type.rear_IR"/>
     <feature name="oplus.hardware.vibrator_oplus_v1"/>
@@ -120,11 +115,7 @@
     <feature name="oplus.software.display.smart_color_temperature_rhythm_health_support"/>
     <feature name="oplus.software.display.wcg_2.0_support"/>
     <feature name="oplus.software.dynamic_report_rate"/>
-    <feature name="oplus.software.face.reset_fingerprint_lockout"/>
-    <feature name="oplus.software.face_closeeye_detect"/>
-    <feature name="oplus.software.face_nopowerblock"/>
     <feature name="oplus.software.fake_image_unlock"/>
-    <feature name="oplus.software.fingerprint_face_combine_unlock"/>
     <feature name="oplus.software.flexible_exchange_animation"/>
     <feature name="oplus.software.flexible_freeform.support"/>
     <feature name="oplus.software.fluid_replace_ntf"/>
