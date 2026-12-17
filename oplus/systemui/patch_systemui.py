@@ -45,9 +45,24 @@ def drop_prevent_mode_disable_flags(data):
     return patch_dex(data, None, 0x21518C, "1502 6001", "1302 0000")
 
 
+def reset_qs_state_when_shade_hidden(data):
+    data = patch_dex(data, None, 0x536398, "050001000400", "0b0001000600")
+    return patch_dex(
+        data, None, 0x5363A8,
+        "71009bf300000a00380018001a00c2837110a5f300000a0038001000"
+        "71005df300000a001b01f14201001a029d801a03088a7140092f2103"
+        "71005df300000a001501803f390009005440747d380005006e20420d"
+        "10005440747d380005006e206c0d10005440747d380005006e206d0d"
+        "10005444597d7210f1f804000e00",
+        "54a06a7d380017006e10000d00000a003800110054a0797d12011202"
+        "120312041205770679da0000120059a0537d59a0527d54a0747d3800"
+        "12001501803f6e20420d10006e206c0d10006e206d0d100054a0597d"
+        "7210f1f800000e00" + "0000" * 17)
+
+
 def classes2_patches(data):
-    return drop_prevent_mode_disable_flags(
-        default_unset_prevent_mode_switch_to_off(data))
+    return reset_qs_state_when_shade_hidden(drop_prevent_mode_disable_flags(
+        default_unset_prevent_mode_switch_to_off(data)))
 
 
 def skip_falsing_indication_message_startable(data):
