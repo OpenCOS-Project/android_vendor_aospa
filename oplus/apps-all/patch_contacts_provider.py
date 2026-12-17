@@ -237,3 +237,28 @@ source = path.read_text()
 if source.count(old2) != 1:
     raise ValueError(path)
 path.write_text(source.replace(old2, new2))
+
+old3 = """.method public onOpen(Landroid/database/sqlite/SQLiteDatabase;)V
+    .registers 4
+"""
+new3 = """.method public onOpen(Landroid/database/sqlite/SQLiteDatabase;)V
+    .registers 4
+
+    :try_start_v36_customize_search
+    const-string v0, "CREATE VIRTUAL TABLE IF NOT EXISTS customize_search USING FTS4 ( _id UNIQUE INTEGER REFERENCES data(_id) NOT NULL, contact_id INTEGER REFERENCES contacts(_id) NOT NULL, display_name TEXT, sort_key TEXT, times_contacted INTEGER NOT NULL DEFAULT 0, photo_id TEXT, lookup TEXT, phone_number TEXT, phone_type TEXT, phone_type_custom TEXT, pinyin TEXT, spell_index TEXT, hanzi_index TEXT, digitals TEXT, data9 INTEGER NOT NULL DEFAULT 1.5, the_order INTEGER NOT NULL DEFAULT 0, nt_nine TEXT, phonebook_bucket INTEGER NOT NULL DEFAULT 27, countryiso TEXT )"
+
+    invoke-virtual {p1, v0}, Landroid/database/sqlite/SQLiteDatabase;->execSQL(Ljava/lang/String;)V
+    :try_end_v36_customize_search
+    .catch Landroid/database/sqlite/SQLiteException; {:try_start_v36_customize_search .. :try_end_v36_customize_search} :catch_v36_customize_search
+
+    goto :goto_v36_customize_search
+
+    :catch_v36_customize_search
+    move-exception v0
+
+    :goto_v36_customize_search
+"""
+source = path.read_text()
+if source.count(old3) != 1:
+    raise ValueError(path)
+path.write_text(source.replace(old3, new3))
