@@ -13,4 +13,5 @@
     <item name="config_screenBrightnessSettingMinimumFloat" format="float" type="dimen">0.016</item>
     <item name="config_screenBrightnessSettingMaximumFloat" format="float" type="dimen">1.0</item>
     <item name="config_screenBrightnessSettingDefaultFloat" format="float" type="dimen">0.75</item>
+    <integer name="config_navBarInteractionMode">2</integer>
 </resources>

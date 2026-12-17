@@ -7,4 +7,13 @@ android_app {
     resource_dirs: [],
     srcs: ["src/**/*.java"],
     platform_apis: true,
+    required: ["privapp-permissions-opencolor-settingsprovider"],
+}
+
+prebuilt_etc {
+    name: "privapp-permissions-opencolor-settingsprovider",
+    src: "privapp-permissions-opencolor-settingsprovider.xml",
+    filename_from_src: true,
+    sub_dir: "permissions",
+    system_ext_specific: true,
 }
