@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<processors>
+    <processor model_name="SM8450" name_cn="Snapdragon 8 Gen 1" name_en="Snapdragon 8 Gen 1" />
+    <processor model_name="Snapdragon 8 Gen 1" name_cn="Snapdragon 8 Gen 1" name_en="Snapdragon 8 Gen 1" />
+</processors>

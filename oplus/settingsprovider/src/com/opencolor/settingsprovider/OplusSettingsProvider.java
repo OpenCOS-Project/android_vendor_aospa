@@ -1,8 +1,10 @@
 package com.opencolor.settingsprovider;
 
+import android.content.ComponentName;
 import android.content.ContentProvider;
 import android.content.ContentValues;
 import android.content.om.IOverlayManager;
+import android.content.pm.PackageManager;
 import android.database.Cursor;
 import android.net.Uri;
 import android.os.ParcelFileDescriptor;
@@ -31,28 +33,59 @@ public final class OplusSettingsProvider extends ContentProvider {
                 Settings.Secure.putInt(getContext().getContentResolver(),
                         "opencolor_seed_version", 36);
             }
-            seedSecureIfNull("live_alert_notification_settings", 1);
-            seedSecureIfNull("fluid_seeding_enable", 1);
-            seedSecureIfNull("fluid_seeding_entry_bar", 1);
-            seedSecureIfNull("fluid_seeding_entry_lockscreen", 1);
-            seedSecureIfNull("fluid_seeding_notification", 1);
-            seedSecureIfNull("mini_capsule_switch", 1);
-            seedSecureIfNull("mini_capsule_battery_switch", 1);
-            seedSecureIfNull("live_alert_notification", 1);
+            forceSecure("live_alert_notification_settings", 1);
+            forceSecure("fluid_seeding_enable", 1);
+            forceSecure("fluid_seeding_entry_bar", 1);
+            forceSecure("fluid_seeding_entry_lockscreen", 1);
+            forceSecure("fluid_seeding_notification", 1);
+            forceSecure("mini_capsule_switch", 1);
+            forceSecure("mini_capsule_battery_switch", 1);
+            forceSecure("live_alert_notification", 1);
+            forceSecure("mini_capsule_flow_switch", 1);
+            forceSecure("mini_capsule_weather_switch", 1);
+            forceSecure("mini_capsule_timer_switch", 1);
+            forceSecure("mini_capsule_music_switch", 1);
             seedSecureIfNull("oplus_aod_show", 1);
-            seedSecureIfNull("fluid_seeding_notification_default", 1);
-            seedSecureIfNull("fluid_seeding_enable_wizard", 1);
-            seedSecureIfNull("mini_capsule_screen_record_switch", 1);
+            forceSecure("fluid_seeding_notification_default", 1);
+            forceSecure("fluid_seeding_enable_wizard", 1);
+            forceSecure("mini_capsule_screen_record_switch", 1);
             seedSecureIfNull("lab_mini_capsule_switch", 1);
-            seedSecureIfNull("blur_switch", 1);
-            seedSecureIfNull("system_material_blur_enable", 1);
-            seedSecureIfNull("coui_blur_enable", 1);
-            seedGlobalIfNull("blur_switch", 1);
-            seedGlobalIfNull("system_material_blur_enable", 1);
-            seedGlobalIfNull("coui_blur_enable", 1);
+            forceSecure("blur_switch", 1);
+            forceSecure("system_material_blur_enable", 1);
+            forceSecure("coui_blur_enable", 1);
+            forceGlobal("blur_switch", 1);
+            forceGlobal("system_material_blur_enable", 1);
+            forceGlobal("coui_blur_enable", 1);
         } catch (Exception ignored) {
         }
+        enableComponent("com.android.systemui",
+                "com.oplus.systemui.statusbar.seeding.SeedlingCardProvider");
+        enableComponent("com.android.systemui",
+                "com.oplus.systemui.media.seedling.livealert.MediaLiveAlertProvider");
+        enableComponent("com.android.systemui",
+                "com.oplus.systemui.seedlingservice.flashlight.FlashlightLiveAlertProvider");
+        enableComponent("com.android.systemui",
+                "com.oplus.systemui.seedlingservice.baseservice.SeedlingProvider");
         return true;
+    }
+
+
+    private void forceSecure(String key, int value) {
+        Settings.Secure.putInt(getContext().getContentResolver(), key, value);
+    }
+
+    private void forceGlobal(String key, int value) {
+        Settings.Global.putInt(getContext().getContentResolver(), key, value);
+    }
+
+    private void enableComponent(String pkg, String cls) {
+        try {
+            getContext().getPackageManager().setComponentEnabledSetting(
+                    new ComponentName(pkg, cls),
+                    PackageManager.COMPONENT_ENABLED_STATE_ENABLED,
+                    PackageManager.DONT_KILL_APP);
+        } catch (Exception ignored) {
+        }
     }
 
     private boolean enableGestureNavigationOverlay() {
