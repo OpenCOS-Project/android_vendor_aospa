@@ -248,6 +248,14 @@ dex_import {
     system_ext_specific: true,
 }
 
+java_library {
+    name: "opencolor-room-runtime",
+    installable: true,
+    system_ext_specific: true,
+    sdk_version: "34",
+    static_libs: ["androidx.room_room-runtime"],
+}
+
 dex_import {
     name: "oplus-subsys-tool",
     jars: ["oplus-subsys-tool.jar"],

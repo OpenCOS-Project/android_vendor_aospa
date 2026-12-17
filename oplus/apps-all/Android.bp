@@ -1549,7 +1549,7 @@ android_app_import {
     apk: "apks/com.oplus.subsys.apk",
     certificate: "platform",
     privileged: false,
-    optional_uses_libs: [],
+    optional_uses_libs: ["androidx.room"],
     system_ext_specific: true,
 }
 
@@ -1655,6 +1655,7 @@ android_app_import {
     apk: "apks/com.oplus.networksense.apk",
     certificate: "platform",
     privileged: false,
+    optional_uses_libs: ["androidx.room"],
     system_ext_specific: true,
 }
 
