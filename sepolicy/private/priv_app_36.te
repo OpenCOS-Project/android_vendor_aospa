@@ -1,0 +1,2 @@
+allow priv_app_36 opluscustomize_service:service_manager find;
+allow radio opluscustomize_service:service_manager find;

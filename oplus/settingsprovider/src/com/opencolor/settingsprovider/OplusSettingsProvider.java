@@ -25,7 +25,7 @@ public final class OplusSettingsProvider extends ContentProvider {
                     "oplus_screen_pinning_gesture", 0);
             int seedVersion = Settings.Secure.getInt(getContext().getContentResolver(),
                     "opencolor_seed_version", 0);
-            if (seedVersion < 38) {
+            if (seedVersion < 39) {
                 Settings.Secure.putInt(getContext().getContentResolver(),
                         "hide_navigationbar_enable", 3);
                 Settings.Secure.putInt(getContext().getContentResolver(),
@@ -33,7 +33,7 @@ public final class OplusSettingsProvider extends ContentProvider {
                 Settings.Secure.putInt(getContext().getContentResolver(),
                         "navigation_gesture", 1);
                 Settings.Secure.putInt(getContext().getContentResolver(),
-                        "opencolor_seed_version", 38);
+                        "opencolor_seed_version", 39);
                 enableGestureNavigationOverlay();
             }
             forceSecure("circle_to_search_enable_navi", 1);
@@ -62,6 +62,13 @@ public final class OplusSettingsProvider extends ContentProvider {
             forceGlobal("blur_switch", 1);
             forceGlobal("system_material_blur_enable", 1);
             forceGlobal("coui_blur_enable", 1);
+            if (Settings.Secure.getString(getContext().getContentResolver(),
+                    "keyguard_style_personality_data") == null) {
+                Settings.Secure.putString(getContext().getContentResolver(),
+                        "keyguard_style_personality_data", "{\"clockStyleConfig\":\"{\\\"clockStyle\\\":7,\\\"extraMessageType\\\":1,\\\"primaryColor\\\":0,\\\"coloringType\\\":1,\\\"primaryColorDepthHSL\\\":[0.0,0.0,1.0],\\\"timeFamilyName\\\":\\\"fonts/tunable/OPPODigit00.ttf\\\",\\\"timeFontWeight\\\":703,\\\"timeFontWeightRate\\\":67,\\\"portTimeFontHeight\\\":558,\\\"landTimeFontHeight\\\":500,\\\"darkWallpaperColor\\\":-10277086,\\\"lightWallpaperColor\\\":-17493,\\\"versionCode\\\":0,\\\"showColon\\\":false}\",\"pkg\":\"com.oplus.keyguard.clock.digital\"}");
+                Settings.Secure.putInt(getContext().getContentResolver(),
+                        "keyguard_style_personality_data_state", 1);
+            }
         } catch (Exception ignored) {
         }
         enableComponent("com.android.systemui",
