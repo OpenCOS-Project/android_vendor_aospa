@@ -6,5 +6,5 @@ android_app {
     system_ext_specific: true,
     resource_dirs: [],
     srcs: ["src/**/*.java"],
-    sdk_version: "current",
+    platform_apis: true,
 }

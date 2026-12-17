@@ -2,9 +2,12 @@ package com.opencolor.settingsprovider;
 
 import android.content.ContentProvider;
 import android.content.ContentValues;
+import android.content.om.IOverlayManager;
 import android.database.Cursor;
 import android.net.Uri;
 import android.os.ParcelFileDescriptor;
+import android.os.ServiceManager;
+import android.os.UserHandle;
 import android.provider.Settings;
 
 import java.io.File;
@@ -20,13 +23,13 @@ public final class OplusSettingsProvider extends ContentProvider {
                     "oplus_screen_pinning_gesture", 0);
             int seedVersion = Settings.Secure.getInt(getContext().getContentResolver(),
                     "opencolor_seed_version", 0);
-            if (seedVersion < 34) {
+            if (seedVersion < 36 && enableGestureNavigationOverlay()) {
                 Settings.Secure.putInt(getContext().getContentResolver(),
                         "hide_navigationbar_enable", 1);
                 Settings.Secure.putInt(getContext().getContentResolver(),
                         "navigation_mode", 2);
                 Settings.Secure.putInt(getContext().getContentResolver(),
-                        "opencolor_seed_version", 34);
+                        "opencolor_seed_version", 36);
             }
             seedSecureIfNull("live_alert_notification_settings", 1);
             seedSecureIfNull("fluid_seeding_enable", 1);
@@ -50,6 +53,18 @@ public final class OplusSettingsProvider extends ContentProvider {
         } catch (Exception ignored) {
         }
         return true;
+    }
+
+    private boolean enableGestureNavigationOverlay() {
+        try {
+            IOverlayManager overlayManager = IOverlayManager.Stub.asInterface(
+                    ServiceManager.getService("overlay"));
+            return overlayManager != null && overlayManager.setEnabledExclusiveInCategory(
+                    "com.android.internal.systemui.navbar.gestural",
+                    UserHandle.USER_SYSTEM);
+        } catch (Exception e) {
+            return false;
+        }
     }
 
     private void seedSecureIfNull(String key, int value) {

@@ -3,6 +3,7 @@
     package="com.opencolor.settingsprovider">
 
     <uses-permission android:name="android.permission.WRITE_SECURE_SETTINGS" />
+    <uses-permission android:name="android.permission.CHANGE_OVERLAY_PACKAGES" />
 
     <application
         android:allowBackup="false"
