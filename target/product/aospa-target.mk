@@ -260,7 +260,9 @@ ifeq ($(TARGET_OPLUS_LAUNCHER),true)
 PRODUCT_BOOT_JARS += oplus-framework oplus-framework2
 PRODUCT_PACKAGES += oplus-framework oplus-framework2 OplusLauncher libgaussgraphic
 PRODUCT_SYSTEM_PROPERTIES += ro.config.oplus_launcher=true
+OPENCOLOR_BUILD_STATUS ?= Test
 PRODUCT_PRODUCT_PROPERTIES += \
+    ro.build.status=$(OPENCOLOR_BUILD_STATUS) \
     ro.build.version.oplusrom.display=17.0 \
     ro.build.version.oplusrom=V17.0.0 \
     ro.build.version.oplusrom.confidential=V17.0.0 \
@@ -268,14 +270,14 @@ PRODUCT_PRODUCT_PROPERTIES += \
     ro.build.version.oplus.sub_api=26 \
     ro.oplus.product.series=flagship_series \
     persist.sys.oplus.anim_level=1 \
-    persist.sys.oplus.region=CN \
+    persist.sys.oplus.region=BR \
     persist.sys.oplus.systemui.dynamic_blur=1 \
     ro.surface_flinger.supports_background_blur=1 \
     persist.sys.oplus.blur.max_active_windows=8 \
-    ro.oplus.pipeline.region=CN \
-    ro.oplus.image.system_ext.area=domestic \
-    ro.oppo.regionmark=CN \
-    ro.vendor.oplus.regionmark=CN
+    ro.oplus.pipeline.region=BR \
+    ro.oplus.image.system_ext.area=overseas \
+    ro.oppo.regionmark=BR \
+    ro.vendor.oplus.regionmark=BR
 PRODUCT_PACKAGE_OVERLAYS += vendor/aospa/oplus/overlay
 endif
 

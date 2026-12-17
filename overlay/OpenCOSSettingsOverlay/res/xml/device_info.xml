@@ -21,5 +21,6 @@
                 <intent android:targetPackage="com.android.settings" android:action="android.intent.action.MAIN" android:targetClass="com.oplus.settings.OplusSettingsActivity$StatusInfoActivity" />
                 <extra android:name="dcs_event_id" android:value="about_device_status_info" />
             </com.oplus.settings.widget.preference.SettingsSimpleJumpPreference>
+            <com.oplus.settings.widget.preference.SettingsSimpleJumpPreference android:title="@string/build_status_title" android:selectable="false" android:key="build_status" android:order="999" settings:layoutCategory="no_icon" settings:showSummary="true" />
         </com.oplus.settings.widget.preference.SettingsPreferenceCategory>
     </PreferenceScreen>

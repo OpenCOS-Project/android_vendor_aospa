@@ -17,6 +17,7 @@ CLR_BLD_CYA=$CLR_RST$CLR_BLD$(tput setaf 6) #  cyan, bold
 
 # Set defaults
 BUILD_TYPE="userdebug"
+OPENCOLOR_BUILD_STATUS="${OPENCOLOR_BUILD_STATUS:-Test}"
 
 function checkExit () {
     EXIT_CODE=$?
@@ -50,7 +51,7 @@ function showHelpAndExit {
 }
 
 # Setup getopt.
-long_opts="help,clean,installclean,repo-sync,variant:,build-type:,jobs:,module:,sign-keys:,pwfile:,backup-unsigned,delta:,imgzip,version:"
+long_opts="help,clean,installclean,repo-sync,variant:,build-type:,jobs:,module:,sign-keys:,pwfile:,backup-unsigned,delta:,imgzip,version:,status:"
 getopt_cmd=$(getopt -o hcirv:t:j:m:s:p:bd:zn: --long "$long_opts" \
             -n $(basename $0) -- "$@") || \
             { echo -e "${CLR_BLD_RED}\nError: Getopt failed. Extra args\n${CLR_RST}"; showHelpAndExit; exit 1;}
@@ -73,6 +74,7 @@ while true; do
         -d|--delta|d|delta) DELTA_TARGET_FILES="$2"; shift;;
         -z|--imgzip|img|imgzip) FLAG_IMG_ZIP=y;;
         -n|--version|n|version) AOSPA_USER_VERSION="$2"; shift;;
+        --status) OPENCOLOR_BUILD_STATUS="$2"; shift;;
         --) shift; break;;
     esac
     shift
@@ -101,6 +103,11 @@ if [ ! -d "$DIR_ROOT/vendor/aospa" ]; then
         echo -e "${CLR_BLD_RED}error: insane root directory ($DIR_ROOT)${CLR_RST}"
         exit 1
 fi
+
+case "$OPENCOLOR_BUILD_STATUS" in
+    Official|Test|Unofficial) export OPENCOLOR_BUILD_STATUS ;;
+    *) echo -e "${CLR_BLD_RED} Unknown build status - use Official, Test or Unofficial${CLR_RST}"; exit 1 ;;
+esac
 
 # Setup AOSPA variant if specified
 if [ $AOSPA_VARIANT ]; then

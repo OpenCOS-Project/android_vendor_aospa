@@ -3,4 +3,5 @@
     <string name="device_brand_version_name">OpenColor</string>
     <string name="device_info_show_ixd_version">OpenColor version</string>
     <string name="oplusos_co_creator_planet">OpenColor Wall of Glory</string>
+    <string name="build_status_title">Build status</string>
 </resources>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="oplus_memory_can_use">%1$s disponível</string>
+    <string name="pull_down_global_search_hint">Buscar nesse dispositivo e na Internet.</string>
+    <string name="all_apps_search_bar_hint">Buscar aplicativos neste dispositivo</string>
+    <string name="all_apps_search_bar_hint_domestic">Buscar um aplicativo</string>
+    <string name="all_apps_search_bar_hint_exp">Buscar</string>
+    <string name="abandoned_search">Buscar</string>
+</resources>
