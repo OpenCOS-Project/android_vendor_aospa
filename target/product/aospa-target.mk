@@ -287,7 +287,6 @@ PRODUCT_PACKAGES += \
     KeyguardStyleWidget \
     OplusSystemUI \
     OplusSystemUIPlugin \
-    OneFluid \
     vendor.oplus.hardware.charger-V1 \
     vendor-oplus-hardware-cryptoeng-V1.0 \
     SystemUIResCommon_Sys-overlay \
