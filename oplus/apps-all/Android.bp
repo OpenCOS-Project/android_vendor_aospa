@@ -2747,6 +2747,14 @@ prebuilt_etc {
 }
 
 prebuilt_etc {
+    name: "OpenColor.default_permissions_screenrecorder",
+    src: "default-permissions-opencolor-screenrecorder.xml",
+    filename_from_src: true,
+    relative_install_path: "default-permissions",
+    system_ext_specific: true,
+}
+
+prebuilt_etc {
     name: "OpenColor.stub_libraries_xml",
     src: "opencolor-stub-libraries.xml",
     filename_from_src: true,

@@ -181,6 +181,7 @@ PRODUCT_PACKAGES += \
     OpenColor.com.oppo.instant.local.service \
     OpenColor.com.android.appsearch.aiseal.config \
     OpenColor.privapp_permissions \
+    OpenColor.default_permissions_screenrecorder \
     OpenColor.stub_libraries_xml \
     OpenColor.stub_libraries_jar
 
