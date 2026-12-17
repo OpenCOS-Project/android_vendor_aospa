@@ -56,20 +56,6 @@ android_app_import {
     dex_preopt: {
         enabled: false,
     },
-    name: "OpenColor.com.oplus.keyboard",
-    apk: "apks/com.oplus.keyboard.apk",
-    certificate: "platform",
-    privileged: false,
-    overrides: ["LatinImeGoogle"],
-    optional_uses_libs: ["androidx.window.extensions", "androidx.window.sidecar", "org.apache.http.legacy"],
-    system_ext_specific: true,
-}
-
-android_app_import {
-    enforce_uses_libs: false,
-    dex_preopt: {
-        enabled: false,
-    },
     name: "OpenColor.com.coloros.calendar",
     apk: "apks/com.coloros.calendar.apk",
     certificate: "platform",
@@ -1963,19 +1949,6 @@ android_app_import {
     dex_preopt: {
         enabled: false,
     },
-    name: "OpenColor.com.heytap.speechassist",
-    apk: "apks/com.heytap.speechassist.apk",
-    certificate: "platform",
-    privileged: true,
-    optional_uses_libs: ["androidx.window.extensions", "androidx.window.sidecar", "org.apache.http.legacy"],
-    system_ext_specific: true,
-}
-
-android_app_import {
-    enforce_uses_libs: false,
-    dex_preopt: {
-        enabled: false,
-    },
     name: "OpenColor.com.oppo.store",
     apk: "apks/com.oppo.store.apk",
     certificate: "platform",
@@ -2080,19 +2053,6 @@ android_app_import {
     dex_preopt: {
         enabled: false,
     },
-    name: "OpenColor.com.coloros.assistantscreen",
-    apk: "apks/com.coloros.assistantscreen.apk",
-    certificate: "platform",
-    privileged: false,
-    optional_uses_libs: ["androidx.window.extensions", "androidx.window.sidecar"],
-    system_ext_specific: true,
-}
-
-android_app_import {
-    enforce_uses_libs: false,
-    dex_preopt: {
-        enabled: false,
-    },
     name: "OpenColor.com.oplus.aipaper",
     apk: "apks/com.oplus.aipaper.apk",
     certificate: "platform",
@@ -2111,19 +2071,6 @@ android_app_import {
     certificate: "platform",
     privileged: true,
     optional_uses_libs: ["org.apache.http.legacy", "androidx.window.extensions", "androidx.window.sidecar"],
-    system_ext_specific: true,
-}
-
-android_app_import {
-    enforce_uses_libs: false,
-    dex_preopt: {
-        enabled: false,
-    },
-    name: "OpenColor.com.oplus.aimemory",
-    apk: "apks/com.oplus.aimemory.apk",
-    certificate: "platform",
-    privileged: false,
-    optional_uses_libs: ["androidx.window.extensions", "androidx.window.sidecar", "org.apache.http.legacy"],
     system_ext_specific: true,
 }
 
@@ -2184,19 +2131,6 @@ android_app_import {
     dex_preopt: {
         enabled: false,
     },
-    name: "OpenColor.com.coloros.colordirectservice",
-    apk: "apks/com.coloros.colordirectservice.apk",
-    certificate: "platform",
-    privileged: false,
-    optional_uses_libs: ["androidx.window.extensions", "androidx.window.sidecar", "org.apache.http.legacy"],
-    system_ext_specific: true,
-}
-
-android_app_import {
-    enforce_uses_libs: false,
-    dex_preopt: {
-        enabled: false,
-    },
     name: "OpenColor.com.oplus.account",
     apk: "apks/com.oplus.account.apk",
     certificate: "platform",
@@ -2215,19 +2149,6 @@ android_app_import {
     certificate: "platform",
     privileged: false,
     optional_uses_libs: ["org.apache.http.legacy", "androidx.window.extensions", "androidx.window.sidecar"],
-    system_ext_specific: true,
-}
-
-android_app_import {
-    enforce_uses_libs: false,
-    dex_preopt: {
-        enabled: false,
-    },
-    name: "OpenColor.com.oplus.aicall",
-    apk: "apks/com.oplus.aicall.apk",
-    certificate: "platform",
-    privileged: true,
-    optional_uses_libs: ["androidx.window.extensions", "androidx.window.sidecar"],
     system_ext_specific: true,
 }
 
@@ -2319,19 +2240,6 @@ android_app_import {
     certificate: "platform",
     privileged: false,
     optional_uses_libs: ["androidx.window.extensions", "androidx.window.sidecar"],
-    system_ext_specific: true,
-}
-
-android_app_import {
-    enforce_uses_libs: false,
-    dex_preopt: {
-        enabled: false,
-    },
-    name: "OpenColor.com.oplus.ovoicemanager.wakeup",
-    apk: "apks/com.oplus.ovoicemanager.wakeup.apk",
-    certificate: "platform",
-    privileged: true,
-    optional_uses_libs: [],
     system_ext_specific: true,
 }
 
@@ -2581,18 +2489,6 @@ android_app_import {
     },
     name: "OpenColor.com.opos.ads",
     apk: "apks/com.opos.ads.apk",
-    certificate: "platform",
-    privileged: false,
-    system_ext_specific: true,
-}
-
-android_app_import {
-    enforce_uses_libs: false,
-    dex_preopt: {
-        enabled: false,
-    },
-    name: "OpenColor.com.oplus.ovoicemanager",
-    apk: "apks/com.oplus.ovoicemanager.apk",
     certificate: "platform",
     privileged: false,
     system_ext_specific: true,

@@ -1,7 +1,7 @@
 PRODUCT_PACKAGES += \
     OpenColor.com.coloros.note \
     OpenColor.andes.oplus.documentsreader \
-    OpenColor.com.oplus.keyboard \
+    LatinIME \
     OpenColor.com.coloros.calendar \
     Music \
     OpenColor.com.coloros.weather2 \
@@ -150,16 +150,13 @@ PRODUCT_PACKAGES += \
     OpenColor.com.coloros.familyguard \
     OpenColor.com.heytap.themestore \
     OpenColor.com.coloros.sceneservice \
-    OpenColor.com.coloros.colordirectservice \
     OpenColor.com.oplus.account \
-    OpenColor.com.oplus.aicall \
     OpenColor.com.heytap.mydevices \
     OpenColor.com.coloros.findmyphone \
     OpenColor.com.coloros.backuprestore \
     OpenColor.com.oplus.metis \
     OpenColor.com.oplus.acc.gac \
     OpenColor.com.oplus.ohome \
-    OpenColor.com.oplus.ovoicemanager.wakeup \
     OpenColor.com.android.email \
     OpenColor.com.heytap.cloud \
     OpenColor.com.heytap.mcs \
@@ -171,7 +168,6 @@ PRODUCT_PACKAGES += \
     OpenColor.com.coloros.activation \
     OpenColor.com.coloros.baseocrscanner \
     OpenColor.com.oplus.obrain \
-    OpenColor.com.oplus.ovoicemanager \
     OpenColor.com.oplus.aiwidgets \
     OpenColor.com.oplus.aiseal \
     OpenColor.com.coloros.remoteguardservice \
