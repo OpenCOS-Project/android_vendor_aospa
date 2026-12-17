@@ -16,11 +16,11 @@ public final class OTrackConfig {
 
     public int b;
 
-    public java.lang.String c;
+    public java.lang.String c = "";
 
-    public java.lang.String d;
+    public java.lang.String d = "";
 
-    public java.lang.String e;
+    public java.lang.String e = "";
 
     private int env;
 
@@ -86,7 +86,7 @@ public final class OTrackConfig {
 
     public static int a(com.oplus.statistics.OTrackConfig.Builder arg0) { return 0; }
 
-    public com.oplus.statistics.OTrackConfig f() { return null; }
+    public com.oplus.statistics.OTrackConfig f() { return build(); }
 
     public static java.lang.String d(com.oplus.statistics.OTrackConfig.Builder arg0) { return ""; }
 
@@ -117,7 +117,7 @@ public final class OTrackConfig {
 
 }
 
-    public static final com.oplus.statistics.OTrackConfig DUMMY = null;
+    public static final com.oplus.statistics.OTrackConfig DUMMY = new com.oplus.statistics.OTrackConfig();
 
     public static final int ENV_DEBUG = 1;
 
@@ -133,21 +133,21 @@ public final class OTrackConfig {
 
     public int b;
 
-    public java.lang.String c;
+    public java.lang.String c = "";
 
-    public java.lang.String d;
+    public java.lang.String d = "";
 
-    public java.lang.String e;
+    public java.lang.String e = "";
 
-    private java.lang.String mAppName;
+    private java.lang.String mAppName = "";
 
     private int mEnv;
 
     private int mHeaderFlag;
 
-    private java.lang.String mPackageName;
+    private java.lang.String mPackageName = "";
 
-    private java.lang.String mVersionName;
+    private java.lang.String mVersionName = "";
 
     private OTrackConfig(com.oplus.statistics.OTrackConfig.Builder arg0) {
     }
@@ -175,7 +175,6 @@ public final class OTrackConfig {
 
 
 
-    public OTrackConfig(com.oplus.statistics.OTrackConfig.Builder arg0, com.oplus.statistics.a arg1) { }
 
     public java.lang.String e() { return ""; }
 
@@ -197,13 +196,12 @@ public final class OTrackConfig {
 
     public OTrackConfig(com.oplus.statistics.OTrackConfig.Builder arg0, int arg1) { }
 
-    public com.oplus.drs.statistics.OTrackConfig toDrsConfig() { return null; }
 
-    public static com.oplus.statistics.OTrackConfig f = null;
+    public static com.oplus.statistics.OTrackConfig f = DUMMY;
 
     public static class a { public a() { } }
     public static class b { public b() { } 
-    public com.oplus.statistics.OTrackConfig f() { return null; }
+    public com.oplus.statistics.OTrackConfig f() { return new com.oplus.statistics.OTrackConfig(); }
     public com.oplus.statistics.OTrackConfig.b j(java.lang.String arg0) { return this; }
     public com.oplus.statistics.OTrackConfig.b g(java.lang.String arg0) { return this; }
     public com.oplus.statistics.OTrackConfig.b h(int arg0) { return this; }

@@ -11,9 +11,7 @@ public final class TrackContext {
         }
     }
 
-    public void recordException(com.heytap.nearx.track.internal.db.ExceptionEntity arg0) {  }
 
-    public void setExceptionProcess(com.heytap.nearx.track.IExceptionProcess arg0) {  }
 
     public void setConfig(com.heytap.nearx.track.TrackContext.ContextConfig arg0) {  }
 
@@ -27,5 +25,5 @@ public final class TrackContext {
         public ContextConfig() { }
     }
 
-    public static com.heytap.nearx.track.TrackContext get(long arg0) { return null; }
+    public static com.heytap.nearx.track.TrackContext get(long arg0) { return Companion.get(arg0); }
 }

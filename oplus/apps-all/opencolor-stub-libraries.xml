@@ -18,7 +18,7 @@
     <library name="opex.odmf" file="/system_ext/etc/opencolor-stub-libraries.jar" />
     <library name="org.simalliance.openmobileapi" file="/system_ext/etc/opencolor-stub-libraries.jar" />
     <library name="richtap-api" file="/system_ext/etc/opencolor-stub-libraries.jar" />
-    <library name="vendor-oplus-hardware-cryptoeng" file="/system_ext/etc/opencolor-stub-libraries.jar" />
+    <library name="vendor-oplus-hardware-cryptoeng" file="/system_ext/framework/vendor.oplus.hardware.cryptoeng-V1.0-java.jar" />
     <library name="vendor.oplus.hardware.charger-V9" file="/system_ext/etc/opencolor-stub-libraries.jar" />
     <library name="vendor.oplus.hardware.nvram-V1.0" file="/system_ext/etc/opencolor-stub-libraries.jar" />
     <library name="vendor.oplus.hardware.power.powermonitor-V1.0" file="/system_ext/etc/opencolor-stub-libraries.jar" />

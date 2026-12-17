@@ -16,23 +16,23 @@ public final class ClientIdUtils {
 
     public java.lang.String readLocalIdFromMcsControlPullMsgInfoFilePath() { return ""; }
 
-    public com.heytap.baselib.utils.IDResult getLocalId(android.content.Context arg0) { return null; }
+    public com.heytap.baselib.utils.IDResult getLocalId(android.content.Context arg0) { return new com.heytap.baselib.utils.IDResult() {}; }
 
     public java.lang.String refreshClientIdForImei(android.content.Context arg0) { return ""; }
 
-    public com.heytap.baselib.utils.IDResult obtainClientId(android.content.Context arg0, boolean arg1) { return null; }
+    public com.heytap.baselib.utils.IDResult obtainClientId(android.content.Context arg0, boolean arg1) { return new com.heytap.baselib.utils.IDResult() {}; }
 
-    public com.heytap.baselib.utils.IDResult readLocalIdFromSdcard(android.content.Context arg0) { return null; }
+    public com.heytap.baselib.utils.IDResult readLocalIdFromSdcard(android.content.Context arg0) { return new com.heytap.baselib.utils.IDResult() {}; }
 
-    public com.heytap.baselib.utils.IDResult getClientIdWithRetCode(android.content.Context arg0) { return null; }
+    public com.heytap.baselib.utils.IDResult getClientIdWithRetCode(android.content.Context arg0) { return new com.heytap.baselib.utils.IDResult() {}; }
 
-    public com.heytap.baselib.utils.IDResult getIMEI(android.content.Context arg0) { return null; }
+    public com.heytap.baselib.utils.IDResult getIMEI(android.content.Context arg0) { return new com.heytap.baselib.utils.IDResult() {}; }
 
-    public com.heytap.baselib.utils.IDResult getClientIdFromSdcard(android.content.Context arg0) { return null; }
+    public com.heytap.baselib.utils.IDResult getClientIdFromSdcard(android.content.Context arg0) { return new com.heytap.baselib.utils.IDResult() {}; }
 
-    public com.heytap.baselib.utils.IDResult obtainPhoneClientId(android.content.Context arg0, boolean arg1) { return null; }
+    public com.heytap.baselib.utils.IDResult obtainPhoneClientId(android.content.Context arg0, boolean arg1) { return new com.heytap.baselib.utils.IDResult() {}; }
 
-    public com.heytap.baselib.utils.IDResult result = null;
+    public com.heytap.baselib.utils.IDResult result = new com.heytap.baselib.utils.IDResult() {};
 
     public static java.lang.String EMPTY_ID = "";
 

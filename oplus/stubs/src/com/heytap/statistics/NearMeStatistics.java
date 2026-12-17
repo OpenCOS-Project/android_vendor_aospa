@@ -60,11 +60,9 @@ public final class NearMeStatistics {
 
     public static void onEventStart(android.content.Context arg0, java.lang.String arg1, java.lang.String arg2) {  }
 
-    public static com.heytap.statistics.ClientPageVisit sPageVisitAgent = null;
 
-    public static java.util.regex.Pattern EVENTID_PATTERN = null;
+    public static java.util.regex.Pattern EVENTID_PATTERN = java.util.regex.Pattern.compile(".*");
 
-    public static com.heytap.statistics.helper.JsonObject sChannel = null;
 
     public static java.lang.String getOidInfo(android.content.Context arg0) { return ""; }
     public static boolean isCtaCheckPass() { return false; }

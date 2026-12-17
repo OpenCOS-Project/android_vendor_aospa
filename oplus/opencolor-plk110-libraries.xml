@@ -26,4 +26,7 @@
     <library name="vendor.oplus.hardware.weaver" file="/system_ext/framework/vendor.oplus.hardware.weaver-V1-java.jar" />
     <library name="vendor-oplus-hardware-riskdetect-V1" file="/system_ext/framework/vendor.oplus.hardware.riskdetect-V1-java.jar" />
     <library name="androidx.room" file="/system_ext/framework/opencolor-room-runtime.jar" />
+    <library name="vendor-oplus-hardware-cryptoeng-V1.0" file="/system_ext/framework/vendor.oplus.hardware.cryptoeng-V1.0-java.jar" />
+    <library name="vendor.oplus.hardware.charger-V1" file="/system_ext/framework/vendor.oplus.hardware.charger-V1-java.jar" />
+    <library name="subsystem-framework" file="/system/framework/subsystem-framework.jar" />
 </permissions>

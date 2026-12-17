@@ -150,15 +150,15 @@ public final class WaveformEffect implements Parcelable {
 
     public static boolean access$802(com.oppo.os.WaveformEffect arg0, boolean arg1) { return false; }
 
-    public static android.util.SparseIntArray WAVEFORMINDEX_EFFECTS = null;
+    public static android.util.SparseIntArray WAVEFORMINDEX_EFFECTS = new android.util.SparseIntArray();
 
-    public static android.util.ArrayMap RINGTONE_FILENAME_TITLE = null;
+    public static android.util.ArrayMap RINGTONE_FILENAME_TITLE = new android.util.ArrayMap();
 
-    public static android.util.ArrayMap RINGTONE_TITLE_EFFECTS = null;
+    public static android.util.ArrayMap RINGTONE_TITLE_EFFECTS = new android.util.ArrayMap();
 
-    public static android.util.SparseLongArray WAVEFORM_EFFECT_DURATION = null;
+    public static android.util.SparseLongArray WAVEFORM_EFFECT_DURATION = new android.util.SparseLongArray();
 
-    public static android.util.SparseIntArray RTPINDEX_EFFECTS = null;
+    public static android.util.SparseIntArray RTPINDEX_EFFECTS = new android.util.SparseIntArray();
 
     public boolean equals(java.lang.Object arg0) { return false; }
     public static java.lang.String getRingtoneTitle(java.lang.String arg0) { return ""; }
