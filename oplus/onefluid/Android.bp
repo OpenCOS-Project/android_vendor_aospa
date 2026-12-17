@@ -1,0 +1,9 @@
+android_app_import {
+    name: "OneFluid",
+    apk: "OneFluid.apk",
+    certificate: "platform",
+    system_ext_specific: true,
+    dex_preopt: {
+        enabled: false,
+    },
+}
