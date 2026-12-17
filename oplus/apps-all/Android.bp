@@ -70,38 +70,12 @@ android_app_import {
     dex_preopt: {
         enabled: false,
     },
-    name: "OpenColor.com.heytap.yoli",
-    apk: "apks/com.heytap.yoli.apk",
-    certificate: "platform",
-    privileged: false,
-    optional_uses_libs: ["org.apache.http.legacy", "androidx.window.extensions", "androidx.window.sidecar"],
-    system_ext_specific: true,
-}
-
-android_app_import {
-    enforce_uses_libs: false,
-    dex_preopt: {
-        enabled: false,
-    },
     name: "OpenColor.com.coloros.calendar",
     apk: "apks/com.coloros.calendar.apk",
     certificate: "platform",
     privileged: false,
     overrides: ["CalendarGoogle"],
     optional_uses_libs: ["androidx.window.extensions", "androidx.window.sidecar"],
-    system_ext_specific: true,
-}
-
-android_app_import {
-    enforce_uses_libs: false,
-    dex_preopt: {
-        enabled: false,
-    },
-    name: "OpenColor.com.heytap.music",
-    apk: "apks/com.heytap.music.apk",
-    certificate: "platform",
-    privileged: false,
-    optional_uses_libs: ["org.apache.http.legacy", "androidx.window.extensions", "androidx.window.sidecar"],
     system_ext_specific: true,
 }
 
@@ -260,19 +234,6 @@ android_app_import {
     certificate: "platform",
     privileged: false,
     optional_uses_libs: ["org.apache.http.legacy", "androidx.window.extensions", "androidx.window.sidecar"],
-    system_ext_specific: true,
-}
-
-android_app_import {
-    enforce_uses_libs: false,
-    dex_preopt: {
-        enabled: false,
-    },
-    name: "OpenColor.com.coloros.shortcuts",
-    apk: "apks/com.coloros.shortcuts.apk",
-    certificate: "platform",
-    privileged: false,
-    optional_uses_libs: ["androidx.window.extensions", "androidx.window.sidecar"],
     system_ext_specific: true,
 }
 
@@ -2175,20 +2136,6 @@ android_app_import {
     apk: "apks/com.oplus.dmp.apk",
     certificate: "platform",
     privileged: true,
-    optional_uses_libs: ["androidx.window.extensions", "androidx.window.sidecar"],
-    system_ext_specific: true,
-}
-
-android_app_import {
-    enforce_uses_libs: false,
-    dex_preopt: {
-        enabled: false,
-    },
-    name: "OpenColor.com.heytap.quicksearchbox",
-    apk: "apks/com.heytap.quicksearchbox.apk",
-    certificate: "platform",
-    privileged: true,
-    overrides: ["Velvet"],
     optional_uses_libs: ["androidx.window.extensions", "androidx.window.sidecar"],
     system_ext_specific: true,
 }

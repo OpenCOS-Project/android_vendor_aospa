@@ -2,9 +2,8 @@ PRODUCT_PACKAGES += \
     OpenColor.com.coloros.note \
     OpenColor.andes.oplus.documentsreader \
     OpenColor.com.oplus.keyboard \
-    OpenColor.com.heytap.yoli \
     OpenColor.com.coloros.calendar \
-    OpenColor.com.heytap.music \
+    Music \
     OpenColor.com.coloros.weather2 \
     OpenColor.com.coloros.soundrecorder \
     OpenColor.com.oneplus.brickmode \
@@ -14,7 +13,6 @@ PRODUCT_PACKAGES += \
     OpenColor.com.coloros.sharescreen \
     OpenColor.com.coloros.childrenspace \
     OpenColor.com.oplus.melody \
-    OpenColor.com.coloros.shortcuts \
     OpenColor.com.coloros.smartsidebar \
     OpenColor.com.coloros.calculator \
     OpenColor.com.coloros.digitalwellbeing \
@@ -149,7 +147,6 @@ PRODUCT_PACKAGES += \
     OpenColor.com.coloros.ocrscanner \
     OpenColor.com.coloros.translate \
     OpenColor.com.oplus.dmp \
-    OpenColor.com.heytap.quicksearchbox \
     OpenColor.com.coloros.familyguard \
     OpenColor.com.heytap.themestore \
     OpenColor.com.coloros.sceneservice \

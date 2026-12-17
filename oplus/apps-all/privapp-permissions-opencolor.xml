@@ -574,15 +574,6 @@
     <permission name="android.permission.MANAGE_USERS" />
       <permission name="android.permission.CONTROL_REMOTE_APP_TRANSITION_ANIMATIONS" />
   </privapp-permissions>
-  <privapp-permissions package="com.heytap.quicksearchbox">
-    <permission name="android.permission.GLOBAL_SEARCH" />
-    <permission name="android.permission.INTERACT_ACROSS_USERS" />
-    <permission name="android.permission.MANAGE_USERS" />
-    <permission name="android.permission.PACKAGE_USAGE_STATS" />
-    <permission name="android.permission.READ_LOGS" />
-    <permission name="android.permission.READ_SEARCH_INDEXABLES" />
-      <permission name="android.permission.CONTROL_REMOTE_APP_TRANSITION_ANIMATIONS" />
-  </privapp-permissions>
   <privapp-permissions package="com.coloros.sceneservice">
     <permission name="android.permission.BATTERY_STATS" />
     <permission name="android.permission.MOUNT_UNMOUNT_FILESYSTEMS" />
