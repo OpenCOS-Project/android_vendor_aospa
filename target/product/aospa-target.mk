@@ -341,6 +341,8 @@ PRODUCT_PACKAGES += \
     vendor-oplus-hardware-cryptoeng-V1.0
 endif
 
+PRODUCT_PACKAGES += OpenColorDuress
+
 ifeq ($(TARGET_OPLUS_SETTINGS),true)
 PRODUCT_PACKAGES += OplusSettings
 endif

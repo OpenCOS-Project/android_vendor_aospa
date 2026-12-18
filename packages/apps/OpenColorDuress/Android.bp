@@ -1,0 +1,19 @@
+android_app {
+    name: "OpenColorDuress",
+    manifest: "AndroidManifest.xml",
+    certificate: "platform",
+    privileged: true,
+    system_ext_specific: true,
+    resource_dirs: [],
+    srcs: ["src/**/*.java"],
+    platform_apis: true,
+    required: ["privapp-permissions-opencolor-duress"],
+}
+
+prebuilt_etc {
+    name: "privapp-permissions-opencolor-duress",
+    src: "privapp-permissions-opencolor-duress.xml",
+    filename_from_src: true,
+    sub_dir: "permissions",
+    system_ext_specific: true,
+}
