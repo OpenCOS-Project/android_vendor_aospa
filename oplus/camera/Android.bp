@@ -14,6 +14,21 @@ android_app_import {
         "com.oplus.camera.unit.sdk.adapter",
         "com.oplus.camera.unit.sdk.xml",
         "oplus-camera-feature-config",
+        "oplus-camera-config-camera-third-party-feature-config-protobuf",
+        "oplus-camera-config-camera-unit-config",
+        "oplus-camera-config-infinitifront",
+        "oplus-camera-config-infinitimain",
+        "oplus-camera-config-infinititele",
+        "oplus-camera-config-infinitiultrawide",
+        "oplus-camera-config-oplus-camera-algo-switch-config",
+        "oplus-camera-config-oplus-camera-algo-traversal-config-json",
+        "oplus-camera-config-oplus-camera-aps-config",
+        "oplus-camera-config-oplus-camera-config",
+        "oplus-camera-config-oplus-camera-preview-decision-config-json",
+        "oplus-camera-config-oplus-preview-decision-params-json",
+        "oplus-camera-config-quick-visibility-white-list",
+        "oplus-camera-config-video-ai-proc-cfg-json",
+        "oplus-camera-config-video-beauty-default-config",
         "libAPSClient-alog-jni",
         "libAPSClient-cmd-jni",
         "libAPSClient-jni",
@@ -98,6 +113,127 @@ prebuilt_etc {
 prebuilt_etc {
     name: "oplus-camera-feature-config",
     src: "camera_unit_feature_config.protobuf",
+    filename_from_src: true,
+    sub_dir: "camera/config",
+    device_specific: true,
+}
+
+prebuilt_etc {
+    name: "oplus-camera-config-camera-third-party-feature-config-protobuf",
+    src: "config/camera_third_party_feature_config.protobuf",
+    filename_from_src: true,
+    sub_dir: "camera/config",
+    device_specific: true,
+}
+
+prebuilt_etc {
+    name: "oplus-camera-config-camera-unit-config",
+    src: "config/camera_unit_config",
+    filename_from_src: true,
+    sub_dir: "camera/config",
+    device_specific: true,
+}
+
+
+prebuilt_etc {
+    name: "oplus-camera-config-infinitifront",
+    src: "config/infinitifront",
+    filename_from_src: true,
+    sub_dir: "camera/config",
+    device_specific: true,
+}
+
+prebuilt_etc {
+    name: "oplus-camera-config-infinitimain",
+    src: "config/infinitimain",
+    filename_from_src: true,
+    sub_dir: "camera/config",
+    device_specific: true,
+}
+
+prebuilt_etc {
+    name: "oplus-camera-config-infinititele",
+    src: "config/infinititele",
+    filename_from_src: true,
+    sub_dir: "camera/config",
+    device_specific: true,
+}
+
+prebuilt_etc {
+    name: "oplus-camera-config-infinitiultrawide",
+    src: "config/infinitiultrawide",
+    filename_from_src: true,
+    sub_dir: "camera/config",
+    device_specific: true,
+}
+
+prebuilt_etc {
+    name: "oplus-camera-config-oplus-camera-algo-switch-config",
+    src: "config/oplus_camera_algo_switch_config",
+    filename_from_src: true,
+    sub_dir: "camera/config",
+    device_specific: true,
+}
+
+prebuilt_etc {
+    name: "oplus-camera-config-oplus-camera-algo-traversal-config-json",
+    src: "config/oplus_camera_algo_traversal_config.json",
+    filename_from_src: true,
+    sub_dir: "camera/config",
+    device_specific: true,
+}
+
+prebuilt_etc {
+    name: "oplus-camera-config-oplus-camera-aps-config",
+    src: "config/oplus_camera_aps_config",
+    filename_from_src: true,
+    sub_dir: "camera/config",
+    device_specific: true,
+}
+
+prebuilt_etc {
+    name: "oplus-camera-config-oplus-camera-config",
+    src: "config/oplus_camera_config",
+    filename_from_src: true,
+    sub_dir: "camera/config",
+    device_specific: true,
+}
+
+prebuilt_etc {
+    name: "oplus-camera-config-oplus-camera-preview-decision-config-json",
+    src: "config/oplus_camera_preview_decision_config.json",
+    filename_from_src: true,
+    sub_dir: "camera/config",
+    device_specific: true,
+}
+
+prebuilt_etc {
+    name: "oplus-camera-config-oplus-preview-decision-params-json",
+    src: "config/oplus_preview_decision_params.json",
+    filename_from_src: true,
+    sub_dir: "camera/config",
+    device_specific: true,
+}
+
+prebuilt_etc {
+    name: "oplus-camera-config-quick-visibility-white-list",
+    src: "config/quick_visibility_white_list",
+    filename_from_src: true,
+    sub_dir: "camera/config",
+    device_specific: true,
+}
+
+prebuilt_etc {
+    name: "oplus-camera-config-video-ai-proc-cfg-json",
+    src: "config/video_ai_proc_cfg.json",
+    filename_from_src: true,
+    sub_dir: "camera/config",
+    device_specific: true,
+}
+
+prebuilt_etc {
+    name: "oplus-camera-config-video-beauty-default-config",
+    src: "config/video_beauty_default_config",
     filename_from_src: true,
     sub_dir: "camera/config",
     device_specific: true,
