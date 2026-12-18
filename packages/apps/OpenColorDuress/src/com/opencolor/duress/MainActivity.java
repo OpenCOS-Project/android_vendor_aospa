@@ -305,15 +305,16 @@ public class MainActivity extends Activity {
             } finally {
                 real.zeroize();
             }
+            final int outcome = result;
             mHandler.post(() -> {
                 if (isFinishing() || isDestroyed()) {
                     wipe(chars);
                     return;
                 }
-                if (result == 0 || result == 1) {
+                if (outcome == 0 || outcome == 1) {
                     wipe(mReal);
                     mReal = chars;
-                    mArmed = result == 1;
+                    mArmed = outcome == 1;
                     mBusy = false;
                     mStep = STEP_HOME;
                     render();
@@ -321,10 +322,10 @@ public class MainActivity extends Activity {
                     wipe(chars);
                     mBusy = false;
                     render();
-                    if (result == -3) {
+                    if (outcome == -3) {
                         setBusy(false, "Padrão de desenho ou aparelho sem PIN/senha: "
                                 + "duress não suportado.");
-                    } else if (result == -1) {
+                    } else if (outcome == -1) {
                         setBusy(false, "PIN/senha real incorreto.");
                     } else {
                         setBusy(false, "Não foi possível verificar. Tente de novo.");
@@ -359,29 +360,30 @@ public class MainActivity extends Activity {
                 wipe(realCopy);
                 wipe(duressCopy);
             }
+            final int outcome = result;
             mHandler.post(() -> {
                 if (isFinishing() || isDestroyed()) {
                     return;
                 }
                 mBusy = false;
-                if (result == 0) {
+                if (outcome == 0) {
                     mArmed = true;
                     mStep = STEP_HOME;
                     render();
                     setBusy(false, "PIN duress armado. Não teste o wipe sem backup "
                             + "confirmado fora do aparelho.");
-                } else if (result == 1) {
+                } else if (outcome == 1) {
                     wipe(mReal);
                     mReal = null;
                     mStep = STEP_REAL;
                     render();
                     setBusy(false, "PIN/senha real incorreto. Autentique de novo.");
-                } else if (result == 2) {
+                } else if (outcome == 2) {
                     mStep = STEP_SET_FIRST;
                     render();
                     setBusy(false, "PIN duress inválido: mesmo tamanho do real, mínimo 6, "
                             + "diferente do real e sem sequência óbvia.");
-                } else if (result == 3) {
+                } else if (outcome == 3) {
                     mStep = STEP_HOME;
                     render();
                     setBusy(false, "Tipo de bloqueio não suportado.");
@@ -413,17 +415,18 @@ public class MainActivity extends Activity {
                 real.zeroize();
                 wipe(realCopy);
             }
+            final int outcome = result;
             mHandler.post(() -> {
                 if (isFinishing() || isDestroyed()) {
                     return;
                 }
                 mBusy = false;
-                if (result == 0) {
+                if (outcome == 0) {
                     mArmed = false;
                     mStep = STEP_HOME;
                     render();
                     setBusy(false, "PIN duress desarmado.");
-                } else if (result == 1) {
+                } else if (outcome == 1) {
                     wipe(mReal);
                     mReal = null;
                     mStep = STEP_REAL;
