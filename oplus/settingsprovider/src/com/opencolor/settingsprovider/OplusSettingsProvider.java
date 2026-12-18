@@ -77,13 +77,13 @@ public final class OplusSettingsProvider extends ContentProvider {
                 Settings.System.putInt(getContext().getContentResolver(),
                         Settings.System.SCREEN_BRIGHTNESS, 97);
             }
-            if (seedVersion < 42) {
+            if (seedVersion < 43) {
                 Settings.Secure.putInt(getContext().getContentResolver(),
-                        "opencolor_seed_version", 42);
+                        "opencolor_seed_version", 43);
             }
             String keyguardStyleData = Settings.Secure.getString(
                     getContext().getContentResolver(), "keyguard_style_personality_data");
-            if (seedVersion < 42 || keyguardStyleData == null || keyguardStyleData.isEmpty()
+            if (seedVersion < 43 || keyguardStyleData == null || keyguardStyleData.isEmpty()
                     || !keyguardStyleData.contains("com.oplus.keyguard.clock")) {
                 Settings.Secure.putString(getContext().getContentResolver(),
                         "keyguard_style_personality_data", "{\"clockStyleConfig\":\"{\\\"clockStyle\\\":7,\\\"extraMessageType\\\":1,\\\"primaryColor\\\":-1,\\\"coloringType\\\":1,\\\"primaryColorDepthHSL\\\":[0.0,0.0,1.0],\\\"timeFamilyName\\\":\\\"fonts/tunable/OPPODigit00.ttf\\\",\\\"timeFontWeight\\\":703,\\\"timeFontWeightRate\\\":67,\\\"portTimeFontHeight\\\":558,\\\"landTimeFontHeight\\\":500,\\\"darkWallpaperColor\\\":-10277086,\\\"lightWallpaperColor\\\":-17493,\\\"versionCode\\\":0,\\\"showColon\\\":false}\",\"pkg\":\"com.oplus.keyguard.clock.digital\"}");
