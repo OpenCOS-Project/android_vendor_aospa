@@ -25,7 +25,7 @@ android_app_import {
     certificate: "platform",
     privileged: true,
     system_ext_specific: true,
-    overrides: ["PackageInstaller"],
+    overrides: ["PackageInstaller", "GooglePackageInstaller"],
     required: ["privapp-permissions-oplus-packageinstaller"],
     optional_uses_libs: [
         "androidx.window.extensions",
