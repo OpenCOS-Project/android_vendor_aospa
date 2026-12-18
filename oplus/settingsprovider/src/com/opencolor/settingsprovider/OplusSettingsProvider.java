@@ -38,6 +38,9 @@ public final class OplusSettingsProvider extends ContentProvider {
             }
             forceSecure("circle_to_search_enable_navi", 1);
             forceSecure("gesture_mistouch_prevention_enable", 0);
+            forceSecure("hide_navigationbar_enable", 3);
+            forceSecure("navigation_mode", 2);
+            forceSecure("navigation_gesture", 1);
             forceSecure("gesture_mistouch_prevention_side_enable", 0);
             forceSecure("key_prevent_mode_strengthen_service", 0);
             forceSecure("circle_to_search_corner_assist_enable", 1);
