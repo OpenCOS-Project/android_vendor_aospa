@@ -62,9 +62,16 @@ public final class OplusSettingsProvider extends ContentProvider {
             forceGlobal("blur_switch", 1);
             forceGlobal("system_material_blur_enable", 1);
             forceGlobal("coui_blur_enable", 1);
+            forceGlobal("disable_window_blurs", 0);
+            if (seedVersion < 40 && Settings.System.getInt(
+                    getContext().getContentResolver(), Settings.System.SCREEN_BRIGHTNESS,
+                    97) <= 0) {
+                Settings.System.putInt(getContext().getContentResolver(),
+                        Settings.System.SCREEN_BRIGHTNESS, 97);
+            }
             String keyguardStyleData = Settings.Secure.getString(
                     getContext().getContentResolver(), "keyguard_style_personality_data");
-            if (keyguardStyleData == null || keyguardStyleData.isEmpty()
+            if (seedVersion < 40 || keyguardStyleData == null || keyguardStyleData.isEmpty()
                     || !keyguardStyleData.contains("com.oplus.keyguard.clock")) {
                 Settings.Secure.putString(getContext().getContentResolver(),
                         "keyguard_style_personality_data", "{\"clockStyleConfig\":\"{\\\"clockStyle\\\":7,\\\"extraMessageType\\\":1,\\\"primaryColor\\\":0,\\\"coloringType\\\":1,\\\"primaryColorDepthHSL\\\":[0.0,0.0,1.0],\\\"timeFamilyName\\\":\\\"fonts/tunable/OPPODigit00.ttf\\\",\\\"timeFontWeight\\\":703,\\\"timeFontWeightRate\\\":67,\\\"portTimeFontHeight\\\":558,\\\"landTimeFontHeight\\\":500,\\\"darkWallpaperColor\\\":-10277086,\\\"lightWallpaperColor\\\":-17493,\\\"versionCode\\\":0,\\\"showColon\\\":false}\",\"pkg\":\"com.oplus.keyguard.clock.digital\"}");

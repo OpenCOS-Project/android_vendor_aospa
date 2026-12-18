@@ -22,4 +22,10 @@
             <cat name="android.intent.category.DEFAULT" />
         </filter>
     </item>
+    <item name="com.motorola.camera3/com.motorola.camera.Camera">
+        <filter>
+            <action name="android.media.action.IMAGE_CAPTURE" />
+            <cat name="android.intent.category.DEFAULT" />
+        </filter>
+    </item>
 </preferred-activities>

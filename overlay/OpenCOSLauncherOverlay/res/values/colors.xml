@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="all_app_search_bar_solid_color">#4dffffff</color>
+    <color name="drawer_search_default_bg_color">#4dffffff</color>
+</resources>

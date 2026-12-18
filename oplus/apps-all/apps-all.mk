@@ -32,7 +32,6 @@ PRODUCT_PACKAGES += \
     OpenColor.com.oplus.devicehub \
     OpenColor.com.coloros.gamesettings \
     OpenColor.com.coloros.oshare \
-    OpenColor.com.oplus.sos \
     OpenColor.com.oplus.contentportal \
     OpenColor.com.oplus.cast \
     OpenColor.com.coloros.systemclone \

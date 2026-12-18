@@ -10,9 +10,6 @@
     <string name="config_rawContactsLocalAccountName" translatable="false">local</string>
     <string name="config_rawContactsLocalAccountType" translatable="false">com.android.local</string>
     <string name="config_icon_mask" translatable="false">M49.9998059,0 C36.4421584,0.1138672 21.7713509,2.4791016 12.3814053,13.1712891 C3.642663,23.1216797 2.0716227,37.2439453 2,50 C2.0716227,62.7564453 3.642663,76.8787107 12.3814053,86.8291013 C21.7713509,97.5212893 36.4421584,99.8865233 49.9998059,100 C63.5576475,99.8865233 78.2284547,97.5212893 87.6184007,86.8291013 C96.3571427,76.8787107 97.9281833,62.7564453 98,50 C97.9281833,37.2439453 96.3571427,23.1216797 87.6184007,13.1712891 C78.2284547,2.4791016 63.5576475,0.1138672 49.9998059,0 Z</string>
-    <item name="config_screenBrightnessSettingMinimumFloat" format="float" type="dimen">0.016</item>
-    <item name="config_screenBrightnessSettingMaximumFloat" format="float" type="dimen">1.0</item>
-    <item name="config_screenBrightnessSettingDefaultFloat" format="float" type="dimen">0.75</item>
     <integer name="config_navBarInteractionMode">2</integer>
     <string name="config_defaultDialer" translatable="false">com.android.contacts</string>
     <string name="config_defaultContextualSearchPackageName" translatable="false">com.google.android.googlequicksearchbox</string>

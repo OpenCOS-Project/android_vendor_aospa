@@ -532,20 +532,6 @@ android_app_import {
     dex_preopt: {
         enabled: false,
     },
-    name: "OpenColor.com.oplus.sos",
-    apk: "apks/com.oplus.sos.apk",
-    certificate: "platform",
-    privileged: true,
-    overrides: ["EmergencyInfo"],
-    optional_uses_libs: ["org.apache.http.legacy", "androidx.window.extensions", "androidx.window.sidecar"],
-    system_ext_specific: true,
-}
-
-android_app_import {
-    enforce_uses_libs: false,
-    dex_preopt: {
-        enabled: false,
-    },
     name: "OpenColor.com.oplus.contentportal",
     apk: "apks/com.oplus.contentportal.apk",
     certificate: "platform",

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="quick_search_box_packages" translatable="false">
+        <item>com.google.android.googlequicksearchbox</item>
+    </string-array>
+</resources>
