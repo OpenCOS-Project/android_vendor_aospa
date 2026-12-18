@@ -1,7 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
     <PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android" xmlns:settings="http://schemas.android.com/apk/res-auto" android:title="@string/about_device" android:key="my_device_info_pref_screen" settings:keywords="@string/keywords_about_settings">
         <com.oplus.settings.widget.preference.AboutDeviceOtaUpdatePreference android:title="@string/device_brand_version_name" android:key="key_ota_update" android:order="@integer/key_ota_update_order" />
-            <com.oplus.settings.widget.preference.SettingsSimpleJumpPreference android:title="@string/build_status_title" android:selectable="false" android:key="build_status" android:order="151" settings:layoutCategory="no_icon" settings:showSummary="true" />
         <com.oplus.settings.widget.preference.SettingsPreferenceCategory android:key="about_device_name_storage_category" android:order="@integer/about_device_name_storage_category_order" settings:textAllCaps="false">
             <com.oplus.settings.widget.preference.DeviceNameSquarePreference android:title="@string/device_info_phone_name" android:key="device_name" android:order="@integer/device_name_order" settings:showStatusText="false" settings:showSummary="true" />
             <com.oplus.settings.widget.preference.DeviceInfoSquarePreference android:title="@string/storage_settings_new" android:key="device_storage" android:order="@integer/device_storage_order">
