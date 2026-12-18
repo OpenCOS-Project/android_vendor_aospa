@@ -37,6 +37,9 @@ public final class OplusSettingsProvider extends ContentProvider {
                 enableGestureNavigationOverlay();
             }
             forceSecure("circle_to_search_enable_navi", 1);
+            forceSecure("gesture_mistouch_prevention_enable", 0);
+            forceSecure("gesture_mistouch_prevention_side_enable", 0);
+            forceSecure("key_prevent_mode_strengthen_service", 0);
             forceSecure("circle_to_search_corner_assist_enable", 1);
             forceSecure("circle_to_search_corner_assist_enable_navi", 1);
             forceSecure("live_alert_notification_settings", 1);
@@ -63,11 +66,15 @@ public final class OplusSettingsProvider extends ContentProvider {
             forceGlobal("system_material_blur_enable", 1);
             forceGlobal("coui_blur_enable", 1);
             forceGlobal("disable_window_blurs", 0);
-            if (seedVersion < 40 && Settings.System.getInt(
-                    getContext().getContentResolver(), Settings.System.SCREEN_BRIGHTNESS,
-                    97) <= 0) {
+            int screenBrightness = Settings.System.getInt(
+                    getContext().getContentResolver(), Settings.System.SCREEN_BRIGHTNESS, 97);
+            if (screenBrightness <= 0 || screenBrightness > 255) {
                 Settings.System.putInt(getContext().getContentResolver(),
                         Settings.System.SCREEN_BRIGHTNESS, 97);
+            }
+            if (seedVersion < 41) {
+                Settings.Secure.putInt(getContext().getContentResolver(),
+                        "opencolor_seed_version", 41);
             }
             String keyguardStyleData = Settings.Secure.getString(
                     getContext().getContentResolver(), "keyguard_style_personality_data");
