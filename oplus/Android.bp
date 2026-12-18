@@ -222,6 +222,682 @@ cc_prebuilt_library_shared {
     compile_multilib: "64",
 }
 
+cc_prebuilt_library_shared {
+    name: "libAPSClient-alog-jni",
+    system_ext_specific: true,
+    check_elf_files: false,
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: ["lib/arm64/libAPSClient-alog-jni.so"],
+        },
+    },
+    compile_multilib: "64",
+}
+
+cc_prebuilt_library_shared {
+    name: "libAPSClient-cmd-jni",
+    system_ext_specific: true,
+    check_elf_files: false,
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: ["lib/arm64/libAPSClient-cmd-jni.so"],
+        },
+    },
+    compile_multilib: "64",
+}
+
+cc_prebuilt_library_shared {
+    name: "libAPSClient-jni",
+    system_ext_specific: true,
+    check_elf_files: false,
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: ["lib/arm64/libAPSClient-jni.so"],
+        },
+    },
+    compile_multilib: "64",
+}
+
+cc_prebuilt_library_shared {
+    name: "libAncFilter_jni",
+    system_ext_specific: true,
+    check_elf_files: false,
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: ["lib/arm64/libAncFilter_jni.so"],
+        },
+    },
+    compile_multilib: "64",
+}
+
+cc_prebuilt_library_shared {
+    name: "libAncHumBokeh-jni",
+    system_ext_specific: true,
+    check_elf_files: false,
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: ["lib/arm64/libAncHumBokeh-jni.so"],
+        },
+    },
+    compile_multilib: "64",
+}
+
+cc_prebuilt_library_shared {
+    name: "libAncHumanDoubleExposure-jni",
+    system_ext_specific: true,
+    check_elf_files: false,
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: ["lib/arm64/libAncHumanDoubleExposure-jni.so"],
+        },
+    },
+    compile_multilib: "64",
+}
+
+cc_prebuilt_library_shared {
+    name: "libAncHumanRetain-jni_v2",
+    system_ext_specific: true,
+    check_elf_files: false,
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: ["lib/arm64/libAncHumanRetain-jni_v2.so"],
+        },
+    },
+    compile_multilib: "64",
+}
+
+cc_prebuilt_library_shared {
+    name: "libAncHumanSegFigureFusion-jni",
+    system_ext_specific: true,
+    check_elf_files: false,
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: ["lib/arm64/libAncHumanSegFigureFusion-jni.so"],
+        },
+    },
+    compile_multilib: "64",
+}
+
+cc_prebuilt_library_shared {
+    name: "libAncHumanVideo-jni",
+    system_ext_specific: true,
+    check_elf_files: false,
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: ["lib/arm64/libAncHumanVideo-jni.so"],
+        },
+    },
+    compile_multilib: "64",
+}
+
+cc_prebuilt_library_shared {
+    name: "libApsAICompositionJni",
+    system_ext_specific: true,
+    check_elf_files: false,
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: ["lib/arm64/libApsAICompositionJni.so"],
+        },
+    },
+    compile_multilib: "64",
+}
+
+cc_prebuilt_library_shared {
+    name: "libApsAITranslateJni",
+    system_ext_specific: true,
+    check_elf_files: false,
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: ["lib/arm64/libApsAITranslateJni.so"],
+        },
+    },
+    compile_multilib: "64",
+}
+
+cc_prebuilt_library_shared {
+    name: "libApsFaceBeautyPreviewProductJni",
+    system_ext_specific: true,
+    check_elf_files: false,
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: ["lib/arm64/libApsFaceBeautyPreviewProductJni.so"],
+        },
+    },
+    compile_multilib: "64",
+}
+
+cc_prebuilt_library_shared {
+    name: "libApsSuperEISPreviewJni",
+    system_ext_specific: true,
+    check_elf_files: false,
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: ["lib/arm64/libApsSuperEISPreviewJni.so"],
+        },
+    },
+    compile_multilib: "64",
+}
+
+cc_prebuilt_library_shared {
+    name: "libAvatarEngineRender",
+    system_ext_specific: true,
+    check_elf_files: false,
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: ["lib/arm64/libAvatarEngineRender.so"],
+        },
+    },
+    compile_multilib: "64",
+}
+
+cc_prebuilt_library_shared {
+    name: "libAvatarEngineRenderNative",
+    system_ext_specific: true,
+    check_elf_files: false,
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: ["lib/arm64/libAvatarEngineRenderNative.so"],
+        },
+    },
+    compile_multilib: "64",
+}
+
+cc_prebuilt_library_shared {
+    name: "libCombineLut",
+    system_ext_specific: true,
+    check_elf_files: false,
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: ["lib/arm64/libCombineLut.so"],
+        },
+    },
+    compile_multilib: "64",
+}
+
+cc_prebuilt_library_shared {
+    name: "libCombineLutJni",
+    system_ext_specific: true,
+    check_elf_files: false,
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: ["lib/arm64/libCombineLutJni.so"],
+        },
+    },
+    compile_multilib: "64",
+}
+
+cc_prebuilt_library_shared {
+    name: "libFileExtender-jni",
+    system_ext_specific: true,
+    check_elf_files: false,
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: ["lib/arm64/libFileExtender-jni.so"],
+        },
+    },
+    compile_multilib: "64",
+}
+
+cc_prebuilt_library_shared {
+    name: "libHdrTransform-platform-jni",
+    system_ext_specific: true,
+    check_elf_files: false,
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: ["lib/arm64/libHdrTransform-platform-jni.so"],
+        },
+    },
+    compile_multilib: "64",
+}
+
+cc_prebuilt_library_shared {
+    name: "libIDHelper",
+    system_ext_specific: true,
+    check_elf_files: false,
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: ["lib/arm64/libIDHelper.so"],
+        },
+    },
+    compile_multilib: "64",
+}
+
+cc_prebuilt_library_shared {
+    name: "libMsEffectSdk",
+    system_ext_specific: true,
+    check_elf_files: false,
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: ["lib/arm64/libMsEffectSdk.so"],
+        },
+    },
+    compile_multilib: "64",
+}
+
+cc_prebuilt_library_shared {
+    name: "libOplusBlurPreviewJNI",
+    system_ext_specific: true,
+    check_elf_files: false,
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: ["lib/arm64/libOplusBlurPreviewJNI.so"],
+        },
+    },
+    compile_multilib: "64",
+}
+
+cc_prebuilt_library_shared {
+    name: "libOplusStringJNI-extension.oplus",
+    system_ext_specific: true,
+    check_elf_files: false,
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: ["lib/arm64/libOplusStringJNI-extension.oplus.so"],
+        },
+    },
+    compile_multilib: "64",
+}
+
+cc_prebuilt_library_shared {
+    name: "libOplusStringJNI",
+    system_ext_specific: true,
+    check_elf_files: false,
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: ["lib/arm64/libOplusStringJNI.so"],
+        },
+    },
+    compile_multilib: "64",
+}
+
+cc_prebuilt_library_shared {
+    name: "libPalette-Jni",
+    system_ext_specific: true,
+    check_elf_files: false,
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: ["lib/arm64/libPalette-Jni.so"],
+        },
+    },
+    compile_multilib: "64",
+}
+
+cc_prebuilt_library_shared {
+    name: "libSuperTextWrapper",
+    system_ext_specific: true,
+    check_elf_files: false,
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: ["lib/arm64/libSuperTextWrapper.so"],
+        },
+    },
+    compile_multilib: "64",
+}
+
+cc_prebuilt_library_shared {
+    name: "libXDocProcessSDK-jni",
+    system_ext_specific: true,
+    check_elf_files: false,
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: ["lib/arm64/libXDocProcessSDK-jni.so"],
+        },
+    },
+    compile_multilib: "64",
+}
+
+cc_prebuilt_library_shared {
+    name: "libXDocProcessSDK",
+    system_ext_specific: true,
+    check_elf_files: false,
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: ["lib/arm64/libXDocProcessSDK.so"],
+        },
+    },
+    compile_multilib: "64",
+}
+
+cc_prebuilt_library_shared {
+    name: "libYTCommon",
+    system_ext_specific: true,
+    check_elf_files: false,
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: ["lib/arm64/libYTCommon.so"],
+        },
+    },
+    compile_multilib: "64",
+}
+
+cc_prebuilt_library_shared {
+    name: "libapssuspend-jni.oplus",
+    system_ext_specific: true,
+    check_elf_files: false,
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: ["lib/arm64/libapssuspend-jni.oplus.so"],
+        },
+    },
+    compile_multilib: "64",
+}
+
+cc_prebuilt_library_shared {
+    name: "libarcsoft_panorama_burstcapture",
+    system_ext_specific: true,
+    check_elf_files: false,
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: ["lib/arm64/libarcsoft_panorama_burstcapture.so"],
+        },
+    },
+    compile_multilib: "64",
+}
+
+cc_prebuilt_library_shared {
+    name: "libarcsoft_wideselfie",
+    system_ext_specific: true,
+    check_elf_files: false,
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: ["lib/arm64/libarcsoft_wideselfie.so"],
+        },
+    },
+    compile_multilib: "64",
+}
+
+cc_prebuilt_library_shared {
+    name: "libdolbyeffect_5.0",
+    system_ext_specific: true,
+    check_elf_files: false,
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: ["lib/arm64/libdolbyeffect_5.0.so"],
+        },
+    },
+    compile_multilib: "64",
+}
+
+cc_prebuilt_library_shared {
+    name: "libextendfile",
+    system_ext_specific: true,
+    check_elf_files: false,
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: ["lib/arm64/libextendfile.so"],
+        },
+    },
+    compile_multilib: "64",
+}
+
+cc_prebuilt_library_shared {
+    name: "libjni_burstpmk",
+    system_ext_specific: true,
+    check_elf_files: false,
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: ["lib/arm64/libjni_burstpmk.so"],
+        },
+    },
+    compile_multilib: "64",
+}
+
+cc_prebuilt_library_shared {
+    name: "libjni_wideselfie",
+    system_ext_specific: true,
+    check_elf_files: false,
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: ["lib/arm64/libjni_wideselfie.so"],
+        },
+    },
+    compile_multilib: "64",
+}
+
+cc_prebuilt_library_shared {
+    name: "libjnisingleblur_api",
+    system_ext_specific: true,
+    check_elf_files: false,
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: ["lib/arm64/libjnisingleblur_api.so"],
+        },
+    },
+    compile_multilib: "64",
+}
+
+cc_prebuilt_library_shared {
+    name: "libjnistblur_api",
+    system_ext_specific: true,
+    check_elf_files: false,
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: ["lib/arm64/libjnistblur_api.so"],
+        },
+    },
+    compile_multilib: "64",
+}
+
+cc_prebuilt_library_shared {
+    name: "liblivephoto.frc.jni",
+    system_ext_specific: true,
+    check_elf_files: false,
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: ["lib/arm64/liblivephoto.frc.jni.so"],
+        },
+    },
+    compile_multilib: "64",
+}
+
+cc_prebuilt_library_shared {
+    name: "libmpbase_oplus",
+    stem: "libmpbase",
+    system_ext_specific: true,
+    check_elf_files: false,
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: ["lib/arm64/libmpbase.so"],
+        },
+    },
+    compile_multilib: "64",
+}
+
+cc_prebuilt_library_shared {
+    name: "liboplusdolbyeffect_5.0",
+    system_ext_specific: true,
+    check_elf_files: false,
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: ["lib/arm64/liboplusdolbyeffect_5.0.so"],
+        },
+    },
+    compile_multilib: "64",
+}
+
+cc_prebuilt_library_shared {
+    name: "libsingle_camera_bokeh2_native",
+    system_ext_specific: true,
+    check_elf_files: false,
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: ["lib/arm64/libsingle_camera_bokeh2_native.so"],
+        },
+    },
+    compile_multilib: "64",
+}
+
+cc_prebuilt_library_shared {
+    name: "libsingle_camera_bokeh_native",
+    system_ext_specific: true,
+    check_elf_files: false,
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: ["lib/arm64/libsingle_camera_bokeh_native.so"],
+        },
+    },
+    compile_multilib: "64",
+}
+
+cc_prebuilt_library_shared {
+    name: "libst_mobile",
+    system_ext_specific: true,
+    check_elf_files: false,
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: ["lib/arm64/libst_mobile.so"],
+        },
+    },
+    compile_multilib: "64",
+}
+
+cc_prebuilt_library_shared {
+    name: "libst_sticker_jni",
+    system_ext_specific: true,
+    check_elf_files: false,
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: ["lib/arm64/libst_sticker_jni.so"],
+        },
+    },
+    compile_multilib: "64",
+}
+
 dex_import {
     name: "subsystem-framework",
     jars: ["subsystem-framework.jar"],
