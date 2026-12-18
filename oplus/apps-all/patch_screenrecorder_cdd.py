@@ -43,3 +43,15 @@ for old in olds:
         break
 else:
     raise ValueError("privacy")
+
+path = root / "com/oplus/screenrecorder/common/h.smali"
+source = path.read_text()
+for name, regs in [("a", 3), ("b", 2), ("c", 2), ("d", 3)]:
+    old = f".method public final {name}(Ljava/lang/String;)V\n    .registers {regs}\n"
+    new = f".method public final {name}(Ljava/lang/String;)V\n    .registers {max(regs, 3)}\n"
+    new += "    const-string v0, \"OpenColorRecorder\"\n"
+    new += "    invoke-static {v0, p1}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I\n"
+    if source.count(old) != 1:
+        raise ValueError("log" + name)
+    source = source.replace(old, new)
+path.write_text(source)
