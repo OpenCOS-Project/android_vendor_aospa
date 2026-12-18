@@ -57,7 +57,9 @@ public final class OplusSettingsProvider extends ContentProvider {
             forceSecure("mini_capsule_weather_switch", 1);
             forceSecure("mini_capsule_timer_switch", 1);
             forceSecure("mini_capsule_music_switch", 1);
-            seedSecureIfNull("oplus_aod_show", 1);
+            forceSecure("oplus_aod_show", 1);
+            forceSecure("doze_always_on", 1);
+            forceSecure("double_tap_to_wake", 1);
             forceSecure("fluid_seeding_notification_default", 1);
             forceSecure("fluid_seeding_enable_wizard", 1);
             forceSecure("mini_capsule_screen_record_switch", 1);
@@ -75,16 +77,16 @@ public final class OplusSettingsProvider extends ContentProvider {
                 Settings.System.putInt(getContext().getContentResolver(),
                         Settings.System.SCREEN_BRIGHTNESS, 97);
             }
-            if (seedVersion < 41) {
+            if (seedVersion < 42) {
                 Settings.Secure.putInt(getContext().getContentResolver(),
-                        "opencolor_seed_version", 41);
+                        "opencolor_seed_version", 42);
             }
             String keyguardStyleData = Settings.Secure.getString(
                     getContext().getContentResolver(), "keyguard_style_personality_data");
-            if (seedVersion < 40 || keyguardStyleData == null || keyguardStyleData.isEmpty()
+            if (seedVersion < 42 || keyguardStyleData == null || keyguardStyleData.isEmpty()
                     || !keyguardStyleData.contains("com.oplus.keyguard.clock")) {
                 Settings.Secure.putString(getContext().getContentResolver(),
-                        "keyguard_style_personality_data", "{\"clockStyleConfig\":\"{\\\"clockStyle\\\":7,\\\"extraMessageType\\\":1,\\\"primaryColor\\\":0,\\\"coloringType\\\":1,\\\"primaryColorDepthHSL\\\":[0.0,0.0,1.0],\\\"timeFamilyName\\\":\\\"fonts/tunable/OPPODigit00.ttf\\\",\\\"timeFontWeight\\\":703,\\\"timeFontWeightRate\\\":67,\\\"portTimeFontHeight\\\":558,\\\"landTimeFontHeight\\\":500,\\\"darkWallpaperColor\\\":-10277086,\\\"lightWallpaperColor\\\":-17493,\\\"versionCode\\\":0,\\\"showColon\\\":false}\",\"pkg\":\"com.oplus.keyguard.clock.digital\"}");
+                        "keyguard_style_personality_data", "{\"clockStyleConfig\":\"{\\\"clockStyle\\\":7,\\\"extraMessageType\\\":1,\\\"primaryColor\\\":-1,\\\"coloringType\\\":1,\\\"primaryColorDepthHSL\\\":[0.0,0.0,1.0],\\\"timeFamilyName\\\":\\\"fonts/tunable/OPPODigit00.ttf\\\",\\\"timeFontWeight\\\":703,\\\"timeFontWeightRate\\\":67,\\\"portTimeFontHeight\\\":558,\\\"landTimeFontHeight\\\":500,\\\"darkWallpaperColor\\\":-10277086,\\\"lightWallpaperColor\\\":-17493,\\\"versionCode\\\":0,\\\"showColon\\\":false}\",\"pkg\":\"com.oplus.keyguard.clock.digital\"}");
                 Settings.Secure.putInt(getContext().getContentResolver(),
                         "keyguard_style_personality_data_state", 1);
             }
