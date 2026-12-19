@@ -136,6 +136,7 @@ public final class AppFeatureProvider extends ContentProvider {
         FEATURES.put("oplus.software.unlock.animation_exit_fast", "boolean:true");
         FEATURES.put("os.carlink.caralert", "boolean:true");
         FEATURES.put("os.carlink.carcontrol", "boolean:true");
+        FEATURES.put("os.charge.settings.wirelesscharge.support", "boolean:true");
         FEATURES.put("os.carlink.carkey", "boolean:true");
         FEATURES.put("os.carlink.ccc.key_sharing", "boolean:true");
         FEATURES.put("os.carlink.ccc.rke", "boolean:true");
