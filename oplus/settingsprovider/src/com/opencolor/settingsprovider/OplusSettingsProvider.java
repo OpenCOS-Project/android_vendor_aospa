@@ -71,6 +71,9 @@ public final class OplusSettingsProvider extends ContentProvider {
             forceGlobal("system_material_blur_enable", 1);
             forceGlobal("coui_blur_enable", 1);
             forceGlobal("disable_window_blurs", 0);
+            forceSystem("system_material_blur_enable", 1);
+            forceSystem("coui_blur_enable", 1);
+            forceSystem("system_material_stroke_enable", 1);
             int screenBrightness = Settings.System.getInt(
                     getContext().getContentResolver(), Settings.System.SCREEN_BRIGHTNESS, 97);
             if (screenBrightness <= 0 || screenBrightness > 255) {
@@ -112,6 +115,10 @@ public final class OplusSettingsProvider extends ContentProvider {
 
     private void forceGlobal(String key, int value) {
         Settings.Global.putInt(getContext().getContentResolver(), key, value);
+    }
+
+    private void forceSystem(String key, int value) {
+        Settings.System.putInt(getContext().getContentResolver(), key, value);
     }
 
     private void enableComponent(String pkg, String cls) {

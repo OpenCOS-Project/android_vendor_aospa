@@ -267,6 +267,7 @@ PRODUCT_PRODUCT_PROPERTIES += \
     ro.build.version.oplus.sub_api=26 \
     ro.oplus.product.series=flagship_series \
     persist.sys.oplus.anim_level=1 \
+    ro.oplus.volume.gaussianlevel=1 \
     persist.sys.oplus.region=BR \
     persist.sys.oplus.systemui.dynamic_blur=1 \
     ro.surface_flinger.supports_background_blur=1 \
