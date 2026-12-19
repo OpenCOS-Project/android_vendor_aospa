@@ -77,6 +77,10 @@ genrule {
 }
 
 android_app_import {
+    enforce_uses_libs: false,
+    dex_preopt: {
+        enabled: true,
+    },
     name: "OplusLauncher",
     apk: "OplusLauncher.apk",
     overrides: ["Launcher3QuickStep"],

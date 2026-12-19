@@ -17,6 +17,7 @@ genrule {
 }
 
 android_app_import {
+    enforce_uses_libs: false,
     name: "OplusSystemUI",
     apk: ":oplus-systemui-with-path-jni",
     certificate: "platform",
@@ -36,7 +37,7 @@ android_app_import {
         "androidx.window.sidecar",
     ],
     dex_preopt: {
-        enabled: false,
+        enabled: true,
     },
 }
 
