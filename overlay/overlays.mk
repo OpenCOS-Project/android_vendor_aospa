@@ -37,6 +37,9 @@ PRODUCT_PACKAGES += \
     OpenCOSWidgetClockOverlay \
     OpenCOSWidgetWeatherOverlay \
     OpenCOSWidgetDialerOverlay \
+    OpenCOSBreenoOverlay \
+    OpenCOSBreenoSceneOverlay \
+    OpenCOSBreenoShortcutsOverlay \
     OpenCOSLauncherOverlay \
     ParanoidLauncherOverlay \
     PixelThemesStub

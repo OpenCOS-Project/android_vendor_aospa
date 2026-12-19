@@ -1,0 +1,4 @@
+runtime_resource_overlay {
+    name: "OpenCOSBreenoOverlay",
+    product_specific: true,
+}

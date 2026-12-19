@@ -218,6 +218,7 @@
     <feature name="oplus.video.hdr10_support"/>
     <feature name="oplus.video.hdr10plus_support"/>
     <feature name="oplus.wallpaper.animation"/>
+    <feature name="oppo.breeno.three.words.support"/>
     <feature name="oppo.common.support.curved.display"/>
     <feature name="oppo.ovs.smartmic.support"/>
 </permissions>

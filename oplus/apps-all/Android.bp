@@ -2597,3 +2597,106 @@ prebuilt_etc {
     filename_from_src: true,
     system_ext_specific: true,
 }
+
+android_app_import {
+    enforce_uses_libs: false,
+    dex_preopt: {
+        enabled: false,
+    },
+    name: "OpenColor.com.heytap.speechassist",
+    apk: "apks/com.heytap.speechassist.apk",
+    certificate: "platform",
+    privileged: true,
+    optional_uses_libs: ["androidx.window.extensions", "androidx.window.sidecar", "org.apache.http.legacy"],
+    system_ext_specific: true,
+}
+
+android_app_import {
+    enforce_uses_libs: false,
+    dex_preopt: {
+        enabled: false,
+    },
+    name: "OpenColor.com.coloros.assistantscreen",
+    apk: "apks/com.coloros.assistantscreen.apk",
+    certificate: "platform",
+    privileged: false,
+    optional_uses_libs: ["androidx.window.extensions", "androidx.window.sidecar"],
+    system_ext_specific: true,
+}
+
+android_app_import {
+    enforce_uses_libs: false,
+    dex_preopt: {
+        enabled: false,
+    },
+    name: "OpenColor.com.oplus.aimemory",
+    apk: "apks/com.oplus.aimemory.apk",
+    certificate: "platform",
+    privileged: false,
+    optional_uses_libs: ["androidx.window.extensions", "androidx.window.sidecar", "org.apache.http.legacy"],
+    system_ext_specific: true,
+}
+
+android_app_import {
+    enforce_uses_libs: false,
+    dex_preopt: {
+        enabled: false,
+    },
+    name: "OpenColor.com.coloros.colordirectservice",
+    apk: "apks/com.coloros.colordirectservice.apk",
+    certificate: "platform",
+    privileged: false,
+    optional_uses_libs: ["androidx.window.extensions", "androidx.window.sidecar", "org.apache.http.legacy"],
+    system_ext_specific: true,
+}
+
+android_app_import {
+    enforce_uses_libs: false,
+    dex_preopt: {
+        enabled: false,
+    },
+    name: "OpenColor.com.oplus.aicall",
+    apk: "apks/com.oplus.aicall.apk",
+    certificate: "platform",
+    privileged: true,
+    optional_uses_libs: ["androidx.window.extensions", "androidx.window.sidecar"],
+    system_ext_specific: true,
+}
+
+android_app_import {
+    enforce_uses_libs: false,
+    dex_preopt: {
+        enabled: false,
+    },
+    name: "OpenColor.com.oplus.ovoicemanager.wakeup",
+    apk: "apks/com.oplus.ovoicemanager.wakeup.apk",
+    certificate: "platform",
+    privileged: true,
+    optional_uses_libs: [],
+    system_ext_specific: true,
+}
+
+android_app_import {
+    enforce_uses_libs: false,
+    dex_preopt: {
+        enabled: false,
+    },
+    name: "OpenColor.com.oplus.ovoicemanager",
+    apk: "apks/com.oplus.ovoicemanager.apk",
+    certificate: "platform",
+    privileged: false,
+    system_ext_specific: true,
+}
+
+android_app_import {
+    enforce_uses_libs: false,
+    dex_preopt: {
+        enabled: false,
+    },
+    name: "OpenColor.com.coloros.shortcuts",
+    apk: "apks/com.coloros.shortcuts.apk",
+    certificate: "platform",
+    privileged: false,
+    optional_uses_libs: ["androidx.window.extensions", "androidx.window.sidecar"],
+    system_ext_specific: true,
+}

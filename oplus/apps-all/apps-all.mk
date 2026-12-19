@@ -182,3 +182,13 @@ PRODUCT_PACKAGES += \
     com.oplus.camera.unit.sdk.adapter \
     vendor.oplus.hardware.charger-V1 \
     vendor-oplus-hardware-cryptoeng-V1.0
+
+PRODUCT_PACKAGES += \
+    OpenColor.com.heytap.speechassist \
+    OpenColor.com.coloros.assistantscreen \
+    OpenColor.com.oplus.aimemory \
+    OpenColor.com.coloros.colordirectservice \
+    OpenColor.com.oplus.aicall \
+    OpenColor.com.oplus.ovoicemanager.wakeup \
+    OpenColor.com.oplus.ovoicemanager \
+    OpenColor.com.coloros.shortcuts

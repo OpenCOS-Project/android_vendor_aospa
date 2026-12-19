@@ -25,7 +25,7 @@ public final class AppFeatureProvider extends ContentProvider {
         FEATURES.put("athena.kill.proactive_clean", "boolean:true");
         FEATURES.put("athena.kill.support_tap_renew", "boolean:true");
         FEATURES.put("com.android.launcher.DISABLE_OTA_ADD_BREENO_US_CARD", "boolean:true");
-        FEATURES.put("com.android.launcher.INDICATOR_BREENO_ENTRY_ENABLE", "boolean:false");
+        FEATURES.put("com.android.launcher.INDICATOR_BREENO_ENTRY_ENABLE", "boolean:true");
         FEATURES.put("com.android.launcher.grid_layout_x_y", "String:4|6");
         FEATURES.put("com.android.launcher.recent_lock_limit_num", "String:8|10-16|15-24|20");
         FEATURES.put("com.android.settings.cn_version", "boolean:true");
@@ -34,6 +34,7 @@ public final class AppFeatureProvider extends ContentProvider {
         FEATURES.put("com.android.systemui.prevent_mode_default_off", "boolean:true");
         FEATURES.put("com.coloros.sceneservice.public_transport_amap_enable", "int:1");
         FEATURES.put("com.coloros.sceneservice.public_transport_baidu_enable", "int:1");
+        FEATURES.put("com.oplus.aimemory.mind_map_enable", "boolean:true");
         FEATURES.put("com.oplus.appcompat.texture_effect.Enable", "boolean:true");
         FEATURES.put("com.oplus.battery.autostart_limit_num", "String:8|10-16|15-24|20");
         FEATURES.put("com.oplus.battery.power_save_mode_tile", "boolean:true");
