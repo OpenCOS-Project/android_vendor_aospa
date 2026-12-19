@@ -45,20 +45,16 @@ def drop_prevent_mode_disable_flags(data):
     return patch_dex(data, None, 0x21518C, "1502 6001", "1302 0000")
 
 
-def reassert_separate_qs_expand_state(data):
-    return patch_dex(data, "cf10afac0a1474d97b02c7c106ab142587991c29e702115957be8eaa2c619b8e",
-                     0x4CA740, "3805 a700", "3805 9600")
+def trust_heads_up_overlay(data):
+    data = patch_dex(data, "cf10afac0a1474d97b02c7c106ab142587991c29e702115957be8eaa2c619b8e",
+                     0x36C57C, "12f0 12f2 1303 e107", "12fd 12fe 130f e107")
+    data = patch_dex(data, None, 0x36C58E, "010d 012e 013f", "1400 0002 0020")
+    return patch_dex(data, None, 0x36C5D2, "d6aa 0002", "960a 0a00")
 
 
 def classes_patches(data):
-    return patch_dex(reassert_separate_qs_expand_state(data), None,
+    return patch_dex(trust_heads_up_overlay(data), None,
                      0x51156A, "1210", "1200")
-
-
-def restore_shade_alpha_on_qs_open(data):
-    data = patch_dex(data, None, 0x2777D8, "3221 3700", "0000 0000")
-    data = patch_dex(data, None, 0x1E3674, "3331 0300", "2803 0000")
-    return patch_dex(data, None, 0x1E369A, "3801 0600", "2806 0000")
 
 
 def collapse_notify_on_separate_qs_end_motion(data):
@@ -67,8 +63,8 @@ def collapse_notify_on_separate_qs_end_motion(data):
 
 def classes2_patches(data):
     return collapse_notify_on_separate_qs_end_motion(
-        restore_shade_alpha_on_qs_open(drop_prevent_mode_disable_flags(
-            default_unset_prevent_mode_switch_to_off(data))))
+        drop_prevent_mode_disable_flags(
+            default_unset_prevent_mode_switch_to_off(data)))
 
 
 def skip_falsing_indication_message_startable(data):
