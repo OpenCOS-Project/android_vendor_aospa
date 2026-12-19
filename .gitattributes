@@ -5,3 +5,4 @@ oplus/assets/** filter=lfs diff=lfs merge=lfs -text
 oplus/systemui/overlay/*.apk filter=lfs diff=lfs merge=lfs -text
 oplus/systemui/SystemUI.apk filter=lfs diff=lfs merge=lfs -text
 oplus/setupwizard/OplusBootReg.apk filter=lfs diff=lfs merge=lfs -text
+oplus/keyboard/Gboard.apk filter=lfs diff=lfs merge=lfs -text

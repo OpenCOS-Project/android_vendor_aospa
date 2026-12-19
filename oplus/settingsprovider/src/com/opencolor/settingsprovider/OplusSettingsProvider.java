@@ -1,9 +1,12 @@
 package com.opencolor.settingsprovider;
 
+import android.app.PendingIntent;
 import android.content.ComponentName;
+import android.content.Intent;
 import android.content.ContentProvider;
 import android.content.ContentValues;
 import android.content.om.IOverlayManager;
+import android.content.pm.PackageInstaller;
 import android.content.pm.PackageManager;
 import android.database.Cursor;
 import android.net.Uri;
@@ -13,6 +16,8 @@ import android.os.UserHandle;
 import android.provider.Settings;
 
 import java.io.File;
+import java.io.FileInputStream;
+import java.io.OutputStream;
 import java.io.FileNotFoundException;
 
 public final class OplusSettingsProvider extends ContentProvider {
@@ -122,6 +127,51 @@ public final class OplusSettingsProvider extends ContentProvider {
                 Settings.Secure.putInt(getContext().getContentResolver(),
                         "opencolor_seed_version", 46);
             }
+            if (seedVersion < 49) {
+                String gboardIme =
+                        "com.google.android.inputmethod.latin/com.android.inputmethod.latin.LatinIME";
+                String latinIme =
+                        "com.android.inputmethod.latin/com.android.inputmethod.latin.LatinIME";
+                String enabledNow = Settings.Secure.getString(
+                        getContext().getContentResolver(),
+                        Settings.Secure.ENABLED_INPUT_METHODS);
+                StringBuilder cleaned = new StringBuilder();
+                if (enabledNow != null && !enabledNow.isEmpty()) {
+                    for (String entry : enabledNow.split(":")) {
+                        if (entry.isEmpty() || entry.startsWith("com.oplus.keyboard/")) {
+                            continue;
+                        }
+                        if (cleaned.length() > 0) {
+                            cleaned.append(':');
+                        }
+                        cleaned.append(entry);
+                    }
+                }
+                if (!cleaned.toString().contains(gboardIme)) {
+                    if (cleaned.length() > 0) {
+                        cleaned.append(':');
+                    }
+                    cleaned.append(gboardIme);
+                }
+                if (!cleaned.toString().contains(latinIme)) {
+                    cleaned.append(':').append(latinIme);
+                }
+                Settings.Secure.putString(getContext().getContentResolver(),
+                        Settings.Secure.ENABLED_INPUT_METHODS, cleaned.toString());
+                String currentDefault = Settings.Secure.getString(
+                        getContext().getContentResolver(),
+                        Settings.Secure.DEFAULT_INPUT_METHOD);
+                if (currentDefault == null
+                        || currentDefault.startsWith("com.oplus.keyboard/")) {
+                    Settings.Secure.putString(getContext().getContentResolver(),
+                            Settings.Secure.DEFAULT_INPUT_METHOD, gboardIme);
+                    Settings.Secure.putInt(getContext().getContentResolver(),
+                            Settings.Secure.SELECTED_INPUT_METHOD_SUBTYPE, -1);
+                }
+                Settings.Secure.putInt(getContext().getContentResolver(),
+                        "opencolor_seed_version", 49);
+            }
+            installGboardIfNeeded();
             String keyguardStyleData = Settings.Secure.getString(
                     getContext().getContentResolver(), "keyguard_style_personality_data");
             if (seedVersion < 43 || keyguardStyleData == null || keyguardStyleData.isEmpty()
@@ -252,5 +302,52 @@ public final class OplusSettingsProvider extends ContentProvider {
     @Override
     public String getType(Uri uri) {
         return null;
+    }
+
+    private void installGboardIfNeeded() {
+        new Thread(() -> {
+            try {
+                PackageManager pm = getContext().getPackageManager();
+                try {
+                    pm.getPackageInfo("com.google.android.inputmethod.latin", 0);
+                    Settings.Secure.putInt(getContext().getContentResolver(),
+                            "opencolor_gboard_installed", 1);
+                    return;
+                } catch (PackageManager.NameNotFoundException ignored) {
+                }
+                if (Settings.Secure.getInt(getContext().getContentResolver(),
+                        "opencolor_gboard_installed", 0) == 1) {
+                    return;
+                }
+                File apk = new File("/product/etc/opencolor/Gboard.apk");
+                if (!apk.exists()) {
+                    return;
+                }
+                PackageInstaller installer = pm.getPackageInstaller();
+                PackageInstaller.SessionParams params = new PackageInstaller.SessionParams(
+                        PackageInstaller.SessionParams.MODE_FULL_INSTALL);
+                params.setAppPackageName("com.google.android.inputmethod.latin");
+                int sessionId = installer.createSession(params);
+                try (PackageInstaller.Session session = installer.openSession(sessionId);
+                        FileInputStream in = new FileInputStream(apk);
+                        OutputStream out = session.openWrite("Gboard.apk", 0, apk.length())) {
+                    byte[] buffer = new byte[65536];
+                    int read;
+                    while ((read = in.read(buffer)) > 0) {
+                        out.write(buffer, 0, read);
+                    }
+                    session.fsync(out);
+                    Intent intent = new Intent("com.opencolor.GBOARD_INSTALL_RESULT");
+                    intent.setPackage(getContext().getPackageName());
+                    PendingIntent pending = PendingIntent.getBroadcast(getContext(), sessionId,
+                            intent, PendingIntent.FLAG_UPDATE_CURRENT
+                                    | PendingIntent.FLAG_MUTABLE);
+                    session.commit(pending.getIntentSender());
+                    Settings.Secure.putInt(getContext().getContentResolver(),
+                            "opencolor_gboard_installed", 1);
+                }
+            } catch (Exception ignored) {
+            }
+        }).start();
     }
 }

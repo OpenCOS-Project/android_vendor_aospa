@@ -2572,19 +2572,6 @@ android_app_import {
     dex_preopt: {
         enabled: false,
     },
-    name: "OpenColor.com.oplus.keyboard",
-    apk: "apks/com.oplus.keyboard.apk",
-    certificate: "platform",
-    privileged: false,
-    optional_uses_libs: ["androidx.window.extensions", "androidx.window.sidecar", "org.apache.http.legacy"],
-    system_ext_specific: true,
-}
-
-android_app_import {
-    enforce_uses_libs: false,
-    dex_preopt: {
-        enabled: false,
-    },
     name: "OpenColor.com.fido.asm",
     apk: "apks/com.fido.asm.apk",
     certificate: "platform",

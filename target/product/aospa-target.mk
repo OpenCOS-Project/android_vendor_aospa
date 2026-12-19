@@ -349,6 +349,10 @@ endif
 
 PRODUCT_PACKAGES += OpenColorDuress
 
+PRODUCT_PACKAGES += \
+    OpenColorGboardData \
+    opencolor-gboard-apk
+
 ifeq ($(TARGET_OPLUS_SETTINGS),true)
 PRODUCT_PACKAGES += OplusSettings
 endif

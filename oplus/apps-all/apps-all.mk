@@ -184,7 +184,6 @@ PRODUCT_PACKAGES += \
     vendor-oplus-hardware-cryptoeng-V1.0
 
 PRODUCT_PACKAGES += \
-    OpenColor.com.oplus.keyboard \
     OpenColor.com.fido.asm \
     OpenColor.com.fido.uafclient \
     OpenColor.com.google.ar.core \
