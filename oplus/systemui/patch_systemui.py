@@ -65,10 +65,14 @@ def collapse_notify_on_separate_qs_end_motion(data):
     return patch_dex(data, None, 0x1E3E74, "390e 1100", "0000 0000")
 
 
+def keep_fraction_listeners_on_reset(data):
+    return patch_dex(data, None, 0x53641E, "7210 f1f8 0400", "0000 0000 0000")
+
+
 def classes2_patches(data):
-    return collapse_notify_on_separate_qs_end_motion(
+    return keep_fraction_listeners_on_reset(collapse_notify_on_separate_qs_end_motion(
         restore_shade_alpha_on_qs_open(drop_prevent_mode_disable_flags(
-            default_unset_prevent_mode_switch_to_off(data))))
+            default_unset_prevent_mode_switch_to_off(data)))))
 
 
 def skip_falsing_indication_message_startable(data):
