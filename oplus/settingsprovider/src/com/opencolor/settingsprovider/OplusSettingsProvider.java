@@ -87,7 +87,7 @@ public final class OplusSettingsProvider extends ContentProvider {
                 Settings.Secure.putInt(getContext().getContentResolver(),
                         "opencolor_seed_version", 43);
             }
-            if (seedVersion < 45) {
+            if (seedVersion < 46) {
                 String oplusIme = "com.oplus.keyboard/com.oplus.keyboard.service.ImeService";
                 String enabled = Settings.Secure.getString(
                         getContext().getContentResolver(),
@@ -107,7 +107,7 @@ public final class OplusSettingsProvider extends ContentProvider {
                 if (merged.length() > 0) {
                     merged.append(':');
                 }
-                merged.append(oplusIme).append(";2");
+                merged.append(oplusIme);
                 String fallbackIme =
                         "com.google.android.inputmethod.latin/com.android.inputmethod.latin.LatinIME";
                 if (!merged.toString().contains(fallbackIme)) {
@@ -118,9 +118,9 @@ public final class OplusSettingsProvider extends ContentProvider {
                 Settings.Secure.putString(getContext().getContentResolver(),
                         Settings.Secure.DEFAULT_INPUT_METHOD, oplusIme);
                 Settings.Secure.putInt(getContext().getContentResolver(),
-                        Settings.Secure.SELECTED_INPUT_METHOD_SUBTYPE, 2);
+                        Settings.Secure.SELECTED_INPUT_METHOD_SUBTYPE, -1);
                 Settings.Secure.putInt(getContext().getContentResolver(),
-                        "opencolor_seed_version", 45);
+                        "opencolor_seed_version", 46);
             }
             String keyguardStyleData = Settings.Secure.getString(
                     getContext().getContentResolver(), "keyguard_style_personality_data");
