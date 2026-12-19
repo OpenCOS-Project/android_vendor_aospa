@@ -184,6 +184,19 @@ PRODUCT_PACKAGES += \
     vendor-oplus-hardware-cryptoeng-V1.0
 
 PRODUCT_PACKAGES += \
+    OpenColor.com.oplus.keyboard \
+    OpenColor.com.fido.asm \
+    OpenColor.com.fido.uafclient \
+    OpenColor.com.google.ar.core \
+    OpenColor.com.microsoft.appmanager \
+    OpenColor.com.microsoft.deviceintegrationservice \
+    OpenColor.com.oplus.eid \
+    OpenColor.com.oplus.virtualcomm \
+    OpenColor.com.oplus.virtualcomm2 \
+    OpenColor.com.oplus.voice.crs \
+    OpenColor.com.google.android.accessibility.switchaccess
+
+PRODUCT_PACKAGES += \
     OpenColor.com.heytap.speechassist \
     OpenColor.com.coloros.assistantscreen \
     OpenColor.com.oplus.aimemory \

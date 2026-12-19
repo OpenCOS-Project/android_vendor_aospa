@@ -2567,6 +2567,143 @@ android_app_import {
     system_ext_specific: true,
 }
 
+android_app_import {
+    enforce_uses_libs: false,
+    dex_preopt: {
+        enabled: false,
+    },
+    name: "OpenColor.com.oplus.keyboard",
+    apk: "apks/com.oplus.keyboard.apk",
+    certificate: "platform",
+    privileged: false,
+    optional_uses_libs: ["androidx.window.extensions", "androidx.window.sidecar", "org.apache.http.legacy"],
+    system_ext_specific: true,
+}
+
+android_app_import {
+    enforce_uses_libs: false,
+    dex_preopt: {
+        enabled: false,
+    },
+    name: "OpenColor.com.fido.asm",
+    apk: "apks/com.fido.asm.apk",
+    certificate: "platform",
+    privileged: false,
+    optional_uses_libs: ["vendor-oplus-hardware.fido.fidoca-V1.0"],
+    system_ext_specific: true,
+}
+
+android_app_import {
+    enforce_uses_libs: false,
+    dex_preopt: {
+        enabled: false,
+    },
+    name: "OpenColor.com.fido.uafclient",
+    apk: "apks/com.fido.uafclient.apk",
+    certificate: "platform",
+    privileged: false,
+    system_ext_specific: true,
+}
+
+android_app_import {
+    enforce_uses_libs: false,
+    dex_preopt: {
+        enabled: false,
+    },
+    name: "OpenColor.com.google.ar.core",
+    apk: "apks/com.google.ar.core.apk",
+    certificate: "platform",
+    privileged: false,
+    system_ext_specific: true,
+}
+
+android_app_import {
+    enforce_uses_libs: false,
+    dex_preopt: {
+        enabled: false,
+    },
+    name: "OpenColor.com.microsoft.appmanager",
+    apk: "apks/com.microsoft.appmanager.apk",
+    certificate: "platform",
+    privileged: true,
+    optional_uses_libs: ["com.microsoft.device-private", "androidx.camera.extensions.impl", "androidx.window.extensions", "androidx.window.sidecar"],
+    system_ext_specific: true,
+}
+
+android_app_import {
+    enforce_uses_libs: false,
+    dex_preopt: {
+        enabled: false,
+    },
+    name: "OpenColor.com.microsoft.deviceintegrationservice",
+    apk: "apks/com.microsoft.deviceintegrationservice.apk",
+    certificate: "platform",
+    privileged: true,
+    optional_uses_libs: ["com.microsoft.device-private"],
+    system_ext_specific: true,
+}
+
+android_app_import {
+    enforce_uses_libs: false,
+    dex_preopt: {
+        enabled: false,
+    },
+    name: "OpenColor.com.oplus.eid",
+    apk: "apks/com.oplus.eid.apk",
+    certificate: "platform",
+    privileged: false,
+    system_ext_specific: true,
+}
+
+android_app_import {
+    enforce_uses_libs: false,
+    dex_preopt: {
+        enabled: false,
+    },
+    name: "OpenColor.com.oplus.virtualcomm",
+    apk: "apks/com.oplus.virtualcomm.apk",
+    certificate: "platform",
+    privileged: true,
+    system_ext_specific: true,
+}
+
+android_app_import {
+    enforce_uses_libs: false,
+    dex_preopt: {
+        enabled: false,
+    },
+    name: "OpenColor.com.oplus.virtualcomm2",
+    apk: "apks/com.oplus.virtualcomm2.apk",
+    certificate: "platform",
+    privileged: true,
+    system_ext_specific: true,
+}
+
+android_app_import {
+    enforce_uses_libs: false,
+    dex_preopt: {
+        enabled: false,
+    },
+    name: "OpenColor.com.oplus.voice.crs",
+    apk: "apks/com.oplus.voice.crs.apk",
+    certificate: "platform",
+    privileged: false,
+    system_ext_specific: true,
+}
+
+android_app_import {
+    enforce_uses_libs: false,
+    dex_preopt: {
+        enabled: false,
+    },
+    name: "OpenColor.com.google.android.accessibility.switchaccess",
+    apk: "apks/com.google.android.accessibility.switchaccess.apk",
+    certificate: "platform",
+    privileged: false,
+    optional_uses_libs: ["androidx.window.extensions", "androidx.window.sidecar"],
+    system_ext_specific: true,
+}
+
 prebuilt_etc {
     name: "OpenColor.privapp_permissions",
     src: "privapp-permissions-opencolor.xml",
