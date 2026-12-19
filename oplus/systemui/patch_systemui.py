@@ -72,11 +72,32 @@ def skip_falsing_indication_message_startable(data):
                      0x321F3C, "6300 fb00", "2900 0800")
 
 
+def redraw_image_wallpaper_with_surface(data):
+    data = patch_dex(data, None, 0x468CD0, "6300 ad77 3800 0900", "5b01 a877 2900 0900")
+    return patch_dex(data, None, 0x202D04, "5521 a477 3801 0e00 5421 a577",
+                     "5421 a877 3801 0a00 2900 0c00")
+
+
+def mark_wallpaper_drawn_after_post(data):
+    data = patch_dex(data, None, 0x1EAE04, "1a02 54a6 1a03 55a6", "1309 0000 5cb9 a477")
+    data = patch_dex(data, None, 0x1EAE9C, "6305 ad77", "1309 0000")
+    data = patch_dex(data, None, 0x1EAEAA, "5cb9 a477", "0000 0000")
+    data = patch_dex(data, None, 0x1EAEB6, "6302 ad77", "1a03 55a6")
+    data = patch_dex(data, None, 0x1EAF1E, "630c ad77", "1a02 54a6")
+    data = patch_dex(data, None, 0x1EAF5E, "6302 ad77", "1309 0000")
+    return patch_dex(data, None, 0x1EAF86, "55bc a477 380c 0900", "5cb9 a477 3809 0900")
+
+
+def classes3_patches(data):
+    return mark_wallpaper_drawn_after_post(
+        redraw_image_wallpaper_with_surface(skip_falsing_indication_message_startable(data)))
+
+
 def main(source, destination):
     patches = {
         "classes.dex": classes_patches,
         "classes2.dex": classes2_patches,
-        "classes3.dex": skip_falsing_indication_message_startable,
+        "classes3.dex": classes3_patches,
     }
     with zipfile.ZipFile(source) as donor, zipfile.ZipFile(destination, "w") as output:
         for entry in donor.infolist():
