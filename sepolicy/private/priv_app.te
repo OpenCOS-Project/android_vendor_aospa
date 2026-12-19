@@ -11,3 +11,4 @@ allow priv_app oplus_devicecase_service:service_manager find;
 allow priv_app oplusscreenmode_service:service_manager find;
 allow priv_app oplus_accesscontrol_service:service_manager find;
 allow priv_app athenaservice_service:service_manager find;
+allow { priv_app priv_app_36 } { oplus_telephony_ext_service oplus_virtualcomm_service }:service_manager find;

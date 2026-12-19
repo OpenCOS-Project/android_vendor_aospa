@@ -144,7 +144,6 @@ PRODUCT_PACKAGES += \
     OpenColor.com.oplus.pantanal.ums \
     OpenColor.com.oplus.aiunit \
     OpenColor.com.coloros.ocrscanner \
-    OpenColor.com.coloros.translate \
     OpenColor.com.oplus.dmp \
     OpenColor.com.coloros.familyguard \
     OpenColor.com.heytap.themestore \

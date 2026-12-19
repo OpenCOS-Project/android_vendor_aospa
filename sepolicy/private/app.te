@@ -1,2 +1,4 @@
 # PIH
 allow { appdomain -isolated_app_all -ephemeral_app -sdk_sandbox_all } pih_manager_service:service_manager find;
+dontaudit appdomain vendor_default_prop:file { getattr map open };
+dontaudit appdomain { proc_vmstat proc_zoneinfo }:file { getattr open read };

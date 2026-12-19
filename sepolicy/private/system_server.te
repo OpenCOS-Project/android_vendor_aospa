@@ -35,3 +35,6 @@ allow system_server oplus_devicecase_service:service_manager { add find };
 allow system_server oplusscreenmode_service:service_manager { add find };
 allow system_server oplus_accesscontrol_service:service_manager { add find };
 allow system_server athenaservice_service:service_manager { add find };
+allow system_server { audioserver_tmpfs cameraserver_tmpfs tmpfs }:file write;
+dontaudit system_server vndbinder_device:chr_file write;
+allow system_server { oplus_telephony_ext_service osensemanager_service oplus_freeze_service oplus_virtualcomm_service oplus_mdlog_service app_compatibility_service oplus_subsysradio_service }:service_manager { add find };

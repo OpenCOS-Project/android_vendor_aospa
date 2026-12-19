@@ -27,3 +27,10 @@ oplusscreenmode                            u:object_r:oplusscreenmode_service:s0
 oplus_accesscontrol                        u:object_r:oplus_accesscontrol_service:s0
 oplusdevicepolicy                         u:object_r:oplus_devicepolicy_service:s0
 athenaservice                              u:object_r:athenaservice_service:s0
+oplus_telephony_ext                        u:object_r:oplus_telephony_ext_service:s0
+osensemanager                              u:object_r:osensemanager_service:s0
+oplus_freeze                               u:object_r:oplus_freeze_service:s0
+IVirtualComm                               u:object_r:oplus_virtualcomm_service:s0
+oplus_mdlog                                u:object_r:oplus_mdlog_service:s0
+app_compatibility                          u:object_r:app_compatibility_service:s0
+ISubsysRadio                               u:object_r:oplus_subsysradio_service:s0
