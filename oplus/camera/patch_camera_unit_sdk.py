@@ -99,9 +99,9 @@ METHOD = """
 
     if-le v1, v3, :cond_pixel
 
-    const/4 v2, 0x0
+    const/4 v0, 0x0
 
-    goto :goto_make
+    return-object v0
 
     :cond_pixel
     sget-object v1, Landroid/hardware/camera2/CameraCharacteristics;->SENSOR_INFO_PIXEL_ARRAY_SIZE:Landroid/hardware/camera2/CameraCharacteristics$Key;
