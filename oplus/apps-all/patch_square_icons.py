@@ -17,6 +17,8 @@ TARGETS = {
     "com.oplus.tips.apk": ["res/Hx.webp"],
     "com.android.incallui.apk": ["res/drawable-xxhdpi-v4/incall_ic_launcher.webp"],
     "com.android.phone.apk": ["res/q3.webp"],
+    "com.oplus.logtrial.apk": ["res/c-.webp", "res/Qp.webp", "res/b7.webp"],
+    "../../setupwizard/OplusBootReg.apk": ["res/ZC.webp"],
 }
 MEDIA_EXTENSIONS = {
     ".aac", ".amr", ".avi", ".awb", ".flac", ".imy", ".m2ts", ".m4a",
