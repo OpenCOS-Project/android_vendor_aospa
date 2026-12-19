@@ -28,6 +28,7 @@ public final class AppFeatureProvider extends ContentProvider {
         FEATURES.put("com.android.launcher.INDICATOR_BREENO_ENTRY_ENABLE", "boolean:true");
         FEATURES.put("com.android.launcher.grid_layout_x_y", "String:4|6");
         FEATURES.put("com.android.launcher.recent_lock_limit_num", "String:8|10-16|15-24|20");
+        FEATURES.put("com.android.incallui.region_cn", "boolean:false");
         FEATURES.put("com.android.settings.cn_version", "boolean:true");
         FEATURES.put("com.android.settings.disable_multi_user_low_mem", "boolean:true");
         FEATURES.put("com.android.settings.otg_entry.disable", "boolean:true");
