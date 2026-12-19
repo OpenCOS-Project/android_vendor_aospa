@@ -74,6 +74,9 @@ public final class OplusSettingsProvider extends ContentProvider {
             forceSystem("system_material_blur_enable", 1);
             forceSystem("coui_blur_enable", 1);
             forceSystem("system_material_stroke_enable", 1);
+            Settings.System.putString(getContext().getContentResolver(),
+                    "separate_noti_and_qs_enable_default", "true");
+            seedSystemStringIfNull("separate_noti_and_qs_enable", "true");
             int screenBrightness = Settings.System.getInt(
                     getContext().getContentResolver(), Settings.System.SCREEN_BRIGHTNESS, 97);
             if (screenBrightness <= 0 || screenBrightness > 255) {
@@ -140,6 +143,12 @@ public final class OplusSettingsProvider extends ContentProvider {
                     UserHandle.USER_SYSTEM);
         } catch (Exception e) {
             return false;
+        }
+    }
+
+    private void seedSystemStringIfNull(String key, String value) {
+        if (Settings.System.getString(getContext().getContentResolver(), key) == null) {
+            Settings.System.putString(getContext().getContentResolver(), key, value);
         }
     }
 
