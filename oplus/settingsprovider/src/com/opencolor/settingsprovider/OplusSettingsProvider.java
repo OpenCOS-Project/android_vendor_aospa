@@ -87,6 +87,41 @@ public final class OplusSettingsProvider extends ContentProvider {
                 Settings.Secure.putInt(getContext().getContentResolver(),
                         "opencolor_seed_version", 43);
             }
+            if (seedVersion < 45) {
+                String oplusIme = "com.oplus.keyboard/com.oplus.keyboard.service.ImeService";
+                String enabled = Settings.Secure.getString(
+                        getContext().getContentResolver(),
+                        Settings.Secure.ENABLED_INPUT_METHODS);
+                StringBuilder merged = new StringBuilder();
+                if (enabled != null && !enabled.isEmpty()) {
+                    for (String entry : enabled.split(":")) {
+                        if (entry.isEmpty() || entry.startsWith(oplusIme)) {
+                            continue;
+                        }
+                        if (merged.length() > 0) {
+                            merged.append(':');
+                        }
+                        merged.append(entry);
+                    }
+                }
+                if (merged.length() > 0) {
+                    merged.append(':');
+                }
+                merged.append(oplusIme).append(";2");
+                String fallbackIme =
+                        "com.google.android.inputmethod.latin/com.android.inputmethod.latin.LatinIME";
+                if (!merged.toString().contains(fallbackIme)) {
+                    merged.append(':').append(fallbackIme);
+                }
+                Settings.Secure.putString(getContext().getContentResolver(),
+                        Settings.Secure.ENABLED_INPUT_METHODS, merged.toString());
+                Settings.Secure.putString(getContext().getContentResolver(),
+                        Settings.Secure.DEFAULT_INPUT_METHOD, oplusIme);
+                Settings.Secure.putInt(getContext().getContentResolver(),
+                        Settings.Secure.SELECTED_INPUT_METHOD_SUBTYPE, 2);
+                Settings.Secure.putInt(getContext().getContentResolver(),
+                        "opencolor_seed_version", 45);
+            }
             String keyguardStyleData = Settings.Secure.getString(
                     getContext().getContentResolver(), "keyguard_style_personality_data");
             if (seedVersion < 43 || keyguardStyleData == null || keyguardStyleData.isEmpty()
