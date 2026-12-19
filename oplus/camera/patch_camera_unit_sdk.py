@@ -99,7 +99,7 @@ METHOD = """
 
     if-le v1, v3, :cond_pixel
 
-    const/16 v2, 0xc
+    const/4 v2, 0x0
 
     goto :goto_make
 
