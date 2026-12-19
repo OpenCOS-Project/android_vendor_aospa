@@ -372,7 +372,7 @@ android_app_import {
 android_app_import {
     enforce_uses_libs: false,
     dex_preopt: {
-        enabled: false,
+        enabled: true,
     },
     name: "OpenColor.com.oplus.wallpapers",
     apk: "apks/com.oplus.wallpapers.apk",
@@ -724,7 +724,7 @@ android_app_import {
 android_app_import {
     enforce_uses_libs: false,
     dex_preopt: {
-        enabled: false,
+        enabled: true,
     },
     name: "OpenColor.com.android.wallpaper.livepicker",
     apk: "apks/com.android.wallpaper.livepicker.apk",
