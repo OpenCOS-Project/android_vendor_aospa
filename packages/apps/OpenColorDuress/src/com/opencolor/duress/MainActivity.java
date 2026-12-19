@@ -129,8 +129,13 @@ public class MainActivity extends Activity {
         if (mStep == STEP_REAL || mStep == STEP_SET_FIRST || mStep == STEP_SET_SECOND) {
             mInput = new EditText(this);
             mInput.setSingleLine(true);
-            mInput.setInputType(InputType.TYPE_CLASS_TEXT
-                    | InputType.TYPE_TEXT_VARIATION_PASSWORD);
+            if (mStep != STEP_REAL && isDigits(mReal)) {
+                mInput.setInputType(InputType.TYPE_CLASS_NUMBER
+                        | InputType.TYPE_NUMBER_VARIATION_PASSWORD);
+            } else {
+                mInput.setInputType(InputType.TYPE_CLASS_TEXT
+                        | InputType.TYPE_TEXT_VARIATION_PASSWORD);
+            }
             mInput.setHint(mStep == STEP_REAL ? "PIN/senha real" : "PIN duress");
             mInput.setGravity(Gravity.CENTER);
             mLayout.addView(mInput);
@@ -236,6 +241,11 @@ public class MainActivity extends Activity {
                 setBusy(false, "Precisa ter o mesmo tamanho do PIN/senha real e no mínimo 6.");
                 return;
             }
+            if (isDigits(mReal) && !isDigits(chars)) {
+                wipe(chars);
+                setBusy(false, "O PIN duress precisa ter só números, igual ao PIN real.");
+                return;
+            }
             if (Arrays.equals(chars, mReal)) {
                 wipe(chars);
                 setBusy(false, "O PIN duress precisa ser diferente do real.");
@@ -281,15 +291,20 @@ public class MainActivity extends Activity {
                 throw new UnsupportedOperationException();
             }
         };
-        boolean digits = chars.length > 0;
+        return isDigits(chars) ? LockscreenCredential.createPin(value)
+                : LockscreenCredential.createPassword(value);
+    }
+
+    private static boolean isDigits(char[] chars) {
+        if (chars == null || chars.length == 0) {
+            return false;
+        }
         for (char c : chars) {
             if (c < '0' || c > '9') {
-                digits = false;
-                break;
+                return false;
             }
         }
-        return digits ? LockscreenCredential.createPin(value)
-                : LockscreenCredential.createPassword(value);
+        return true;
     }
 
     private void authenticate(char[] chars) {
