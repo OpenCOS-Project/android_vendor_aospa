@@ -247,7 +247,7 @@ elif [ "${KEY_MAPPINGS}" ]; then
 
     echo -e "${CLR_BLD_BLU}Signing target files apks${CLR_RST}"
     sign_target_files_apks -o -d $KEY_MAPPINGS \
-        -e plugin-pcr_code-187699292-1060-pall.apk= \
+        -e plugin-pcr_code-187699292-1060-pall.apk= -e Gboard.apk= \
         "$OUT"/obj/PACKAGING/target_files_intermediates/aospa_$DEVICE-target_files.zip \
         opencolor-$AOSPA_VERSION-signed-target_files.zip
 
