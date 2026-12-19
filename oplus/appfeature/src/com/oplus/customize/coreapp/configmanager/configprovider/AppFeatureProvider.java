@@ -49,7 +49,6 @@ public final class AppFeatureProvider extends ContentProvider {
         FEATURES.put("com.oplus.deepthinker.startup.defer.time", "long:600000");
         FEATURES.put("com.oplus.dfs.3rd_crossdevice_filemanager", "int:11");
         FEATURES.put("com.oplus.dsf.groupkey", "boolean:false");
-        FEATURES.put("com.oplus.faceunlock", "boolean:true");
         FEATURES.put("com.oplus.feature.hq_doc_scan_enable", "boolean:true");
         FEATURES.put("com.oplus.icons.icon_config", "String:{\"smooth_corner\": 30, \"smooth_corner_g2\": 53.57143, \"smooth_weight\": 0.99,\"smooth_weight_g2\": 3.0, \"min_corner\": 30}");
         FEATURES.put("com.oplus.interconnect.aw.support", "int:1");
@@ -92,7 +91,6 @@ public final class AppFeatureProvider extends ContentProvider {
         FEATURES.put("com.oplus.securitypermission.recommend_ignored_enable", "boolean:true");
         FEATURES.put("com.oplus.securitypermission.upload_app_intercept", "boolean:true");
         FEATURES.put("com.oplus.seedling.support_entrance_control", "boolean:true");
-        FEATURES.put("com.oplus.settings.feature.face", "boolean:true");
         FEATURES.put("com.oplus.software.support.mini_capsule", "boolean:true");
         FEATURES.put("com.oplus.support_ai_seedling", "boolean:true");
         FEATURES.put("com.oplus.systemui.enable_lightfeature_notificationshade", "boolean:true");
