@@ -1522,13 +1522,27 @@ android_app_import {
     system_ext_specific: true,
 }
 
+python_binary_host {
+    name: "opencolor-patch-atlas",
+    main: "patch_atlas.py",
+    srcs: ["patch_atlas.py"],
+}
+
+genrule {
+    name: "opencolor-atlas-apk",
+    tools: ["opencolor-patch-atlas"],
+    srcs: ["apks/com.oplus.atlas.apk"],
+    out: ["Atlas.apk"],
+    cmd: "$(location opencolor-patch-atlas) $(in) $(out)",
+}
+
 android_app_import {
     enforce_uses_libs: false,
     dex_preopt: {
         enabled: false,
     },
     name: "OpenColor.com.oplus.atlas",
-    apk: "apks/com.oplus.atlas.apk",
+    apk: ":opencolor-atlas-apk",
     certificate: "platform",
     privileged: false,
     system_ext_specific: true,
