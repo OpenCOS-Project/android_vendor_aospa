@@ -28,3 +28,5 @@ dontaudit system_app system_data_root_file:file { append setattr write };
 dontaudit system_app storage_config_prop:file { getattr map open read };
 dontaudit system_app build_bootimage_prop:file { getattr map open read };
 allow system_app { oplus_atlas_service oplus_horae_service oplus_wifikit_service oplus_oiface_service oplus_datalimit_service oplus_networkstack_service oplus_obrain_service oplus_nec_service oplus_netcmd_service oplus_location_service oplus_networkless_service oplus_secrecy_service oplus_networkmanagement_service oplus_oiface2_service oplus_networkengineer_service oplus_naspower_service oplus_cabc_service oplus_shoulderpressure_service }:service_manager { add find };
+allow system_app update_engine_service:service_manager find;
+binder_call(system_app, update_engine)

@@ -34,3 +34,6 @@ get_prop(platform_app, bluetooth_lea_prop)
 dontaudit platform_app_36 bluetooth_prop:file { getattr map open read };
 allow { platform_app platform_app_36 } { oplus_atlas_service oplus_horae_service oplus_wifikit_service oplus_oiface_service oplus_datalimit_service oplus_networkstack_service oplus_obrain_service oplus_nec_service oplus_netcmd_service oplus_location_service oplus_networkless_service oplus_secrecy_service oplus_networkmanagement_service oplus_oiface2_service oplus_networkengineer_service oplus_naspower_service oplus_cabc_service oplus_shoulderpressure_service opluscustomize_service oplus_virtualcomm_service }:service_manager find;
 set_prop(platform_app_36, theme_prop)
+allow { platform_app platform_app_36 } update_engine_service:service_manager find;
+binder_call(platform_app, update_engine)
+binder_call(platform_app_36, update_engine)

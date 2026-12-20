@@ -10,3 +10,6 @@ r_dir_file(update_engine, storage_file)
 
 # Allow mount and unmount of system partition
 allow update_engine labeledfs:filesystem { mount unmount };
+binder_call(update_engine, platform_app)
+binder_call(update_engine, platform_app_36)
+binder_call(update_engine, system_app)
