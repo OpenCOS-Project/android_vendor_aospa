@@ -369,13 +369,27 @@ android_app_import {
     system_ext_specific: true,
 }
 
+python_binary_host {
+    name: "opencolor-patch-wallpapers",
+    main: "patch_wallpapers.py",
+    srcs: ["patch_wallpapers.py"],
+}
+
+genrule {
+    name: "opencolor-wallpapers-apk",
+    tools: ["opencolor-patch-wallpapers"],
+    srcs: ["apks/com.oplus.wallpapers.apk"],
+    out: ["Wallpapers.apk"],
+    cmd: "$(location opencolor-patch-wallpapers) $(in) $(out)",
+}
+
 android_app_import {
     enforce_uses_libs: false,
     dex_preopt: {
         enabled: true,
     },
     name: "OpenColor.com.oplus.wallpapers",
-    apk: "apks/com.oplus.wallpapers.apk",
+    apk: ":opencolor-wallpapers-apk",
     certificate: "platform",
     privileged: true,
     overrides: ["ThemePicker", "ParanoidPapers", "Abstruct"],
