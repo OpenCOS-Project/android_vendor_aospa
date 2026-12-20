@@ -31,3 +31,5 @@ type oplus_virtualcomm_service, service_manager_type;
 type oplus_mdlog_service, service_manager_type;
 type app_compatibility_service, service_manager_type;
 type oplus_subsysradio_service, service_manager_type;
+type oplus_olc_ocenter_service, service_manager_type;
+type oplus_linkkit_service, service_manager_type;

@@ -29,6 +29,6 @@ allow platform_app { cgroup cgroup_v2 }:dir search;
 allow platform_app_36 { cgroup cgroup_v2 }:dir search;
 get_prop(platform_app, virtual_ab_prop)
 allow platform_app ota_package_file:dir search;
-allow { platform_app platform_app_36 } { oplus_telephony_ext_service osensemanager_service oplus_freeze_service oplus_accesscontrol_service }:service_manager find;
+allow { platform_app platform_app_36 } { oplus_telephony_ext_service osensemanager_service oplus_freeze_service oplus_accesscontrol_service oplus_linkkit_service }:service_manager find;
 get_prop(platform_app, bluetooth_lea_prop)
 dontaudit platform_app_36 bluetooth_prop:file { getattr map open read };

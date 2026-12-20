@@ -34,3 +34,5 @@ IVirtualComm                               u:object_r:oplus_virtualcomm_service:
 oplus_mdlog                                u:object_r:oplus_mdlog_service:s0
 app_compatibility                          u:object_r:app_compatibility_service:s0
 ISubsysRadio                               u:object_r:oplus_subsysradio_service:s0
+olc_ocenter                                u:object_r:oplus_olc_ocenter_service:s0
+opluslinkkit                               u:object_r:oplus_linkkit_service:s0
