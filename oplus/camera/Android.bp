@@ -4,7 +4,6 @@ android_app_import {
     certificate: "platform",
     privileged: true,
     system_ext_specific: true,
-    overrides: ["Aperture"],
     dex_preopt: {
         enabled: false,
     },
