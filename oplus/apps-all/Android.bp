@@ -2824,3 +2824,16 @@ android_app_import {
     optional_uses_libs: ["androidx.window.extensions", "androidx.window.sidecar"],
     system_ext_specific: true,
 }
+
+android_app_import {
+    enforce_uses_libs: false,
+    dex_preopt: {
+        enabled: false,
+    },
+    name: "OpenColor.com.oplus.sos",
+    apk: "apks/com.oplus.sos.apk",
+    certificate: "platform",
+    privileged: true,
+    optional_uses_libs: ["androidx.window.extensions", "androidx.window.sidecar", "org.apache.http.legacy"],
+    system_ext_specific: true,
+}

@@ -19,6 +19,10 @@ PRODUCT_PACKAGES += \
     OpenColor.com.coloros.karaoke \
     OpenColor.com.coloros.scenemode \
     OpenColor.com.oplus.riderMode \
+    OpenColor.com.oplus.sos \
+    OpenColor.com.coloros.operationManual \
+    OpenColor.com.oplus.powermonitor \
+    OpenColor.com.oplus.gesture \
     OpenColor.com.coloros.compass2 \
     OpenColor.com.oplus.smartmediacontroller \
     OpenColor.com.coloros.gallery3d \
