@@ -270,6 +270,7 @@ PRODUCT_PRODUCT_PROPERTIES += \
     ro.build.version.oplusrom.confidential=V17.0.0 \
     ro.build.version.oplus.api=40 \
     ro.build.version.oplus.sub_api=26 \
+    ro.oplus.use.local_certificate=true \
     ro.oplus.product.series=flagship_series \
     persist.sys.oplus.anim_level=1 \
     ro.oplus.volume.gaussianlevel=1 \
