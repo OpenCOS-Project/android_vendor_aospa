@@ -1,1 +1,2 @@
 allow radio { oplus_telephony_ext_service oplus_subsysradio_service }:service_manager { add find };
+allow radio oplus_virtualcomm_service:service_manager find;
