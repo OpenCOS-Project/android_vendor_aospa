@@ -88,9 +88,17 @@ def mark_wallpaper_drawn_after_post(data):
     return patch_dex(data, None, 0x1EAF86, "55bc a477 380c 0900", "5cb9 a477 3809 0900")
 
 
+def keep_wallpaper_while_surface_attached(data):
+    return patch_dex(data, None, 0x202C44,
+                     "6300 ad77 1a00 661f 2201 554b 1b02 a823 0100 7020 93fa 2100 "
+                     "5432 a177 6e20 9afa 2100 6e10 a0fa 0100 0c01 7120 2a0c 1000",
+                     "5430 a877 3900 3a00" + " 0000" * 20)
+
+
 def classes3_patches(data):
+    data = keep_wallpaper_while_surface_attached(skip_falsing_indication_message_startable(data))
     return mark_wallpaper_drawn_after_post(
-        redraw_image_wallpaper_with_surface(skip_falsing_indication_message_startable(data)))
+        redraw_image_wallpaper_with_surface(data))
 
 
 def main(source, destination):
