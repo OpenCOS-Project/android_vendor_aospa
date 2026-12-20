@@ -357,7 +357,7 @@ PRODUCT_PACKAGES += \
     opencolor-gboard-apk
 
 ifeq ($(TARGET_OPLUS_SETTINGS),true)
-PRODUCT_PACKAGES += OplusSettings
+PRODUCT_PACKAGES += OplusSettings OpenColorSettingsSearch
 endif
 
 ifeq ($(TARGET_OPLUS_PACKAGE_INSTALLER),true)

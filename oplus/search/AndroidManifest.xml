@@ -1,0 +1,15 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.android.settings.intelligence">
+    <uses-permission android:name="android.permission.READ_SEARCH_INDEXABLES"/>
+    <queries>
+        <package android:name="com.android.settings"/>
+    </queries>
+    <application android:allowBackup="false" android:label="Settings Search">
+        <service android:name=".SearchService" android:exported="true"
+            android:permission="android.permission.READ_SEARCH_INDEXABLES">
+            <intent-filter>
+                <action android:name="com.android.settings.intelligence.action.SETTINGS_SEARCH_EX"/>
+            </intent-filter>
+        </service>
+    </application>
+</manifest>

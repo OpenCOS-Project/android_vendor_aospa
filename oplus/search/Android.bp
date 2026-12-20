@@ -1,0 +1,11 @@
+android_app {
+    name: "OpenColorSettingsSearch",
+    srcs: ["SearchService.java"],
+    sdk_version: "current",
+    certificate: "platform",
+    system_ext_specific: true,
+    overrides: ["SettingsIntelligence"],
+    optimize: {
+        enabled: false,
+    },
+}
