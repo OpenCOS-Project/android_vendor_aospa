@@ -11,7 +11,6 @@ TARGET_OPLUS_SETTINGS := true
 TARGET_OPLUS_PACKAGE_INSTALLER := true
 TARGET_OPLUS_FILEMANAGER := true
 TARGET_OPLUS_SAFECENTER := true
-TARGET_OPLUS_CAMERA := true
 TARGET_OPLUS_APPS_ALL := true
 
 include vendor/aospa/oplus/assets/assets.mk

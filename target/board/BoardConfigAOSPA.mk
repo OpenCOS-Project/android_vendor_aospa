@@ -22,3 +22,9 @@ include vendor/aospa/target/board/BoardConfigKernel.mk
 
 # Soong
 include vendor/aospa/target/board/BoardConfigSoong.mk
+
+TARGET_DEBUGD_CONFIG ?= n
+ifeq ($(TARGET_DEBUGD_CONFIG),y)
+$(call soong_config_set_bool,opencolor,debugd,true)
+SYSTEM_EXT_PRIVATE_SEPOLICY_DIRS += vendor/aospa/debugd/sepolicy
+endif

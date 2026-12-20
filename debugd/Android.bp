@@ -1,0 +1,18 @@
+phony {
+    name: "opencolor_debugd_config",
+    required: select(soong_config_variable("opencolor", "debugd"), {
+        true: ["debugd.sh"],
+        default: [],
+    }),
+}
+
+sh_binary {
+    name: "debugd.sh",
+    src: "debugd.sh",
+    init_rc: ["debugd.rc"],
+    system_ext_specific: true,
+    enabled: select(soong_config_variable("opencolor", "debugd"), {
+        true: true,
+        default: false,
+    }),
+}

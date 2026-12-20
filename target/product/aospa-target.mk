@@ -47,16 +47,18 @@ PRODUCT_SYSTEM_PROPERTIES += \
 $(call inherit-product, vendor/aospa/bootanimation/bootanimation.mk)
 
 # Camera
-ifneq ($(TARGET_EXCLUDES_APERTURE),true)
-ifneq ($(TARGET_OPLUS_CAMERA),true)
-PRODUCT_PACKAGES += \
-    Aperture
-endif
+TARGET_INCLUDE_OPLUSCAM ?= $(if $(filter true,$(TARGET_OPLUS_CAMERA)),true,false)
+TARGET_INCLUDE_APERTURECAM ?= $(if $(filter true,$(TARGET_EXCLUDES_APERTURE) $(TARGET_OPLUS_CAMERA)),false,true)
+
+ifeq ($(TARGET_INCLUDE_APERTURECAM),true)
+PRODUCT_PACKAGES += Aperture
 endif
 
-ifeq ($(TARGET_OPLUS_CAMERA),true)
+ifeq ($(TARGET_INCLUDE_OPLUSCAM),true)
 PRODUCT_PACKAGES += OplusCamera
 endif
+
+PRODUCT_PACKAGES += opencolor_debugd_config
 
 PRODUCT_PACKAGES += \
     Music
