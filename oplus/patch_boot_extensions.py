@@ -255,6 +255,16 @@ def patch_wifi_service_fallback(first, second):
     manager.write_text(source[:start] + body + source[end:])
 
 
+def patch_shoulder_support(second):
+    path = second / "com/oplus/shoulderpressure/OplusShoulderPressureManager.smali"
+    source = path.read_text()
+    probe = "    invoke-interface {v0, p1, p2}, Lcom/oplus/shoulderpressure/IOplusShoulderPressureManager;->isShoulderPressureNodeSupport(II)Z"
+    if source.count(probe) != 1:
+        raise ValueError("Review shoulder pressure support probe")
+    guard = "    if-nez v0, :query_pressure\n\n    const/4 v0, 0x0\n\n    return v0\n\n    :query_pressure\n"
+    path.write_text(source.replace(probe, guard + probe))
+
+
 def patch_default_arrays(first, second):
     pattern = re.compile(
         r"(^\.method [^\n]*\)(\[+(?:L[A-Za-z0-9/$]+;|[ZBCSIFJD]))\n"
@@ -293,3 +303,4 @@ if __name__ == "__main__":
     patch_default_collections(args.first, args.second)
     patch_wifi_service_fallback(args.first, args.second)
     patch_default_arrays(args.first, args.second)
+    patch_shoulder_support(args.second)
