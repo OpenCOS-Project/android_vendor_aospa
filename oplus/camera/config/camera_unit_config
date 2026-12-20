@@ -1,7 +1,7 @@
 {
   "camera_id_list":["0", "1", "2", "3", "4"],
   "main_info":{
-    "version_code":"1.0.2",
+    "version_code":"1.0.3",
     "version_date":"20200831200000"
   },
 
@@ -158,7 +158,7 @@
     "front_single_photo_case":[{"preview":"var_camera"}, {"capture":"var_camera"}],
     "front_single_mfnr_photo_case":[{"preview":"var_camera"}, {"capture_yuv":"var_camera"}, {"capture_yuv_mfnr":"var_camera"}],
     "recorder_video_case":[{"preview":"var_camera"}, {"video_recorder":"var_camera"}],
-    "video_recorder_snapshot_case":[{"preview":"var_camera"}, {"capture":"var_camera"}, {"video_recorder":"var_camera"}],
+    "video_recorder_snapshot_case":[{"preview":"var_camera"}, {"video_recorder":"var_camera"}],
     "video_frame_snapshot_case":[{"preview":"var_camera"}, {"capture":"var_camera"}, {"video":"var_camera"}],
     "eis_pro_case":[{"preview":"var_camera"}, {"video_recorder":"var_camera"}],
     "video_watermark_case":[{"preview":"var_camera"}, {"video":"var_camera"}],
